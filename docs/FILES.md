@@ -1,6 +1,6 @@
 # Reading the result files
 
-[Results index](../results/README.md) · [Study design](STUDY.md) · [Reproduction](REPRODUCE.md)
+[中文版](FILES.zh-CN.md) · [Results index](../results/README.md) · [Study design](STUDY.md) · [Reproduction](REPRODUCE.md)
 
 ## Trace one prediction
 

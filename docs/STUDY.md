@@ -1,6 +1,6 @@
 # How the comparisons were made
 
-[Overview](../README.md) · [Reproduce the study](REPRODUCE.md)
+[中文版](STUDY.zh-CN.md) · [Overview](../README.md) · [Reproduce the study](REPRODUCE.md) · [Experiment index](../results/README.md)
 
 ## Data and attribution
 
@@ -19,7 +19,7 @@ Eight of the 33 excluded Hungarian rows were positive. This selection limits ext
 
 The outer split is five-fold stratified. Each supervised method selects parameters by mean ROC-AUC in three inner folds, fitting imputation and encoding inside the pipeline. Continuous features use median imputation, categorical features use the mode, and multiclass features use one-hot encoding. LR, SVM, KNN and MLP also standardize continuous features. We evaluated four additional methods alongside logistic regression and random forest, namely histogram gradient boosting, RBF-SVM, KNN and a single-hidden-layer MLP.
 
-Qwen uses the non-thinking chat template. Its score is the next-token logit of the positive label minus that of the negative label. Four demonstrations contain two examples of each class, drawn only from the training fold. Three sets and their reversed orders yield six configurations. Metrics are averaged across configurations, not computed on an ensemble of their predictions. The same split, example order and masking pattern apply at each severity. Repeated predictions on one person are dependent.
+Qwen uses the non-thinking chat template. Its score is the next-token logit of the positive label minus that of the negative label. Four demonstrations contain two examples of each class, drawn only from the training fold. Three sets and their reversed orders yield six configurations. Metrics are averaged across configurations, not computed on an ensemble of their predictions. Each severity uses the same split, example order and nested masking order. Repeated predictions on one person are dependent.
 
 - **A1.** Rank rows by an independent random draw per field. Hide the first `round(p × 303)` in each column, using the same order at all severities. Use five draws and a single intact baseline. The 100% point checks identical-input behavior and is excluded from inference.
 - **A2.** Keep age visible. Rank the other nine columns by logistic noise plus a standardized dependence score. The score is zero for MCAR, age for MAR, and the field's own value for MNAR. Chest pain uses the indicator for class 4 and resting ECG uses the indicator for a nonzero code. These are simulated dependencies. The [audit](../results/diagnostics/masks/by_record.csv) distinguishes eligible-field fractions from whole-table fractions.

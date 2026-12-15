@@ -1,8 +1,10 @@
 # Experiment results
 
-[Study design](../docs/STUDY.md) · [Field dictionary](../docs/FILES.md) · [Reproduction](../docs/REPRODUCE.md) · [中文说明](../docs/README.zh-CN.md)
+[中文版](README.zh-CN.md) · [Study design](../docs/STUDY.md) · [Field dictionary](../docs/FILES.md) · [Reproduction](../docs/REPRODUCE.md) · [Overview](../README.md)
 
 The twelve experiments below use the same Cleveland task. Transfer experiments also use the Hungarian center. **No primary ROC-AUC crossover was observed** on the tested A1 grid. See the [paired differences](figures/paired_differences.png) before interpreting the accuracy curves.
+
+Groups A, B, C and D cover missing information and sample size, center shift, prompt design and supervised decision mechanisms, respectively. **C2** in the table means label reversal. The course uses the same code for the overall project.
 
 | Experiment | Main evidence | Underlying data |
 |---|---|---|

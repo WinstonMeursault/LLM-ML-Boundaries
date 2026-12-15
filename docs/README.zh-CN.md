@@ -1,12 +1,12 @@
 # LLM-ML-Boundaries
 
-[English](../README.md) · [实验设计](STUDY.md) · [复现指南](REPRODUCE.md) · [实验结果索引](../results/README.md)
+[English](../README.md) · [实验设计](STUDY.zh-CN.md) · [复现指南](REPRODUCE.zh-CN.md) · [实验结果索引](../results/README.zh-CN.md) · [字段说明](FILES.zh-CN.md)
 
 这项机器学习与模式识别课程研究比较了六种全监督模型和 Qwen3.5-4B 的两种提示方法。核心问题是，当测试时可用的信息越来越少，大模型能否反超逻辑回归或随机森林？
 
 **在 Cleveland 的 10 个缺失率梯度上，四组主要对照均未观察到 ROC-AUC 反转。** 更值得关注的是错误方向。4-shot 的准确率从 52.9% 升到 55.3%，同期漏报率却从 3.6% 升到 86.1%。只看准确率会低估信息缺失的影响。
 
-![四组主要配对的 AUC 差值与同时置信带](../results/figures/paired_differences.png)
+![缺失率和双向跨中心迁移下的 ROC-AUC 与预测偏倚](../results/figures/missingness_and_transfer.png)
 
 ## 主实验
 
@@ -19,21 +19,42 @@
 | Qwen 零样本 | 0.7361 | 0.5881 | 0.4746 |
 | Qwen 4-shot | 0.7903 | 0.6373 | 0.4823 |
 
-5,000 次配对重采样中，四个配对、十个梯度的差值同时置信带上界均低于零。区间固定了模型、掩码和示例，未计入重新训练的不确定性。结论限于本数据、提示和标注预算。
+以 Qwen 的 AUC 减去对应监督模型的 AUC。根据 5,000 次配对重采样估计的近似 95% 同时置信带，在四个配对和十个梯度上，全部 40 个上界均低于零。区间固定了模型、掩码和示例，未计入重新训练的不确定性。结论限于本数据、提示和标注预算。
 
-## 深入实验
+[八组方法的完整指标](../results/metrics/missingness/A1_performance.csv) · [配对差值图](../results/figures/paired_differences.png) · [同时置信带](../results/statistics/A1_bands.csv)
 
-- **缺失机制**　[对照曲线](../results/figures/missing_mechanisms.png)中年龄始终可见，缺失率按其余九项计算。50% 梯度下，4-shot 从 MCAR 的 0.6431 降至 MNAR 的 0.5300。
-- **训练量**　[32 至完整训练集](../results/figures/training_size.png)均未出现主要配对的平均 AUC 交叉。不能据此外推更小训练集。
-- **跨中心**　[双向迁移](../results/metrics/distribution_shift/B1_B3_transfer.csv)使用 261 条完整 Hungary 记录。迁移方向会影响结果，中心间还可能存在记录方式差异。
-- **提示消融**　[匿名化、标签互换和示例数量](../results/figures/prompt_ablations.png)中，匿名化使完整输入零样本 AUC 从 0.7361 降到 0.4187，4-shot 则变为 0.7930。这项操作同时改变字段名、单位和类别文字。
-- **决策机制**　[随机森林处理缺失的两种方式](../results/metrics/sample_efficiency/A3_D1_performance.csv)在 90% 缺失时得到不同取舍。原生路由提高了 AUC，也让漏报率从 36.15% 增至 82.02%。
+## 按研究问题查找实验
 
-所有表格都能直接查看。仅复算指标无需下载模型。若要重新推理，请按[复现指南](REPRODUCE.md)准备数据和模型。代码使用 [AGPL v3](../LICENSE)，UCI 数据按 [CC BY 4.0 单独署名](STUDY.md#data-and-attribution)。实验仅用于教学与研究，不能用于临床决策。
+| 研究问题 | 实验依据 |
+|---|---|
+| A1–A2 · 缺失机制会影响结果吗？ | [三种缺失机制](../results/figures/missing_mechanisms.png)与[掩码核查](../results/diagnostics/masks/by_record.csv) |
+| A3–A4 · 只用 32 条记录训练会怎样？哪些样本的预测方向会改变？ | [训练量热力图](../results/figures/training_size.png)与[配对错误](../results/metrics/error_analysis/A4_counts.csv) |
+| B1–B3 · 交换源中心和目标中心后结果如何变化？ | [双向迁移与阳性率标准化](../results/metrics/distribution_shift/B1_B3_transfer.csv) |
+| C1–C3 · 字段名称、标签映射和示例数量对 Qwen 有何影响？ | [提示消融对照图](../results/figures/prompt_ablations.png)与[指标](../results/metrics/ablation/C1_C3_prompts.csv) |
+| D1–D2 · 统计插补和树节点路由如何影响错误分布？ | [路由结果](../results/metrics/sample_efficiency/A3_D1_performance.csv)与[特征贡献](../results/metrics/interpretability/D2_mechanisms.csv) |
 
+## 进一步发现
+
+- **缺失机制。** 年龄始终可见、其余九项缺失率为 50% 时，4-shot 的 AUC 从 MCAR 的 0.6431 降至 MNAR 的 0.5300。
+- **训练量。** 从 32 条记录到完整训练折，主要配对的平均 AUC 差值均未变号。实验未覆盖更小的训练集。
+- **跨中心迁移。** 实验纳入了 261 条完整的 Hungary 记录。迁移方向会影响结果，中心间的记录方式差异也可能产生影响。
+- **提示消融。** 同时移除字段名、单位和类别文字后，完整输入下零样本 AUC 从 0.7361 降至 0.4187，4-shot 从 0.7903 变为 0.7930。
+- **随机森林路由。** 在 90% 缺失时，原生路由提高了 AUC，但漏报率也从 36.15% 增至 82.02%。
 
 ## 仓库导航
 
-[实验源码](../src/) · [配置与依赖](../config/) · [启动脚本](../scripts/) · [输入核查](../scripts/audit/) · [核查日志](../results/diagnostics/audit/) · [结果文件说明](FILES.md)
+| 目录 | 内容 |
+|---|---|
+| [src/](../src/) | 数据处理、监督模型、Qwen 评分与分析的 Python 模块 |
+| [scripts/](../scripts/) | Windows 启动脚本与[输入核查](../scripts/audit/) |
+| [config/](../config/) | 实验参数与依赖版本 |
+| [docs/](./) | 中英文实验设计、复现指南和结果文件说明 |
+| [results/](../results/) | 预测、汇总表、图表、[核查日志](../results/diagnostics/audit/)和运行元数据 |
 
-使用 `python -m src.results verify` 可检查全部已发布数据的 SHA-256。按复现指南准备环境和原始数据后，运行 `python -m src.results replay` 可在临时目录还原预测并复算 23 张统计表。新实验写入 `outputs/`，不会覆盖已发布结果。
+## 使用已发布的结果
+
+[实验结果索引](../results/README.zh-CN.md)列出了每项实验的表格、图表和原始分数。新实验写入 Git 忽略的 `outputs/` 目录。[复现指南](REPRODUCE.zh-CN.md)分别介绍了如何使用 CPU 复算已保存的预测，以及如何在 Windows 和 CUDA 环境下完整重跑。原实验在单块 RTX 5080 Laptop GPU 上以 BF16 精度运行。模型权重和原始数据压缩包需单独下载。
+
+使用 `python -m src.results verify` 可检查已发布文件的 SHA-256。准备好依赖和原始数据后，运行 `python -m src.results replay` 可在临时目录中还原预测，并核对重新计算的 23 张表格。
+
+本项目用于机器学习与模式识别课程研究。分类分数未经临床风险校准，不能用于临床决策。代码采用 [AGPL v3](../LICENSE) 许可证。[UCI Heart Disease 数据集](https://doi.org/10.24432/C52P4X)和衍生数据另有[署名与许可要求](STUDY.zh-CN.md#数据来源与署名)。
