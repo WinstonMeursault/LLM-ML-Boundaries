@@ -13,7 +13,7 @@ We used the archive's processed Cleveland and Hungarian files. We retained age, 
 | Cleveland | 303 | 303 | 139 | 164 |
 | Hungary | 294 | 261 | 98 | 163 |
 
-Eight of the 33 excluded Hungarian rows were positive. This selection limits external validity. The retained records have no exact matches on all ten features within or between centers. Distinct records do not prove distinct identities. See the [audit](../results/audit/audit_centers.log).
+Eight of the 33 excluded Hungarian rows were positive. This selection limits external validity. The retained records have no exact matches on all ten features within or between centers. Distinct records do not prove distinct identities. See the [audit](../results/diagnostics/audit/audit_centers.log).
 
 ## A. Missing information at prediction time
 
@@ -22,9 +22,9 @@ The outer split is five-fold stratified. Each supervised method selects paramete
 Qwen uses the non-thinking chat template. Its score is the next-token logit of the positive label minus that of the negative label. Four demonstrations contain two examples of each class, drawn only from the training fold. Three sets and their reversed orders yield six configurations. Metrics are averaged across configurations, not computed on an ensemble of their predictions. The same split, example order and masking pattern apply at each severity. Repeated predictions on one person are dependent.
 
 - **A1.** Rank rows by an independent random draw per field. Hide the first `round(p × 303)` in each column, using the same order at all severities. Use five draws and a single intact baseline. The 100% point checks identical-input behavior and is excluded from inference.
-- **A2.** Keep age visible. Rank the other nine columns by logistic noise plus a standardized dependence score. The score is zero for MCAR, age for MAR, and the field's own value for MNAR. Chest pain uses the indicator for class 4 and resting ECG uses the indicator for a nonzero code. These are simulated dependencies. The [audit](../results/a2/mask_audit.csv) distinguishes eligible-field fractions from whole-table fractions.
+- **A2.** Keep age visible. Rank the other nine columns by logistic noise plus a standardized dependence score. The score is zero for MCAR, age for MAR, and the field's own value for MNAR. Chest pain uses the indicator for class 4 and resting ECG uses the indicator for a nonzero code. These are simulated dependencies. The [audit](../results/diagnostics/masks/by_record.csv) distinguishes eligible-field fractions from whole-table fractions.
 - **A3.** Retrain LR and RF on nested stratified draws of 32, 64 and 128 records, plus the complete fold. Five draws per reduced size share the original test masks. Prompt examples stay fixed.
-- **A4.** Pair decisions at 70% and 90% missingness. [Counts](../results/extensions/summary/a4_counts.csv) refer to repeated comparisons. [Cases](../results/extensions/summary/a4_cases.csv) are sampled with fixed seeds.
+- **A4.** Pair decisions at 70% and 90% missingness. [Counts](../results/metrics/error_analysis/A4_counts.csv) refer to repeated comparisons. [Cases](../results/metrics/error_analysis/A4_cases.csv) are sampled with fixed seeds.
 
 ## B. Center shift
 
@@ -38,4 +38,4 @@ C1 replaces field names with numbered placeholders and removes units and categor
 
 Use thresholds of zero for Qwen and SVM margins and 0.5 for probability scores, with ties counted as positive. Bias is the predicted positive fraction minus the observed fraction. Mean drop integrates the difference from baseline over 0–90% and divides by the interval length.
 
-The primary contrast is Qwen ROC-AUC minus LR or RF ROC-AUC. A sign change would trigger a finer grid. None occurred in A1. The [bootstrap](../results/stages123/complete/bootstrap.csv) resamples records within fold and class 5,000 times with shared weights across all comparisons. The 95th percentile of the largest absolute error across 40 contrasts gives the common half-width of 0.06557. This is conditional on the fitted models, masks and examples. The other experiments are exploratory. Historical exposure of the language model to this public dataset cannot be ruled out.
+The primary contrast is Qwen ROC-AUC minus LR or RF ROC-AUC. A sign change would trigger a finer grid. None occurred in A1. The [bootstrap](../results/statistics/A1_bootstrap.csv) resamples records within fold and class 5,000 times with shared weights across all comparisons. The 95th percentile of the largest absolute error across 40 contrasts gives the common half-width of 0.06557. This is conditional on the fitted models, masks and examples. The other experiments are exploratory. Historical exposure of the language model to this public dataset cannot be ruled out.

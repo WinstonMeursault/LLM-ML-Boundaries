@@ -6,7 +6,7 @@ Run all commands from the repository root in Windows CMD. The recorded setup use
 
 ## 1. Inspect the saved results
 
-Reading [A1](../results/stages123/complete/a1.csv), [A2](../results/a2/complete/metrics.csv) or the [prompt ablations](../results/extensions/summary/prompts.csv) requires no Python installation. To recompute summaries from individual predictions, use a disposable checkout. The scripts write to fixed output paths and can replace tracked tables and figures.
+Reading [A1](../results/metrics/missingness/A1_performance.csv), [A2](../results/metrics/missingness/A2_mechanisms.csv) or the [prompt ablations](../results/metrics/ablation/C1_C3_prompts.csv) requires no Python installation. Verify the published artifacts with `python -m src.results verify` using Python alone. Temporary files and new runs go under the ignored `outputs/` directory.
 
 ## 2. Prepare the shared inputs
 
@@ -25,15 +25,13 @@ The [source archive](https://archive.ics.uci.edu/static/public/45/heart+disease.
 
 ## 3. CPU-only replay
 
-Leave the tracked results in place. No Qwen weights or GPU are used in this step.
+Run the following command after step 2. It needs no model weights or GPU.
 
 ```bat
-python -c "from src import analysis; analysis.validate(); analysis.charts(analysis.evaluate())"
-python -m src.a2_summary
-python -m src.extension_summary cpu errors gpu
+python -m src.results replay
 ```
 
-Here `gpu` names the set of scores to summarize. It does not load the model. Compare output with the [published tables](FILES.md). A1 checks that unweighted positive-negative pair matrices reproduce the original AUC differences before applying the bootstrap. A2 checks the zero-missingness anchors and reused prediction rows.
+The replay verifies the published SHA-256 manifest, reconstructs all 239 prediction shards in a temporary directory, and checks each against its original digest. It then regenerates the [final tables](../results/README.md) and figures, compares all 23 CSV tables byte for byte, and removes the temporary files. Use the recorded Windows environment for exact comparisons. Different numerical libraries or CSV line endings can cause byte differences. The published tables remain untouched.
 
 ## 4. Fresh training and inference
 
@@ -47,17 +45,16 @@ python -c "import torch; assert torch.cuda.is_available(); print(torch.cuda.get_
 python scripts\audit\audit_tokens.py
 ```
 
-**Move the archive aside before fresh inference.** An existing score shard can cause inference to be skipped. Use a new checkout without an existing `results_reference` directory. Leave the reference data intact until you have checked the new run.
+Start with an empty `outputs/` directory. For an independent repeat, move any previous working directory aside first. The published `results/` directory stays in place.
 
 ```bat
-ren results results_reference
 python -m src.data
 python -m src.ml
 python -m src.llm
 python -m src.analysis
 ```
 
-These four Python entry points run the small pilot. Review `results\pilot\speed.csv` and verify VRAM headroom. Then execute each block in order, stopping on any error. The command files start independent CPU and GPU jobs. Wait for both completion markers before summarizing.
+These four Python entry points run the small pilot. Review `outputs\pilot\speed.csv` and verify VRAM headroom. Then execute each block in order, stopping on any error. The command files start independent CPU and GPU jobs. Wait for both completion markers before summarizing.
 
 ```bat
 call scripts\stages.cmd
@@ -70,6 +67,10 @@ call scripts\extensions.cmd
 python -m src.extension_summary cpu errors gpu
 ```
 
-The first stage supplies the splits, scores and search parameters needed later. To resume an interrupted run, confirm the old processes are no longer active and run only the relevant command file with the same inputs. Do not rename the results folder again. A2 and the extensions can recompute CPU work on restart.
+The first stage supplies the splits, scores and search parameters needed later. To resume an interrupted run, confirm the old processes are no longer active and run only the relevant command file with the same inputs. A2 and the extensions can recompute CPU work on restart.
 
 The original runs used BF16 on one GPU, without quantization or CPU offload. Inputs shared across conditions are scored once per identical prompt configuration. Small numerical changes from batching or hardware can change decisions near zero. Timings and exact floating-point outputs are not portable guarantees.
+
+## 5. Publish a new run
+
+After all three blocks complete, run `python -m src.results publish`. It builds a candidate under `outputs/published/`, checks the prediction round trip, and refuses to overwrite an existing candidate. Inspect the candidate before replacing any published artifacts. Review the results index and update its provenance for a new run. Pilot and audit files are included when present in `outputs/pilot/` and `outputs/audit/`. Only publish logs that are safe to share.

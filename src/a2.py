@@ -2,14 +2,14 @@
 import json
 import sys
 import time
-from pathlib import Path
 
 import numpy as np
 import pandas as pd
 
 from .data import snapshot_text, cfg, fields, inputs, masks, run, save
+from .results import WORK
 
-dest = Path("results/a2")
+dest = WORK / "a2"
 kinds = ["MCAR", "MAR", "MNAR"]
 rates = cfg["rates"][:-1]
 reps = cfg["formal"]["repeats"]

@@ -13,4 +13,4 @@ models/
 /env.cmd
 /data/raw/
 /docs/course/
-/results/pilot/ml_initial.log
+/outputs/

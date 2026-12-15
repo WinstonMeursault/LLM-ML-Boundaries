@@ -7,8 +7,10 @@ import numpy as np
 import pandas as pd
 from sklearn.model_selection import StratifiedKFold, train_test_split
 
+from .results import WORK
+
 cfg = json.loads(Path("config/config.json").read_text())
-out = Path("results/pilot")
+out = WORK / "pilot"
 out.mkdir(parents=True, exist_ok=True)
 fields = "age sex cp trestbps chol fbs restecg thalach exang oldpeak".split()
 
@@ -80,7 +82,7 @@ if __name__ == "__main__":
     print("data and masks OK", len(pool), len(query), examples)
 
 
-run = Path("results/stages123")
+run = WORK / "stages123"
 sites = ("cleveland", "hungarian")
 
 

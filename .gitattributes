@@ -3,3 +3,4 @@
 *.cmd text eol=crlf
 *.md text eol=lf
 results/** -text
+results/**/*.csv whitespace=cr-at-eol

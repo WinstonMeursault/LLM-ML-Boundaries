@@ -2,13 +2,14 @@
 import json
 import sys
 import time
-from pathlib import Path
 
 import numpy as np
 import pandas as pd
-from .data import snapshot_text, cfg, fields, inputs, run, save, seed
 
-dest = Path("results/extensions")
+from .data import snapshot_text, cfg, fields, inputs, run, save, seed
+from .results import WORK
+
+dest = WORK / "extensions"
 variants = {"anonymous":(0,4),"reversed":(0,4),"shots":(2,8)}
 rates = [0,30,60,90]
 
