@@ -6,9 +6,9 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-from analysis import metrics
-from data import fields, run, save, seed
-from extensions import dataset, dest, jobs, rates
+from .analysis import metrics
+from .data import fields, run, save, seed
+from .extensions import dataset, dest, jobs, rates
 
 names = "auc accuracy f1 fpr fnr bias tie_rate".split()
 base = pd.read_csv(run/"complete/a1.csv").set_index(["model","rate"])

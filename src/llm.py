@@ -5,7 +5,7 @@ import torch
 import transformers
 from transformers import AutoModelForImageTextToText, AutoTokenizer
 
-from data import cfg, fields, masks, out, pilot
+from .data import cfg, fields, masks, out, pilot
 
 SYSTEM = """Classify whether coronary artery disease is present in the record.
 0 = absent. 1 = present.
@@ -116,7 +116,7 @@ if __name__ == "__main__":
 
 def formal():
     import pandas as pd
-    from data import inputs, indices, run, save
+    from .data import inputs, indices, run, save
     x,y,meta,rows,plans = inputs()
     tok = AutoTokenizer.from_pretrained(cfg["model"], local_files_only=True)
     tok.padding_side = "left"

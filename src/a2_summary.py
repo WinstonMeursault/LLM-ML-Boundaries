@@ -7,8 +7,8 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 
-from a2 import dataset, dest, kinds, rates, run, save
-from analysis import metrics
+from .a2 import dataset, dest, kinds, rates, run, save
+from .analysis import metrics
 
 names = "auc accuracy f1 fpr fnr bias tie_rate".split()
 colors = ["#166291", "#bf6224", "#338573"]

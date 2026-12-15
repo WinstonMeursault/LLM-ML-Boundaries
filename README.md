@@ -1,6 +1,6 @@
 # LLM-ML-Boundaries
 
-[中文说明](README.zh-CN.md) · [Study design](docs/STUDY.md) · [Reproduction](docs/REPRODUCE.md) · [Prediction files](results/)
+[中文说明](docs/README.zh-CN.md) · [Study design](docs/STUDY.md) · [Reproduction](docs/REPRODUCE.md) · [Prediction files](results/)
 
 **When clinical fields disappear, does a prompted language model overtake a classifier trained on the same task?** On the Cleveland subset of UCI Heart Disease, neither zero-shot nor four-shot Qwen3.5-4B overtook logistic regression or random forest in ROC-AUC at any of the ten tested missingness levels.
 
@@ -32,6 +32,16 @@ All 40 upper bounds for Qwen minus baseline were below zero under the study's ap
 | B1–B3 · Does the direction of transfer matter? | [Cleveland and Hungary, with and without prevalence standardization](results/stages123/complete/shift.csv) |
 | C1–C3 · How sensitive is Qwen to field names, label mapping and example count? | [Prompt comparisons](results/extensions/summary/prompts.png) and [scores](results/extensions/summary/prompts.csv) |
 | D1–D2 · How do imputation and tree routing affect errors? | [Routing results](results/extensions/summary/a3_d1.csv) and [feature contributions](results/extensions/summary/d2.csv) |
+
+## Repository layout
+
+| Directory | Contents |
+|---|---|
+| [src/](src/) | Python modules for data, supervised models, Qwen scoring and analysis |
+| [scripts/](scripts/) | Windows launchers and [input checks](scripts/audit/) |
+| [config/](config/) | Experiment settings and pinned dependencies |
+| [docs/](docs/) | Chinese overview, methods, reproduction guide and result dictionary |
+| [results/](results/) | Predictions, summaries, figures, [audit logs](results/audit/) and frozen run snapshots |
 
 ## Use the archive
 

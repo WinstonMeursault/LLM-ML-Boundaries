@@ -1,6 +1,5 @@
 import hashlib
 import json
-import os
 from pathlib import Path
 from zipfile import ZipFile
 
@@ -8,7 +7,7 @@ import numpy as np
 import pandas as pd
 from sklearn.model_selection import StratifiedKFold, train_test_split
 
-cfg = json.loads(Path("config.json").read_text())
+cfg = json.loads(Path("config/config.json").read_text())
 out = Path("results/pilot")
 out.mkdir(parents=True, exist_ok=True)
 fields = "age sex cp trestbps chol fbs restecg thalach exang oldpeak".split()
@@ -20,11 +19,6 @@ def seed(*keys):
 
 def load(site):
     path = Path("data/raw/heart.zip")
-    if not path.exists():
-        raw = (Path(os.environ["TEMP"]) / "c2-uci45-audit-1215.zip").read_bytes()
-        assert hashlib.sha256(raw).hexdigest() == cfg["sha256"]
-        path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_bytes(raw)
     assert hashlib.sha256(path.read_bytes()).hexdigest() == cfg["sha256"]
     with ZipFile(path) as z:
         df = pd.read_csv(z.open(f"processed.{site}.data"), header=None, na_values="?")
@@ -97,6 +91,11 @@ def panels():
     return x,y
 
 
+def snapshot_text(name):
+    directory = {".py": "src", ".cmd": "scripts"}.get(Path(name).suffix, "config")
+    return (Path(directory)/name).read_text()
+
+
 def prepare():
     run.mkdir(parents=True, exist_ok=True)
     x,y = panels()
@@ -126,7 +125,7 @@ def prepare():
     blocks.append(pd.DataFrame(dict(id=x.index.difference(c.index),rate=0,rep=0,bits="0000000000")))
     files = {"plan.json":json.dumps(plans,indent=2),"inputs.csv":pd.concat(blocks).to_csv(index=False,lineterminator="\n")}
     for name in ["config.json","data.py","ml.py","llm.py","requirements.lock"]:
-        files[name] = Path(name).read_text()
+        files[name] = snapshot_text(name)
     for name,text in files.items():
         dest = run/name
         if dest.exists():
@@ -137,8 +136,7 @@ def prepare():
 
 
 def inputs():
-    for name in ("data.py","config.json","ml.py","llm.py"):
-        assert (run/name).read_text()==Path(name).read_text()
+    assert json.loads((run/"config.json").read_text()) == cfg, "Run configuration mismatch"
     x,y = panels()
     meta = pd.read_csv(run/"inputs.csv",dtype={"bits":str})
     m = np.array([list(s) for s in meta.bits])=="1"

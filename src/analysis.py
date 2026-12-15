@@ -2,7 +2,7 @@ import numpy as np
 import pandas as pd
 from sklearn.metrics import roc_auc_score
 
-from data import cfg, out
+from .data import cfg, out
 
 
 def crossing(a, b, da, db):
@@ -79,7 +79,7 @@ def read_q(path,idx):
 
 
 def evaluate(gpu=True, forward_only=False):
-    from data import inputs, indices, run
+    from .data import inputs, indices, run
     x,y,meta,rows,plans = inputs()
     dest = run/("forward" if forward_only else "complete" if gpu else "supervised")
     dest.mkdir(exist_ok=True)
@@ -158,7 +158,7 @@ def evaluate(gpu=True, forward_only=False):
 
 
 def bands(pairs,avg,dest):
-    from data import seed
+    from .data import seed
     rng = np.random.default_rng(seed(9))
     rates = list(range(0,100,10))
     comparisons = [(a,b) for a in ("Zero","Four") for b in ("LR","RF")]

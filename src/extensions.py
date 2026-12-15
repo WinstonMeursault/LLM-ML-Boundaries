@@ -6,7 +6,7 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
-from data import cfg, fields, inputs, run, save, seed
+from .data import snapshot_text, cfg, fields, inputs, run, save, seed
 
 dest = Path("results/extensions")
 variants = {"anonymous":(0,4),"reversed":(0,4),"shots":(2,8)}
@@ -65,7 +65,7 @@ def prepare():
     files = {"subsets.json":json.dumps(sets),"examples.json":json.dumps(prompts),
              "inputs.csv":m.to_csv(index_label="row",lineterminator="\n")}
     for name in ("extensions.py","extensions.cmd","config.json","requirements.lock","data.py","ml.py","llm.py"):
-        files[name] = Path(name).read_text()
+        files[name] = snapshot_text(name)
     for name,text in files.items():
         path = dest/name
         if path.exists():
@@ -76,7 +76,7 @@ def prepare():
 
 
 def prompt_batch(tok,x,y,ids,queries,variant):
-    from llm import SYSTEM,record
+    from .llm import SYSTEM,record
     flip = variant=="reversed"
     system = SYSTEM.replace("0 = absent. 1 = present.","1 = absent. 0 = present.") if flip else SYSTEM
     def render(row):
@@ -99,7 +99,7 @@ def prompt_batch(tok,x,y,ids,queries,variant):
 
 
 def gpu():
-    from llm import AutoTokenizer, AutoModelForImageTextToText, score, torch, prompts
+    from .llm import AutoTokenizer, AutoModelForImageTextToText, score, torch, prompts
     x,y,m,rows,plans = dataset()
     tok = AutoTokenizer.from_pretrained(cfg["model"],local_files_only=True)
     tok.padding_side = "left"
@@ -164,7 +164,7 @@ def gpu():
 
 
 def cpu_fold(key,plan):
-    import ml
+    from . import ml
     from threadpoolctl import threadpool_limits
     x,y,m,rows,_ = dataset()
     idx = m.index[m.fold==key]

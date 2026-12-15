@@ -12,7 +12,7 @@ from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 from sklearn.svm import SVC
 
-from data import cfg, masks, out, pilot, seed
+from .data import cfg, masks, out, pilot, seed
 
 
 def pipeline(name, init):
@@ -70,7 +70,7 @@ if __name__ == "__main__":
 
 
 def train_fold(key):
-    from data import inputs, indices, run, save
+    from .data import inputs, indices, run, save
     from threadpoolctl import threadpool_limits
     x,y,meta,rows,plans = inputs()
     plan = plans[key]
@@ -96,7 +96,7 @@ def train_fold(key):
 
 
 def formal():
-    from data import inputs
+    from .data import inputs
     from joblib import Parallel, delayed
     plans = inputs()[-1]
     Parallel(n_jobs=4)(delayed(train_fold)(k) for k in plans)

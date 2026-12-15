@@ -7,7 +7,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from data import cfg, fields, inputs, masks, run, save
+from .data import snapshot_text, cfg, fields, inputs, masks, run, save
 
 dest = Path("results/a2")
 kinds = ["MCAR", "MAR", "MNAR"]
@@ -62,7 +62,7 @@ def prepare():
     meta = pd.concat(blocks,ignore_index=True)
     assert len(meta)==41814 and not meta.duplicated(["kind","rate","rep","id"]).any()
     for name in ("data.py","ml.py","llm.py","analysis.py","a2.py","config.json","requirements.lock","a2.cmd"):
-        freeze(name,Path(name).read_text())
+        freeze(name,snapshot_text(name))
     freeze("plan.json",json.dumps(plans,indent=2))
     freeze("inputs.csv",meta.to_csv(index=False,lineterminator="\n"))
     save(pd.DataFrame(audit,columns="kind rate rep eligible overall count_sd only_age under55 age55plus".split()),dest/"mask_audit.csv")
@@ -88,7 +88,7 @@ def dataset():
 
 
 def train(key):
-    from ml import pipeline
+    from .ml import pipeline
     x,y,old,_,plans,meta,rows = dataset()
     ids = plans[key]["train"]
     idx = meta.index[meta.fold==key]
@@ -120,7 +120,7 @@ def cpu():
 def gpu():
     import torch
     import transformers
-    from llm import AutoModelForImageTextToText, AutoTokenizer, prompts, record, score
+    from .llm import AutoModelForImageTextToText, AutoTokenizer, prompts, record, score
     x,y,old,before,plans,meta,rows = dataset()
     tok = AutoTokenizer.from_pretrained(cfg["model"],local_files_only=True)
     tok.padding_side = "left"

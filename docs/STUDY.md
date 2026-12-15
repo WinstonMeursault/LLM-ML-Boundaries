@@ -13,7 +13,7 @@ We used the archive's processed Cleveland and Hungarian files. We retained age, 
 | Cleveland | 303 | 303 | 139 | 164 |
 | Hungary | 294 | 261 | 98 | 163 |
 
-Eight of the 33 excluded Hungarian rows were positive. This selection limits external validity. The retained records have no exact matches on all ten features within or between centers. Distinct records do not prove distinct identities. See the [audit](../audit_centers.log).
+Eight of the 33 excluded Hungarian rows were positive. This selection limits external validity. The retained records have no exact matches on all ten features within or between centers. Distinct records do not prove distinct identities. See the [audit](../results/audit/audit_centers.log).
 
 ## A. Missing information at prediction time
 
