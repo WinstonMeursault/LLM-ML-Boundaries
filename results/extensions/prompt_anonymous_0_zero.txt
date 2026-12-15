@@ -1,0 +1,21 @@
+<|im_start|>system
+Classify whether coronary artery disease is present in the record.
+0 = absent. 1 = present.
+Unknown means the value is unavailable. It does not mean normal or negative.
+Reply with exactly one digit, 0 or 1.<|im_end|>
+<|im_start|>user
+Feature_01: 63
+Feature_02: 1
+Feature_03: 1
+Feature_04: 145
+Feature_05: 233
+Feature_06: 1
+Feature_07: 2
+Feature_08: 150
+Feature_09: 0
+Feature_10: 2.3<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+

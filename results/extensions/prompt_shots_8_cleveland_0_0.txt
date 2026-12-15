@@ -1,0 +1,125 @@
+<|im_start|>system
+Classify whether coronary artery disease is present in the record.
+0 = absent. 1 = present.
+Unknown means the value is unavailable. It does not mean normal or negative.
+Reply with exactly one digit, 0 or 1.<|im_end|>
+<|im_start|>user
+Age (years): 48
+Sex: Male
+Chest pain type: Non-anginal pain
+Resting blood pressure (mm Hg): 124
+Serum cholesterol (mg/dL): 255
+Fasting blood sugar above 120 mg/dL: Yes
+Resting ECG: Normal
+Maximum heart rate achieved (bpm): 175
+Exercise-induced angina: No
+ST depression induced by exercise relative to rest: 0<|im_end|>
+<|im_start|>assistant
+0<|im_end|>
+<|im_start|>user
+Age (years): 68
+Sex: Male
+Chest pain type: Asymptomatic
+Resting blood pressure (mm Hg): 144
+Serum cholesterol (mg/dL): 193
+Fasting blood sugar above 120 mg/dL: Yes
+Resting ECG: Normal
+Maximum heart rate achieved (bpm): 141
+Exercise-induced angina: No
+ST depression induced by exercise relative to rest: 3.4<|im_end|>
+<|im_start|>assistant
+1<|im_end|>
+<|im_start|>user
+Age (years): 46
+Sex: Female
+Chest pain type: Asymptomatic
+Resting blood pressure (mm Hg): 138
+Serum cholesterol (mg/dL): 243
+Fasting blood sugar above 120 mg/dL: No
+Resting ECG: Left ventricular hypertrophy
+Maximum heart rate achieved (bpm): 152
+Exercise-induced angina: Yes
+ST depression induced by exercise relative to rest: 0<|im_end|>
+<|im_start|>assistant
+0<|im_end|>
+<|im_start|>user
+Age (years): 39
+Sex: Male
+Chest pain type: Asymptomatic
+Resting blood pressure (mm Hg): 118
+Serum cholesterol (mg/dL): 219
+Fasting blood sugar above 120 mg/dL: No
+Resting ECG: Normal
+Maximum heart rate achieved (bpm): 140
+Exercise-induced angina: No
+ST depression induced by exercise relative to rest: 1.2<|im_end|>
+<|im_start|>assistant
+1<|im_end|>
+<|im_start|>user
+Age (years): 66
+Sex: Male
+Chest pain type: Asymptomatic
+Resting blood pressure (mm Hg): 160
+Serum cholesterol (mg/dL): 228
+Fasting blood sugar above 120 mg/dL: No
+Resting ECG: Left ventricular hypertrophy
+Maximum heart rate achieved (bpm): 138
+Exercise-induced angina: No
+ST depression induced by exercise relative to rest: 2.3<|im_end|>
+<|im_start|>assistant
+0<|im_end|>
+<|im_start|>user
+Age (years): 41
+Sex: Male
+Chest pain type: Asymptomatic
+Resting blood pressure (mm Hg): 110
+Serum cholesterol (mg/dL): 172
+Fasting blood sugar above 120 mg/dL: No
+Resting ECG: Left ventricular hypertrophy
+Maximum heart rate achieved (bpm): 158
+Exercise-induced angina: No
+ST depression induced by exercise relative to rest: 0<|im_end|>
+<|im_start|>assistant
+1<|im_end|>
+<|im_start|>user
+Age (years): 71
+Sex: Female
+Chest pain type: Atypical angina
+Resting blood pressure (mm Hg): 160
+Serum cholesterol (mg/dL): 302
+Fasting blood sugar above 120 mg/dL: No
+Resting ECG: Normal
+Maximum heart rate achieved (bpm): 162
+Exercise-induced angina: No
+ST depression induced by exercise relative to rest: 0.4<|im_end|>
+<|im_start|>assistant
+0<|im_end|>
+<|im_start|>user
+Age (years): 62
+Sex: Female
+Chest pain type: Asymptomatic
+Resting blood pressure (mm Hg): 140
+Serum cholesterol (mg/dL): 268
+Fasting blood sugar above 120 mg/dL: No
+Resting ECG: Left ventricular hypertrophy
+Maximum heart rate achieved (bpm): 160
+Exercise-induced angina: No
+ST depression induced by exercise relative to rest: 3.6<|im_end|>
+<|im_start|>assistant
+1<|im_end|>
+<|im_start|>user
+Age (years): 48
+Sex: Female
+Chest pain type: Non-anginal pain
+Resting blood pressure (mm Hg): 130
+Serum cholesterol (mg/dL): 275
+Fasting blood sugar above 120 mg/dL: No
+Resting ECG: Normal
+Maximum heart rate achieved (bpm): 139
+Exercise-induced angina: No
+ST depression induced by exercise relative to rest: 0.2<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+

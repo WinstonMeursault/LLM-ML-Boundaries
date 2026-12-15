@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+.setup/
+models/
+*.safetensors
+*.gguf
+*.tmp
+/uv.exe
+/env.cmd
+/data/raw/
+/Final Ass.md
+/C2 实验设计.md
+/results/pilot/ml_initial.log

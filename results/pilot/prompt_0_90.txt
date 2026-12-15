@@ -1,0 +1,21 @@
+<|im_start|>system
+Classify whether coronary artery disease is present in the record.
+0 = absent. 1 = present.
+Unknown means the value is unavailable. It does not mean normal or negative.
+Reply with exactly one digit, 0 or 1.<|im_end|>
+<|im_start|>user
+Age (years): Unknown
+Sex: Unknown
+Chest pain type: Unknown
+Resting blood pressure (mm Hg): Unknown
+Serum cholesterol (mg/dL): Unknown
+Fasting blood sugar above 120 mg/dL: Unknown
+Resting ECG: Unknown
+Maximum heart rate achieved (bpm): Unknown
+Exercise-induced angina: Unknown
+ST depression induced by exercise relative to rest: Unknown<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+

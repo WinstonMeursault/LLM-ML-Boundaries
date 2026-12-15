@@ -1,0 +1,231 @@
+2.14.1+cu130 5.27.1 NVIDIA GeForce RTX 5080 Laptop GPU [15, 16]
+Tue Dec 15 11:47:14 2026 1 61 zero 7754
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+zero 512 31.2
+zero 1024 51.3
+zero 1536 71.1
+zero 2048 91.1
+zero 2560 111.1
+zero 3072 131.1
+zero 3584 151.3
+zero 4096 171.3
+zero 4608 191.2
+zero 5120 211.4
+zero 5632 231.5
+zero 6144 251.8
+zero 6656 272.0
+zero 7168 292.4
+zero 7680 312.5
+saved zero 14502 315.2 9084
+Tue Dec 15 11:52:27 2026 2 61 cleveland_0_0 1876
+cleveland_0_0 512 79.3
+cleveland_0_0 1024 152.5
+cleveland_0_0 1536 225.8
+saved cleveland_0_0 3128 274.1 9084
+Tue Dec 15 11:57:01 2026 3 61 cleveland_0_1 1876
+cleveland_0_1 512 79.4
+cleveland_0_1 1024 152.6
+cleveland_0_1 1536 226.1
+saved cleveland_0_1 3128 274.4 9084
+Tue Dec 15 12:01:35 2026 4 61 cleveland_0_2 1876
+cleveland_0_2 512 79.2
+cleveland_0_2 1024 152.3
+cleveland_0_2 1536 225.5
+saved cleveland_0_2 3128 273.7 9084
+Tue Dec 15 12:06:09 2026 5 61 cleveland_0_3 1876
+cleveland_0_3 512 79.1
+cleveland_0_3 1024 152.1
+cleveland_0_3 1536 225.2
+saved cleveland_0_3 3128 273.4 9084
+Tue Dec 15 12:10:43 2026 6 61 cleveland_0_4 1876
+cleveland_0_4 512 80.3
+cleveland_0_4 1024 153.9
+cleveland_0_4 1536 227.8
+saved cleveland_0_4 3128 276.5 9084
+Tue Dec 15 12:15:19 2026 7 61 cleveland_0_5 1876
+cleveland_0_5 512 80.3
+cleveland_0_5 1024 154.0
+cleveland_0_5 1536 227.7
+saved cleveland_0_5 3128 276.5 9084
+Tue Dec 15 12:19:56 2026 8 61 cleveland_1_0 1821
+cleveland_1_0 512 80.5
+cleveland_1_0 1024 153.1
+cleveland_1_0 1536 225.5
+saved cleveland_1_0 3128 266.5 9084
+Tue Dec 15 12:24:22 2026 9 61 cleveland_1_1 1821
+cleveland_1_1 512 80.4
+cleveland_1_1 1024 152.7
+cleveland_1_1 1536 225.5
+saved cleveland_1_1 3128 266.2 9084
+Tue Dec 15 12:28:48 2026 10 61 cleveland_1_2 1821
+cleveland_1_2 512 77.7
+cleveland_1_2 1024 149.5
+cleveland_1_2 1536 221.4
+saved cleveland_1_2 3128 261.1 9084
+Tue Dec 15 12:33:09 2026 11 61 cleveland_1_3 1821
+cleveland_1_3 512 77.9
+cleveland_1_3 1024 149.8
+cleveland_1_3 1536 221.6
+saved cleveland_1_3 3128 261.3 9084
+Tue Dec 15 12:37:31 2026 12 61 cleveland_1_4 1821
+cleveland_1_4 512 78.0
+cleveland_1_4 1024 149.8
+cleveland_1_4 1536 221.6
+saved cleveland_1_4 3128 261.3 9084
+Tue Dec 15 12:41:52 2026 13 61 cleveland_1_5 1821
+cleveland_1_5 512 77.8
+cleveland_1_5 1024 149.7
+cleveland_1_5 1536 221.6
+saved cleveland_1_5 3128 261.3 9084
+Tue Dec 15 12:46:13 2026 14 61 cleveland_2_0 1823
+cleveland_2_0 512 81.8
+cleveland_2_0 1024 154.7
+cleveland_2_0 1536 227.4
+saved cleveland_2_0 3128 269.5 9084
+Tue Dec 15 12:50:43 2026 15 61 cleveland_2_1 1823
+cleveland_2_1 512 81.4
+cleveland_2_1 1024 155.7
+cleveland_2_1 1536 228.4
+saved cleveland_2_1 3128 270.0 9084
+Tue Dec 15 12:55:13 2026 16 61 cleveland_2_2 1823
+cleveland_2_2 512 79.4
+cleveland_2_2 1024 153.5
+cleveland_2_2 1536 227.2
+saved cleveland_2_2 3128 268.9 9084
+Tue Dec 15 12:59:42 2026 17 61 cleveland_2_3 1823
+cleveland_2_3 512 79.8
+cleveland_2_3 1024 153.8
+cleveland_2_3 1536 227.9
+saved cleveland_2_3 3128 269.6 9084
+Tue Dec 15 13:04:11 2026 18 61 cleveland_2_4 1823
+cleveland_2_4 512 83.4
+cleveland_2_4 1024 158.4
+cleveland_2_4 1536 234.3
+saved cleveland_2_4 3128 278.3 9084
+Tue Dec 15 13:08:50 2026 19 61 cleveland_2_5 1823
+cleveland_2_5 512 82.5
+cleveland_2_5 1024 157.5
+cleveland_2_5 1536 233.7
+saved cleveland_2_5 3128 277.7 9084
+Tue Dec 15 13:13:27 2026 20 61 cleveland_3_0 1787
+cleveland_3_0 512 79.4
+cleveland_3_0 1024 151.5
+cleveland_3_0 1536 223.8
+saved cleveland_3_0 3081 259.1 9084
+Tue Dec 15 13:17:47 2026 21 61 cleveland_3_1 1787
+cleveland_3_1 512 79.3
+cleveland_3_1 1024 151.5
+cleveland_3_1 1536 223.8
+saved cleveland_3_1 3081 259.9 9084
+Tue Dec 15 13:22:07 2026 22 61 cleveland_3_2 1787
+cleveland_3_2 512 79.5
+cleveland_3_2 1024 151.7
+cleveland_3_2 1536 225.0
+saved cleveland_3_2 3081 260.8 9084
+Tue Dec 15 13:26:28 2026 23 61 cleveland_3_3 1787
+cleveland_3_3 512 79.8
+cleveland_3_3 1024 152.0
+cleveland_3_3 1536 224.3
+saved cleveland_3_3 3081 260.4 9084
+Tue Dec 15 13:30:48 2026 24 61 cleveland_3_4 1787
+cleveland_3_4 512 83.1
+cleveland_3_4 1024 158.9
+cleveland_3_4 1536 235.2
+saved cleveland_3_4 3081 273.9 9084
+Tue Dec 15 13:35:22 2026 25 61 cleveland_3_5 1787
+cleveland_3_5 512 83.0
+cleveland_3_5 1024 159.5
+cleveland_3_5 1536 235.9
+saved cleveland_3_5 3081 274.6 9084
+Tue Dec 15 13:39:56 2026 26 61 cleveland_4_0 1814
+cleveland_4_0 512 78.3
+cleveland_4_0 1024 150.4
+cleveland_4_0 1536 222.6
+saved cleveland_4_0 3081 261.4 9084
+Tue Dec 15 13:44:18 2026 27 61 cleveland_4_1 1814
+cleveland_4_1 512 79.3
+cleveland_4_1 1024 151.5
+cleveland_4_1 1536 223.7
+saved cleveland_4_1 3081 262.5 9084
+Tue Dec 15 13:48:40 2026 28 61 cleveland_4_2 1814
+cleveland_4_2 512 78.8
+cleveland_4_2 1024 150.8
+cleveland_4_2 1536 222.9
+saved cleveland_4_2 3081 261.7 9084
+Tue Dec 15 13:53:02 2026 29 61 cleveland_4_3 1814
+cleveland_4_3 512 78.7
+cleveland_4_3 1024 150.7
+cleveland_4_3 1536 222.6
+saved cleveland_4_3 3081 261.4 9084
+Tue Dec 15 13:57:24 2026 30 61 cleveland_4_4 1814
+cleveland_4_4 512 78.6
+cleveland_4_4 1024 150.4
+cleveland_4_4 1536 222.2
+saved cleveland_4_4 3081 260.9 9084
+Tue Dec 15 14:01:45 2026 31 61 cleveland_4_5 1814
+cleveland_4_5 512 78.6
+cleveland_4_5 1024 150.4
+cleveland_4_5 1536 222.3
+saved cleveland_4_5 3081 261.0 9084
+Tue Dec 15 14:06:00 2026 32 61 hungarian_0_0 356
+saved hungarian_0_0 356 50.8 9084
+Tue Dec 15 14:06:51 2026 33 61 hungarian_0_1 356
+saved hungarian_0_1 356 50.8 9084
+Tue Dec 15 14:07:41 2026 34 61 hungarian_0_2 356
+saved hungarian_0_2 356 50.9 9084
+Tue Dec 15 14:08:32 2026 35 61 hungarian_0_3 356
+saved hungarian_0_3 356 50.8 9084
+Tue Dec 15 14:09:23 2026 36 61 hungarian_0_4 356
+saved hungarian_0_4 356 50.9 9084
+Tue Dec 15 14:10:14 2026 37 61 hungarian_0_5 356
+saved hungarian_0_5 356 50.9 9084
+Tue Dec 15 14:11:05 2026 38 61 hungarian_1_0 355
+saved hungarian_1_0 355 50.7 9084
+Tue Dec 15 14:11:56 2026 39 61 hungarian_1_1 355
+saved hungarian_1_1 355 50.5 9084
+Tue Dec 15 14:12:46 2026 40 61 hungarian_1_2 355
+saved hungarian_1_2 355 50.7 9084
+Tue Dec 15 14:13:37 2026 41 61 hungarian_1_3 355
+saved hungarian_1_3 355 50.7 9084
+Tue Dec 15 14:14:28 2026 42 61 hungarian_1_4 355
+saved hungarian_1_4 355 50.7 9084
+Tue Dec 15 14:15:18 2026 43 61 hungarian_1_5 355
+saved hungarian_1_5 355 50.8 9084
+Tue Dec 15 14:16:09 2026 44 61 hungarian_2_0 355
+saved hungarian_2_0 355 50.7 9084
+Tue Dec 15 14:17:00 2026 45 61 hungarian_2_1 355
+saved hungarian_2_1 355 50.7 9084
+Tue Dec 15 14:17:50 2026 46 61 hungarian_2_2 355
+saved hungarian_2_2 355 50.6 9084
+Tue Dec 15 14:18:41 2026 47 61 hungarian_2_3 355
+saved hungarian_2_3 355 50.7 9084
+Tue Dec 15 14:19:32 2026 48 61 hungarian_2_4 355
+saved hungarian_2_4 355 50.7 9084
+Tue Dec 15 14:20:23 2026 49 61 hungarian_2_5 355
+saved hungarian_2_5 355 50.8 9084
+Tue Dec 15 14:21:13 2026 50 61 hungarian_3_0 355
+saved hungarian_3_0 355 50.9 9084
+Tue Dec 15 14:22:04 2026 51 61 hungarian_3_1 355
+saved hungarian_3_1 355 50.8 9084
+Tue Dec 15 14:22:55 2026 52 61 hungarian_3_2 355
+saved hungarian_3_2 355 50.7 9084
+Tue Dec 15 14:23:46 2026 53 61 hungarian_3_3 355
+saved hungarian_3_3 355 50.6 9084
+Tue Dec 15 14:24:36 2026 54 61 hungarian_3_4 355
+saved hungarian_3_4 355 50.6 9084
+Tue Dec 15 14:25:27 2026 55 61 hungarian_3_5 355
+saved hungarian_3_5 355 50.6 9084
+Tue Dec 15 14:26:18 2026 56 61 hungarian_4_0 355
+saved hungarian_4_0 355 50.7 9084
+Tue Dec 15 14:27:08 2026 57 61 hungarian_4_1 355
+saved hungarian_4_1 355 50.7 9084
+Tue Dec 15 14:27:59 2026 58 61 hungarian_4_2 355
+saved hungarian_4_2 355 50.5 9084
+Tue Dec 15 14:28:50 2026 59 61 hungarian_4_3 355
+saved hungarian_4_3 355 50.6 9084
+Tue Dec 15 14:29:40 2026 60 61 hungarian_4_4 355
+saved hungarian_4_4 355 50.8 9084
+Tue Dec 15 14:30:31 2026 61 61 hungarian_4_5 355
+saved hungarian_4_5 355 50.8 9084
+GPU DONE

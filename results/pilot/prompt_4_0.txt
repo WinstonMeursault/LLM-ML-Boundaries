@@ -1,0 +1,73 @@
+<|im_start|>system
+Classify whether coronary artery disease is present in the record.
+0 = absent. 1 = present.
+Unknown means the value is unavailable. It does not mean normal or negative.
+Reply with exactly one digit, 0 or 1.<|im_end|>
+<|im_start|>user
+Age (years): 56
+Sex: Male
+Chest pain type: Atypical angina
+Resting blood pressure (mm Hg): 130
+Serum cholesterol (mg/dL): 221
+Fasting blood sugar above 120 mg/dL: No
+Resting ECG: Left ventricular hypertrophy
+Maximum heart rate achieved (bpm): 163
+Exercise-induced angina: No
+ST depression induced by exercise relative to rest: 0<|im_end|>
+<|im_start|>assistant
+0<|im_end|>
+<|im_start|>user
+Age (years): 64
+Sex: Male
+Chest pain type: Asymptomatic
+Resting blood pressure (mm Hg): 145
+Serum cholesterol (mg/dL): 212
+Fasting blood sugar above 120 mg/dL: No
+Resting ECG: Left ventricular hypertrophy
+Maximum heart rate achieved (bpm): 132
+Exercise-induced angina: No
+ST depression induced by exercise relative to rest: 2<|im_end|>
+<|im_start|>assistant
+1<|im_end|>
+<|im_start|>user
+Age (years): 51
+Sex: Male
+Chest pain type: Non-anginal pain
+Resting blood pressure (mm Hg): 94
+Serum cholesterol (mg/dL): 227
+Fasting blood sugar above 120 mg/dL: No
+Resting ECG: Normal
+Maximum heart rate achieved (bpm): 154
+Exercise-induced angina: Yes
+ST depression induced by exercise relative to rest: 0<|im_end|>
+<|im_start|>assistant
+0<|im_end|>
+<|im_start|>user
+Age (years): 48
+Sex: Male
+Chest pain type: Asymptomatic
+Resting blood pressure (mm Hg): 130
+Serum cholesterol (mg/dL): 256
+Fasting blood sugar above 120 mg/dL: Yes
+Resting ECG: Left ventricular hypertrophy
+Maximum heart rate achieved (bpm): 150
+Exercise-induced angina: Yes
+ST depression induced by exercise relative to rest: 0<|im_end|>
+<|im_start|>assistant
+1<|im_end|>
+<|im_start|>user
+Age (years): 48
+Sex: Male
+Chest pain type: Atypical angina
+Resting blood pressure (mm Hg): 110
+Serum cholesterol (mg/dL): 229
+Fasting blood sugar above 120 mg/dL: No
+Resting ECG: Normal
+Maximum heart rate achieved (bpm): 168
+Exercise-induced angina: No
+ST depression induced by exercise relative to rest: 1<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+

@@ -1,0 +1,887 @@
+{
+  "LR_32_0": {
+    "candidates": [
+      {
+        "logisticregression__alpha": 100.0
+      },
+      {
+        "logisticregression__alpha": 10.0
+      },
+      {
+        "logisticregression__alpha": 1.0
+      },
+      {
+        "logisticregression__alpha": 0.1
+      }
+    ],
+    "auc_by_init": [
+      [
+        0.6755555555555555,
+        0.6866666666666666,
+        0.6911111111111112,
+        0.6866666666666666
+      ]
+    ],
+    "selected": {
+      "logisticregression__alpha": 1.0
+    }
+  },
+  "RF_32_0": {
+    "candidates": [
+      {
+        "randomforestclassifier__max_depth": 4,
+        "randomforestclassifier__min_samples_leaf": 3
+      },
+      {
+        "randomforestclassifier__max_depth": 4,
+        "randomforestclassifier__min_samples_leaf": 8
+      },
+      {
+        "randomforestclassifier__max_depth": null,
+        "randomforestclassifier__min_samples_leaf": 3
+      },
+      {
+        "randomforestclassifier__max_depth": null,
+        "randomforestclassifier__min_samples_leaf": 8
+      }
+    ],
+    "auc_by_init": [
+      [
+        0.8666666666666667,
+        0.6044444444444445,
+        0.8666666666666667,
+        0.6044444444444445
+      ]
+    ],
+    "selected": {
+      "randomforestclassifier__max_depth": 4,
+      "randomforestclassifier__min_samples_leaf": 3
+    }
+  },
+  "LR_64_0": {
+    "candidates": [
+      {
+        "logisticregression__alpha": 100.0
+      },
+      {
+        "logisticregression__alpha": 10.0
+      },
+      {
+        "logisticregression__alpha": 1.0
+      },
+      {
+        "logisticregression__alpha": 0.1
+      }
+    ],
+    "auc_by_init": [
+      [
+        0.7891133557800224,
+        0.798063973063973,
+        0.8483726150392817,
+        0.8779180695847363
+      ]
+    ],
+    "selected": {
+      "logisticregression__alpha": 0.1
+    }
+  },
+  "RF_64_0": {
+    "candidates": [
+      {
+        "randomforestclassifier__max_depth": 4,
+        "randomforestclassifier__min_samples_leaf": 3
+      },
+      {
+        "randomforestclassifier__max_depth": 4,
+        "randomforestclassifier__min_samples_leaf": 8
+      },
+      {
+        "randomforestclassifier__max_depth": null,
+        "randomforestclassifier__min_samples_leaf": 3
+      },
+      {
+        "randomforestclassifier__max_depth": null,
+        "randomforestclassifier__min_samples_leaf": 8
+      }
+    ],
+    "auc_by_init": [
+      [
+        0.8553310886644221,
+        0.8234567901234567,
+        0.8580527497194165,
+        0.8234567901234567
+      ]
+    ],
+    "selected": {
+      "randomforestclassifier__max_depth": null,
+      "randomforestclassifier__min_samples_leaf": 3
+    }
+  },
+  "LR_128_0": {
+    "candidates": [
+      {
+        "logisticregression__alpha": 100.0
+      },
+      {
+        "logisticregression__alpha": 10.0
+      },
+      {
+        "logisticregression__alpha": 1.0
+      },
+      {
+        "logisticregression__alpha": 0.1
+      }
+    ],
+    "auc_by_init": [
+      [
+        0.8309687261632343,
+        0.8445461479786424,
+        0.8459191456903127,
+        0.8374904652936689
+      ]
+    ],
+    "selected": {
+      "logisticregression__alpha": 1.0
+    }
+  },
+  "RF_128_0": {
+    "candidates": [
+      {
+        "randomforestclassifier__max_depth": 4,
+        "randomforestclassifier__min_samples_leaf": 3
+      },
+      {
+        "randomforestclassifier__max_depth": 4,
+        "randomforestclassifier__min_samples_leaf": 8
+      },
+      {
+        "randomforestclassifier__max_depth": null,
+        "randomforestclassifier__min_samples_leaf": 3
+      },
+      {
+        "randomforestclassifier__max_depth": null,
+        "randomforestclassifier__min_samples_leaf": 8
+      }
+    ],
+    "auc_by_init": [
+      [
+        0.8475591151792524,
+        0.8435545385202136,
+        0.8417620137299772,
+        0.8435545385202136
+      ]
+    ],
+    "selected": {
+      "randomforestclassifier__max_depth": 4,
+      "randomforestclassifier__min_samples_leaf": 3
+    }
+  },
+  "LR_32_1": {
+    "candidates": [
+      {
+        "logisticregression__alpha": 100.0
+      },
+      {
+        "logisticregression__alpha": 10.0
+      },
+      {
+        "logisticregression__alpha": 1.0
+      },
+      {
+        "logisticregression__alpha": 0.1
+      }
+    ],
+    "auc_by_init": [
+      [
+        0.9088888888888889,
+        0.92,
+        0.9288888888888889,
+        0.9111111111111111
+      ]
+    ],
+    "selected": {
+      "logisticregression__alpha": 1.0
+    }
+  },
+  "RF_32_1": {
+    "candidates": [
+      {
+        "randomforestclassifier__max_depth": 4,
+        "randomforestclassifier__min_samples_leaf": 3
+      },
+      {
+        "randomforestclassifier__max_depth": 4,
+        "randomforestclassifier__min_samples_leaf": 8
+      },
+      {
+        "randomforestclassifier__max_depth": null,
+        "randomforestclassifier__min_samples_leaf": 3
+      },
+      {
+        "randomforestclassifier__max_depth": null,
+        "randomforestclassifier__min_samples_leaf": 8
+      }
+    ],
+    "auc_by_init": [
+      [
+        0.8244444444444444,
+        0.87,
+        0.8244444444444444,
+        0.87
+      ]
+    ],
+    "selected": {
+      "randomforestclassifier__max_depth": 4,
+      "randomforestclassifier__min_samples_leaf": 8
+    }
+  },
+  "LR_64_1": {
+    "candidates": [
+      {
+        "logisticregression__alpha": 100.0
+      },
+      {
+        "logisticregression__alpha": 10.0
+      },
+      {
+        "logisticregression__alpha": 1.0
+      },
+      {
+        "logisticregression__alpha": 0.1
+      }
+    ],
+    "auc_by_init": [
+      [
+        0.890628507295174,
+        0.8875982042648709,
+        0.8783389450056118,
+        0.8722222222222221
+      ]
+    ],
+    "selected": {
+      "logisticregression__alpha": 100.0
+    }
+  },
+  "RF_64_1": {
+    "candidates": [
+      {
+        "randomforestclassifier__max_depth": 4,
+        "randomforestclassifier__min_samples_leaf": 3
+      },
+      {
+        "randomforestclassifier__max_depth": 4,
+        "randomforestclassifier__min_samples_leaf": 8
+      },
+      {
+        "randomforestclassifier__max_depth": null,
+        "randomforestclassifier__min_samples_leaf": 3
+      },
+      {
+        "randomforestclassifier__max_depth": null,
+        "randomforestclassifier__min_samples_leaf": 8
+      }
+    ],
+    "auc_by_init": [
+      [
+        0.8753086419753086,
+        0.8814814814814816,
+        0.8753086419753086,
+        0.8814814814814816
+      ]
+    ],
+    "selected": {
+      "randomforestclassifier__max_depth": 4,
+      "randomforestclassifier__min_samples_leaf": 8
+    }
+  },
+  "LR_128_1": {
+    "candidates": [
+      {
+        "logisticregression__alpha": 100.0
+      },
+      {
+        "logisticregression__alpha": 10.0
+      },
+      {
+        "logisticregression__alpha": 1.0
+      },
+      {
+        "logisticregression__alpha": 0.1
+      }
+    ],
+    "auc_by_init": [
+      [
+        0.873302822273074,
+        0.8743325705568269,
+        0.876048817696415,
+        0.8641876430205949
+      ]
+    ],
+    "selected": {
+      "logisticregression__alpha": 1.0
+    }
+  },
+  "RF_128_1": {
+    "candidates": [
+      {
+        "randomforestclassifier__max_depth": 4,
+        "randomforestclassifier__min_samples_leaf": 3
+      },
+      {
+        "randomforestclassifier__max_depth": 4,
+        "randomforestclassifier__min_samples_leaf": 8
+      },
+      {
+        "randomforestclassifier__max_depth": null,
+        "randomforestclassifier__min_samples_leaf": 3
+      },
+      {
+        "randomforestclassifier__max_depth": null,
+        "randomforestclassifier__min_samples_leaf": 8
+      }
+    ],
+    "auc_by_init": [
+      [
+        0.8763539282990084,
+        0.8734172387490465,
+        0.8726544622425628,
+        0.8734172387490465
+      ]
+    ],
+    "selected": {
+      "randomforestclassifier__max_depth": 4,
+      "randomforestclassifier__min_samples_leaf": 3
+    }
+  },
+  "LR_32_2": {
+    "candidates": [
+      {
+        "logisticregression__alpha": 100.0
+      },
+      {
+        "logisticregression__alpha": 10.0
+      },
+      {
+        "logisticregression__alpha": 1.0
+      },
+      {
+        "logisticregression__alpha": 0.1
+      }
+    ],
+    "auc_by_init": [
+      [
+        0.8177777777777778,
+        0.8177777777777778,
+        0.7488888888888888,
+        0.6311111111111112
+      ]
+    ],
+    "selected": {
+      "logisticregression__alpha": 100.0
+    }
+  },
+  "RF_32_2": {
+    "candidates": [
+      {
+        "randomforestclassifier__max_depth": 4,
+        "randomforestclassifier__min_samples_leaf": 3
+      },
+      {
+        "randomforestclassifier__max_depth": 4,
+        "randomforestclassifier__min_samples_leaf": 8
+      },
+      {
+        "randomforestclassifier__max_depth": null,
+        "randomforestclassifier__min_samples_leaf": 3
+      },
+      {
+        "randomforestclassifier__max_depth": null,
+        "randomforestclassifier__min_samples_leaf": 8
+      }
+    ],
+    "auc_by_init": [
+      [
+        0.7600000000000001,
+        0.7688888888888888,
+        0.7600000000000001,
+        0.7688888888888888
+      ]
+    ],
+    "selected": {
+      "randomforestclassifier__max_depth": 4,
+      "randomforestclassifier__min_samples_leaf": 8
+    }
+  },
+  "LR_64_2": {
+    "candidates": [
+      {
+        "logisticregression__alpha": 100.0
+      },
+      {
+        "logisticregression__alpha": 10.0
+      },
+      {
+        "logisticregression__alpha": 1.0
+      },
+      {
+        "logisticregression__alpha": 0.1
+      }
+    ],
+    "auc_by_init": [
+      [
+        0.8388888888888889,
+        0.8505050505050505,
+        0.8439955106621774,
+        0.7863355780022445
+      ]
+    ],
+    "selected": {
+      "logisticregression__alpha": 10.0
+    }
+  },
+  "RF_64_2": {
+    "candidates": [
+      {
+        "randomforestclassifier__max_depth": 4,
+        "randomforestclassifier__min_samples_leaf": 3
+      },
+      {
+        "randomforestclassifier__max_depth": 4,
+        "randomforestclassifier__min_samples_leaf": 8
+      },
+      {
+        "randomforestclassifier__max_depth": null,
+        "randomforestclassifier__min_samples_leaf": 3
+      },
+      {
+        "randomforestclassifier__max_depth": null,
+        "randomforestclassifier__min_samples_leaf": 8
+      }
+    ],
+    "auc_by_init": [
+      [
+        0.8667227833894501,
+        0.8884118967452301,
+        0.869753086419753,
+        0.8884118967452301
+      ]
+    ],
+    "selected": {
+      "randomforestclassifier__max_depth": 4,
+      "randomforestclassifier__min_samples_leaf": 8
+    }
+  },
+  "LR_128_2": {
+    "candidates": [
+      {
+        "logisticregression__alpha": 100.0
+      },
+      {
+        "logisticregression__alpha": 10.0
+      },
+      {
+        "logisticregression__alpha": 1.0
+      },
+      {
+        "logisticregression__alpha": 0.1
+      }
+    ],
+    "auc_by_init": [
+      [
+        0.8573989321128909,
+        0.8684973302822273,
+        0.8607170099160945,
+        0.8614797864225782
+      ]
+    ],
+    "selected": {
+      "logisticregression__alpha": 10.0
+    }
+  },
+  "RF_128_2": {
+    "candidates": [
+      {
+        "randomforestclassifier__max_depth": 4,
+        "randomforestclassifier__min_samples_leaf": 3
+      },
+      {
+        "randomforestclassifier__max_depth": 4,
+        "randomforestclassifier__min_samples_leaf": 8
+      },
+      {
+        "randomforestclassifier__max_depth": null,
+        "randomforestclassifier__min_samples_leaf": 3
+      },
+      {
+        "randomforestclassifier__max_depth": null,
+        "randomforestclassifier__min_samples_leaf": 8
+      }
+    ],
+    "auc_by_init": [
+      [
+        0.8698703279938979,
+        0.8712051868802441,
+        0.8721586575133485,
+        0.8704424103737605
+      ]
+    ],
+    "selected": {
+      "randomforestclassifier__max_depth": null,
+      "randomforestclassifier__min_samples_leaf": 3
+    }
+  },
+  "LR_32_3": {
+    "candidates": [
+      {
+        "logisticregression__alpha": 100.0
+      },
+      {
+        "logisticregression__alpha": 10.0
+      },
+      {
+        "logisticregression__alpha": 1.0
+      },
+      {
+        "logisticregression__alpha": 0.1
+      }
+    ],
+    "auc_by_init": [
+      [
+        0.8066666666666666,
+        0.8066666666666666,
+        0.8111111111111112,
+        0.7999999999999999
+      ]
+    ],
+    "selected": {
+      "logisticregression__alpha": 1.0
+    }
+  },
+  "RF_32_3": {
+    "candidates": [
+      {
+        "randomforestclassifier__max_depth": 4,
+        "randomforestclassifier__min_samples_leaf": 3
+      },
+      {
+        "randomforestclassifier__max_depth": 4,
+        "randomforestclassifier__min_samples_leaf": 8
+      },
+      {
+        "randomforestclassifier__max_depth": null,
+        "randomforestclassifier__min_samples_leaf": 3
+      },
+      {
+        "randomforestclassifier__max_depth": null,
+        "randomforestclassifier__min_samples_leaf": 8
+      }
+    ],
+    "auc_by_init": [
+      [
+        0.7600000000000001,
+        0.7833333333333335,
+        0.7600000000000001,
+        0.7833333333333335
+      ]
+    ],
+    "selected": {
+      "randomforestclassifier__max_depth": 4,
+      "randomforestclassifier__min_samples_leaf": 8
+    }
+  },
+  "LR_64_3": {
+    "candidates": [
+      {
+        "logisticregression__alpha": 100.0
+      },
+      {
+        "logisticregression__alpha": 10.0
+      },
+      {
+        "logisticregression__alpha": 1.0
+      },
+      {
+        "logisticregression__alpha": 0.1
+      }
+    ],
+    "auc_by_init": [
+      [
+        0.8400392817059483,
+        0.8520763187429855,
+        0.8747194163860831,
+        0.9028619528619529
+      ]
+    ],
+    "selected": {
+      "logisticregression__alpha": 0.1
+    }
+  },
+  "RF_64_3": {
+    "candidates": [
+      {
+        "randomforestclassifier__max_depth": 4,
+        "randomforestclassifier__min_samples_leaf": 3
+      },
+      {
+        "randomforestclassifier__max_depth": 4,
+        "randomforestclassifier__min_samples_leaf": 8
+      },
+      {
+        "randomforestclassifier__max_depth": null,
+        "randomforestclassifier__min_samples_leaf": 3
+      },
+      {
+        "randomforestclassifier__max_depth": null,
+        "randomforestclassifier__min_samples_leaf": 8
+      }
+    ],
+    "auc_by_init": [
+      [
+        0.8633557800224466,
+        0.8637485970819304,
+        0.8633557800224466,
+        0.8637485970819304
+      ]
+    ],
+    "selected": {
+      "randomforestclassifier__max_depth": 4,
+      "randomforestclassifier__min_samples_leaf": 8
+    }
+  },
+  "LR_128_3": {
+    "candidates": [
+      {
+        "logisticregression__alpha": 100.0
+      },
+      {
+        "logisticregression__alpha": 10.0
+      },
+      {
+        "logisticregression__alpha": 1.0
+      },
+      {
+        "logisticregression__alpha": 0.1
+      }
+    ],
+    "auc_by_init": [
+      [
+        0.8363844393592678,
+        0.8587719298245613,
+        0.8596491228070176,
+        0.8516399694889398
+      ]
+    ],
+    "selected": {
+      "logisticregression__alpha": 1.0
+    }
+  },
+  "RF_128_3": {
+    "candidates": [
+      {
+        "randomforestclassifier__max_depth": 4,
+        "randomforestclassifier__min_samples_leaf": 3
+      },
+      {
+        "randomforestclassifier__max_depth": 4,
+        "randomforestclassifier__min_samples_leaf": 8
+      },
+      {
+        "randomforestclassifier__max_depth": null,
+        "randomforestclassifier__min_samples_leaf": 3
+      },
+      {
+        "randomforestclassifier__max_depth": null,
+        "randomforestclassifier__min_samples_leaf": 8
+      }
+    ],
+    "auc_by_init": [
+      [
+        0.8529366895499618,
+        0.8455377574370709,
+        0.8485125858123569,
+        0.8455377574370709
+      ]
+    ],
+    "selected": {
+      "randomforestclassifier__max_depth": 4,
+      "randomforestclassifier__min_samples_leaf": 3
+    }
+  },
+  "LR_32_4": {
+    "candidates": [
+      {
+        "logisticregression__alpha": 100.0
+      },
+      {
+        "logisticregression__alpha": 10.0
+      },
+      {
+        "logisticregression__alpha": 1.0
+      },
+      {
+        "logisticregression__alpha": 0.1
+      }
+    ],
+    "auc_by_init": [
+      [
+        0.8444444444444444,
+        0.8444444444444444,
+        0.8444444444444444,
+        0.7600000000000001
+      ]
+    ],
+    "selected": {
+      "logisticregression__alpha": 100.0
+    }
+  },
+  "RF_32_4": {
+    "candidates": [
+      {
+        "randomforestclassifier__max_depth": 4,
+        "randomforestclassifier__min_samples_leaf": 3
+      },
+      {
+        "randomforestclassifier__max_depth": 4,
+        "randomforestclassifier__min_samples_leaf": 8
+      },
+      {
+        "randomforestclassifier__max_depth": null,
+        "randomforestclassifier__min_samples_leaf": 3
+      },
+      {
+        "randomforestclassifier__max_depth": null,
+        "randomforestclassifier__min_samples_leaf": 8
+      }
+    ],
+    "auc_by_init": [
+      [
+        0.8444444444444444,
+        0.8577777777777778,
+        0.8444444444444444,
+        0.8577777777777778
+      ]
+    ],
+    "selected": {
+      "randomforestclassifier__max_depth": 4,
+      "randomforestclassifier__min_samples_leaf": 8
+    }
+  },
+  "LR_64_4": {
+    "candidates": [
+      {
+        "logisticregression__alpha": 100.0
+      },
+      {
+        "logisticregression__alpha": 10.0
+      },
+      {
+        "logisticregression__alpha": 1.0
+      },
+      {
+        "logisticregression__alpha": 0.1
+      }
+    ],
+    "auc_by_init": [
+      [
+        0.7954826038159372,
+        0.8007575757575758,
+        0.7517957351290684,
+        0.7102132435465768
+      ]
+    ],
+    "selected": {
+      "logisticregression__alpha": 10.0
+    }
+  },
+  "RF_64_4": {
+    "candidates": [
+      {
+        "randomforestclassifier__max_depth": 4,
+        "randomforestclassifier__min_samples_leaf": 3
+      },
+      {
+        "randomforestclassifier__max_depth": 4,
+        "randomforestclassifier__min_samples_leaf": 8
+      },
+      {
+        "randomforestclassifier__max_depth": null,
+        "randomforestclassifier__min_samples_leaf": 3
+      },
+      {
+        "randomforestclassifier__max_depth": null,
+        "randomforestclassifier__min_samples_leaf": 8
+      }
+    ],
+    "auc_by_init": [
+      [
+        0.7951739618406285,
+        0.8397306397306398,
+        0.7979517396184063,
+        0.8397306397306398
+      ]
+    ],
+    "selected": {
+      "randomforestclassifier__max_depth": 4,
+      "randomforestclassifier__min_samples_leaf": 8
+    }
+  },
+  "LR_128_4": {
+    "candidates": [
+      {
+        "logisticregression__alpha": 100.0
+      },
+      {
+        "logisticregression__alpha": 10.0
+      },
+      {
+        "logisticregression__alpha": 1.0
+      },
+      {
+        "logisticregression__alpha": 0.1
+      }
+    ],
+    "auc_by_init": [
+      [
+        0.8150648360030511,
+        0.8313501144164759,
+        0.8312356979405034,
+        0.8297482837528604
+      ]
+    ],
+    "selected": {
+      "logisticregression__alpha": 10.0
+    }
+  },
+  "RF_128_4": {
+    "candidates": [
+      {
+        "randomforestclassifier__max_depth": 4,
+        "randomforestclassifier__min_samples_leaf": 3
+      },
+      {
+        "randomforestclassifier__max_depth": 4,
+        "randomforestclassifier__min_samples_leaf": 8
+      },
+      {
+        "randomforestclassifier__max_depth": null,
+        "randomforestclassifier__min_samples_leaf": 3
+      },
+      {
+        "randomforestclassifier__max_depth": null,
+        "randomforestclassifier__min_samples_leaf": 8
+      }
+    ],
+    "auc_by_init": [
+      [
+        0.8224256292906178,
+        0.8239511823035851,
+        0.8217009916094584,
+        0.8239511823035851
+      ]
+    ],
+    "selected": {
+      "randomforestclassifier__max_depth": 4,
+      "randomforestclassifier__min_samples_leaf": 8
+    }
+  }
+}

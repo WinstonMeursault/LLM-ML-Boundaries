@@ -1,0 +1,202 @@
+2.14.1+cu130 5.27.1 NVIDIA GeForce RTX 5080 Laptop GPU [15, 16]
+Tue Dec 15 14:37:42 2026 1 /31 zero new 8031 of 41814
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+zero 512 21.8
+zero 1024 41.7
+zero 1536 62.1
+zero 2048 82.6
+zero 2560 103.1
+zero 3072 123.4
+zero 3584 144.1
+zero 4096 164.6
+zero 4608 184.6
+zero 5120 205.1
+zero 5632 225.5
+zero 6144 245.7
+zero 6656 266.2
+zero 7168 286.8
+zero 7680 307.5
+zero 8031 321.6
+saved zero 41814 321.7 9084
+Tue Dec 15 14:43:04 2026 2 /31 cleveland_0_0 new 1751 of 8418
+cleveland_0_0 512 72.7
+cleveland_0_0 1024 145.6
+cleveland_0_0 1536 218.4
+cleveland_0_0 1751 249.0
+saved cleveland_0_0 8418 249.0 9084
+Tue Dec 15 14:47:13 2026 3 /31 cleveland_0_1 new 1751 of 8418
+cleveland_0_1 512 73.4
+cleveland_0_1 1024 146.7
+cleveland_0_1 1536 219.6
+cleveland_0_1 1751 250.1
+saved cleveland_0_1 8418 250.2 9084
+Tue Dec 15 14:51:23 2026 4 /31 cleveland_0_2 new 1751 of 8418
+cleveland_0_2 512 72.6
+cleveland_0_2 1024 145.3
+cleveland_0_2 1536 217.9
+cleveland_0_2 1751 248.4
+saved cleveland_0_2 8418 248.4 9084
+Tue Dec 15 14:55:31 2026 5 /31 cleveland_0_3 new 1751 of 8418
+cleveland_0_3 512 72.5
+cleveland_0_3 1024 145.0
+cleveland_0_3 1536 217.6
+cleveland_0_3 1751 248.1
+saved cleveland_0_3 8418 248.1 9084
+Tue Dec 15 14:59:40 2026 6 /31 cleveland_0_4 new 1751 of 8418
+cleveland_0_4 512 72.9
+cleveland_0_4 1024 145.9
+cleveland_0_4 1536 218.9
+cleveland_0_4 1751 249.6
+saved cleveland_0_4 8418 249.7 9084
+Tue Dec 15 15:03:49 2026 7 /31 cleveland_0_5 new 1751 of 8418
+cleveland_0_5 512 72.9
+cleveland_0_5 1024 146.0
+cleveland_0_5 1536 219.3
+cleveland_0_5 1751 250.0
+saved cleveland_0_5 8418 250.1 9084
+Tue Dec 15 15:07:59 2026 8 /31 cleveland_1_0 new 1670 of 8418
+cleveland_1_0 512 73.3
+cleveland_1_0 1024 147.6
+cleveland_1_0 1536 222.7
+cleveland_1_0 1670 242.3
+saved cleveland_1_0 8418 242.3 9084
+Tue Dec 15 15:12:02 2026 9 /31 cleveland_1_1 new 1670 of 8418
+cleveland_1_1 512 73.3
+cleveland_1_1 1024 147.6
+cleveland_1_1 1536 222.2
+cleveland_1_1 1670 241.4
+saved cleveland_1_1 8418 241.4 9084
+Tue Dec 15 15:16:03 2026 10 /31 cleveland_1_2 new 1670 of 8418
+cleveland_1_2 512 72.8
+cleveland_1_2 1024 145.5
+cleveland_1_2 1536 218.3
+cleveland_1_2 1670 237.3
+saved cleveland_1_2 8418 237.3 9084
+Tue Dec 15 15:20:00 2026 11 /31 cleveland_1_3 new 1670 of 8418
+cleveland_1_3 512 72.6
+cleveland_1_3 1024 145.3
+cleveland_1_3 1536 218.1
+cleveland_1_3 1670 237.1
+saved cleveland_1_3 8418 237.1 9084
+Tue Dec 15 15:23:57 2026 12 /31 cleveland_1_4 new 1670 of 8418
+cleveland_1_4 512 72.7
+cleveland_1_4 1024 145.3
+cleveland_1_4 1536 218.2
+cleveland_1_4 1670 237.1
+saved cleveland_1_4 8418 237.2 9084
+Tue Dec 15 15:27:55 2026 13 /31 cleveland_1_5 new 1670 of 8418
+cleveland_1_5 512 72.7
+cleveland_1_5 1024 145.4
+cleveland_1_5 1536 218.2
+cleveland_1_5 1670 237.2
+saved cleveland_1_5 8418 237.2 9084
+Tue Dec 15 15:31:52 2026 14 /31 cleveland_2_0 new 1649 of 8418
+cleveland_2_0 512 73.2
+cleveland_2_0 1024 148.4
+cleveland_2_0 1536 222.1
+cleveland_2_0 1649 238.2
+saved cleveland_2_0 8418 238.2 9084
+Tue Dec 15 15:35:50 2026 15 /31 cleveland_2_1 new 1649 of 8418
+cleveland_2_1 512 73.3
+cleveland_2_1 1024 147.9
+cleveland_2_1 1536 221.7
+cleveland_2_1 1649 238.2
+saved cleveland_2_1 8418 238.2 9084
+Tue Dec 15 15:39:48 2026 16 /31 cleveland_2_2 new 1649 of 8418
+cleveland_2_2 512 73.0
+cleveland_2_2 1024 146.4
+cleveland_2_2 1536 221.2
+cleveland_2_2 1649 237.6
+saved cleveland_2_2 8418 237.7 9084
+Tue Dec 15 15:43:46 2026 17 /31 cleveland_2_3 new 1649 of 8418
+cleveland_2_3 512 73.1
+cleveland_2_3 1024 147.7
+cleveland_2_3 1536 220.9
+cleveland_2_3 1649 237.0
+saved cleveland_2_3 8418 237.0 9084
+Tue Dec 15 15:47:43 2026 18 /31 cleveland_2_4 new 1649 of 8418
+cleveland_2_4 512 75.1
+cleveland_2_4 1024 152.1
+cleveland_2_4 1536 228.5
+cleveland_2_4 1649 245.4
+saved cleveland_2_4 8418 245.4 9084
+Tue Dec 15 15:51:48 2026 19 /31 cleveland_2_5 new 1649 of 8418
+cleveland_2_5 512 76.1
+cleveland_2_5 1024 152.3
+cleveland_2_5 1536 228.7
+cleveland_2_5 1649 245.6
+saved cleveland_2_5 8418 245.6 9084
+Tue Dec 15 15:55:54 2026 20 /31 cleveland_3_0 new 1685 of 8280
+cleveland_3_0 512 73.0
+cleveland_3_0 1024 145.9
+cleveland_3_0 1536 219.0
+cleveland_3_0 1685 240.2
+saved cleveland_3_0 8280 240.2 9084
+Tue Dec 15 15:59:54 2026 21 /31 cleveland_3_1 new 1685 of 8280
+cleveland_3_1 512 73.0
+cleveland_3_1 1024 146.1
+cleveland_3_1 1536 219.0
+cleveland_3_1 1685 240.3
+saved cleveland_3_1 8280 240.3 9084
+Tue Dec 15 16:03:54 2026 22 /31 cleveland_3_2 new 1685 of 8280
+cleveland_3_2 512 73.1
+cleveland_3_2 1024 146.1
+cleveland_3_2 1536 219.5
+cleveland_3_2 1685 240.8
+saved cleveland_3_2 8280 240.8 9084
+Tue Dec 15 16:07:55 2026 23 /31 cleveland_3_3 new 1685 of 8280
+cleveland_3_3 512 72.8
+cleveland_3_3 1024 145.7
+cleveland_3_3 1536 218.7
+cleveland_3_3 1685 240.0
+saved cleveland_3_3 8280 240.0 9084
+Tue Dec 15 16:11:55 2026 24 /31 cleveland_3_4 new 1685 of 8280
+cleveland_3_4 512 75.4
+cleveland_3_4 1024 152.5
+cleveland_3_4 1536 228.2
+cleveland_3_4 1685 250.6
+saved cleveland_3_4 8280 250.6 9084
+Tue Dec 15 16:16:06 2026 25 /31 cleveland_3_5 new 1685 of 8280
+cleveland_3_5 512 76.2
+cleveland_3_5 1024 152.7
+cleveland_3_5 1536 228.9
+cleveland_3_5 1685 251.3
+saved cleveland_3_5 8280 251.3 9084
+Tue Dec 15 16:20:17 2026 26 /31 cleveland_4_0 new 1696 of 8280
+cleveland_4_0 512 72.8
+cleveland_4_0 1024 145.8
+cleveland_4_0 1536 219.3
+cleveland_4_0 1696 242.7
+saved cleveland_4_0 8280 242.7 9084
+Tue Dec 15 16:24:20 2026 27 /31 cleveland_4_1 new 1696 of 8280
+cleveland_4_1 512 72.9
+cleveland_4_1 1024 145.9
+cleveland_4_1 1536 218.9
+cleveland_4_1 1696 242.2
+saved cleveland_4_1 8280 242.2 9084
+Tue Dec 15 16:28:22 2026 28 /31 cleveland_4_2 new 1696 of 8280
+cleveland_4_2 512 72.8
+cleveland_4_2 1024 145.6
+cleveland_4_2 1536 218.4
+cleveland_4_2 1696 241.1
+saved cleveland_4_2 8280 241.2 9084
+Tue Dec 15 16:32:23 2026 29 /31 cleveland_4_3 new 1696 of 8280
+cleveland_4_3 512 72.7
+cleveland_4_3 1024 145.6
+cleveland_4_3 1536 218.7
+cleveland_4_3 1696 241.4
+saved cleveland_4_3 8280 241.4 9084
+Tue Dec 15 16:36:25 2026 30 /31 cleveland_4_4 new 1696 of 8280
+cleveland_4_4 512 72.6
+cleveland_4_4 1024 145.3
+cleveland_4_4 1536 218.1
+cleveland_4_4 1696 240.8
+saved cleveland_4_4 8280 240.8 9084
+Tue Dec 15 16:40:25 2026 31 /31 cleveland_4_5 new 1696 of 8280
+cleveland_4_5 512 72.7
+cleveland_4_5 1024 145.5
+cleveland_4_5 1536 218.2
+cleveland_4_5 1696 240.9
+saved cleveland_4_5 8280 240.9 9084
+GPU DONE Tue Dec 15 16:44:26 2026

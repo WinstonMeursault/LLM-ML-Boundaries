@@ -1,0 +1,10 @@
+0 'e record. Reply with 0 or 1 only.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n'
+0 [15] prefix unchanged True
+1 [16] prefix unchanged True
+A [32] prefix unchanged True
+B [33] prefix unchanged True
+4 'd|>\n<|im_start|>user\nQuery record<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n'
+0 [15] prefix unchanged True
+1 [16] prefix unchanged True
+A [32] prefix unchanged True
+B [33] prefix unchanged True

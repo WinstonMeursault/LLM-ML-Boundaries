@@ -1,0 +1,243 @@
+{
+  "LR": {
+    "candidates": [
+      {
+        "logisticregression__alpha": 100.0
+      },
+      {
+        "logisticregression__alpha": 10.0
+      },
+      {
+        "logisticregression__alpha": 1.0
+      },
+      {
+        "logisticregression__alpha": 0.1
+      }
+    ],
+    "auc_by_init": [
+      [
+        0.8645850273757251,
+        0.875616631430585,
+        0.8558098877866319,
+        0.8390388681086356
+      ]
+    ],
+    "selected": {
+      "logisticregression__alpha": 10.0
+    }
+  },
+  "RF": {
+    "candidates": [
+      {
+        "randomforestclassifier__max_depth": 4,
+        "randomforestclassifier__min_samples_leaf": 3
+      },
+      {
+        "randomforestclassifier__max_depth": 4,
+        "randomforestclassifier__min_samples_leaf": 8
+      },
+      {
+        "randomforestclassifier__max_depth": null,
+        "randomforestclassifier__min_samples_leaf": 3
+      },
+      {
+        "randomforestclassifier__max_depth": null,
+        "randomforestclassifier__min_samples_leaf": 8
+      }
+    ],
+    "auc_by_init": [
+      [
+        0.8792283298097251,
+        0.8819116929582046,
+        0.8718829619992411,
+        0.8816203176668292
+      ]
+    ],
+    "selected": {
+      "randomforestclassifier__max_depth": 4,
+      "randomforestclassifier__min_samples_leaf": 8
+    }
+  },
+  "HGB": {
+    "candidates": [
+      {
+        "histgradientboostingclassifier__learning_rate": 0.03,
+        "histgradientboostingclassifier__max_leaf_nodes": 3
+      },
+      {
+        "histgradientboostingclassifier__learning_rate": 0.03,
+        "histgradientboostingclassifier__max_leaf_nodes": 7
+      },
+      {
+        "histgradientboostingclassifier__learning_rate": 0.1,
+        "histgradientboostingclassifier__max_leaf_nodes": 3
+      },
+      {
+        "histgradientboostingclassifier__learning_rate": 0.1,
+        "histgradientboostingclassifier__max_leaf_nodes": 7
+      }
+    ],
+    "auc_by_init": [
+      [
+        0.8715102726730635,
+        0.8486678050631539,
+        0.8410649428091288,
+        0.8496029164633816
+      ]
+    ],
+    "selected": {
+      "histgradientboostingclassifier__learning_rate": 0.03,
+      "histgradientboostingclassifier__max_leaf_nodes": 3
+    }
+  },
+  "SVM": {
+    "candidates": [
+      {
+        "svc__C": 0.1,
+        "svc__gamma": "scale"
+      },
+      {
+        "svc__C": 0.1,
+        "svc__gamma": 0.1
+      },
+      {
+        "svc__C": 1,
+        "svc__gamma": "scale"
+      },
+      {
+        "svc__C": 1,
+        "svc__gamma": 0.1
+      },
+      {
+        "svc__C": 10,
+        "svc__gamma": "scale"
+      },
+      {
+        "svc__C": 10,
+        "svc__gamma": 0.1
+      }
+    ],
+    "auc_by_init": [
+      [
+        0.8539328888166097,
+        0.8592386295874667,
+        0.8534450046077953,
+        0.8569821651217001,
+        0.8002114164904862,
+        0.8089120182143438
+      ]
+    ],
+    "selected": {
+      "svc__C": 0.1,
+      "svc__gamma": 0.1
+    }
+  },
+  "KNN": {
+    "candidates": [
+      {
+        "kneighborsclassifier__n_neighbors": 5,
+        "kneighborsclassifier__weights": "uniform"
+      },
+      {
+        "kneighborsclassifier__n_neighbors": 5,
+        "kneighborsclassifier__weights": "distance"
+      },
+      {
+        "kneighborsclassifier__n_neighbors": 11,
+        "kneighborsclassifier__weights": "uniform"
+      },
+      {
+        "kneighborsclassifier__n_neighbors": 11,
+        "kneighborsclassifier__weights": "distance"
+      },
+      {
+        "kneighborsclassifier__n_neighbors": 21,
+        "kneighborsclassifier__weights": "uniform"
+      },
+      {
+        "kneighborsclassifier__n_neighbors": 21,
+        "kneighborsclassifier__weights": "distance"
+      }
+    ],
+    "auc_by_init": [
+      [
+        0.8568601940694963,
+        0.8667771182306067,
+        0.8694740337182196,
+        0.8774394210440724,
+        0.8646222963083429,
+        0.8685829674201767
+      ]
+    ],
+    "selected": {
+      "kneighborsclassifier__n_neighbors": 11,
+      "kneighborsclassifier__weights": "distance"
+    }
+  },
+  "MLP": {
+    "candidates": [
+      {
+        "mlpclassifier__alpha": 0.01,
+        "mlpclassifier__hidden_layer_sizes": [
+          8
+        ]
+      },
+      {
+        "mlpclassifier__alpha": 0.01,
+        "mlpclassifier__hidden_layer_sizes": [
+          16
+        ]
+      },
+      {
+        "mlpclassifier__alpha": 0.1,
+        "mlpclassifier__hidden_layer_sizes": [
+          8
+        ]
+      },
+      {
+        "mlpclassifier__alpha": 0.1,
+        "mlpclassifier__hidden_layer_sizes": [
+          16
+        ]
+      }
+    ],
+    "auc_by_init": [
+      [
+        0.7870927522090313,
+        0.7926085542364613,
+        0.8112497967149129,
+        0.8124966119152166
+      ],
+      [
+        0.8142211470699844,
+        0.7962744619721364,
+        0.8170976310511194,
+        0.8080988778663197
+      ],
+      [
+        0.7955832926763159,
+        0.814109340272131,
+        0.7814007697728628,
+        0.8220239063262319
+      ],
+      [
+        0.8236298585135794,
+        0.785425814495582,
+        0.8273635279449233,
+        0.8099691006667751
+      ],
+      [
+        0.7865574348132487,
+        0.8182631322166207,
+        0.7944313438499485,
+        0.8247547026616794
+      ]
+    ],
+    "selected": {
+      "mlpclassifier__alpha": 0.1,
+      "mlpclassifier__hidden_layer_sizes": [
+        16
+      ]
+    }
+  }
+}

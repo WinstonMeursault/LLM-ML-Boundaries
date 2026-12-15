@@ -1,0 +1,63 @@
+zero scores 41814 from A1 23067 top outside labels 0
+cleveland_0_0 scores 8418 from A1 4456 top outside labels 0
+cleveland_0_1 scores 8418 from A1 4456 top outside labels 0
+cleveland_0_2 scores 8418 from A1 4456 top outside labels 0
+cleveland_0_3 scores 8418 from A1 4456 top outside labels 0
+cleveland_0_4 scores 8418 from A1 4456 top outside labels 0
+cleveland_0_5 scores 8418 from A1 4456 top outside labels 0
+cleveland_1_0 scores 8418 from A1 4268 top outside labels 0
+cleveland_1_1 scores 8418 from A1 4268 top outside labels 0
+cleveland_1_2 scores 8418 from A1 4268 top outside labels 0
+cleveland_1_3 scores 8418 from A1 4268 top outside labels 0
+cleveland_1_4 scores 8418 from A1 4268 top outside labels 0
+cleveland_1_5 scores 8418 from A1 4268 top outside labels 0
+cleveland_2_0 scores 8418 from A1 4401 top outside labels 0
+cleveland_2_1 scores 8418 from A1 4401 top outside labels 0
+cleveland_2_2 scores 8418 from A1 4401 top outside labels 0
+cleveland_2_3 scores 8418 from A1 4401 top outside labels 0
+cleveland_2_4 scores 8418 from A1 4401 top outside labels 0
+cleveland_2_5 scores 8418 from A1 4401 top outside labels 0
+cleveland_3_0 scores 8280 from A1 4139 top outside labels 0
+cleveland_3_1 scores 8280 from A1 4139 top outside labels 0
+cleveland_3_2 scores 8280 from A1 4139 top outside labels 0
+cleveland_3_3 scores 8280 from A1 4139 top outside labels 0
+cleveland_3_4 scores 8280 from A1 4139 top outside labels 0
+cleveland_3_5 scores 8280 from A1 4139 top outside labels 0
+cleveland_4_0 scores 8280 from A1 4145 top outside labels 0
+cleveland_4_1 scores 8280 from A1 4145 top outside labels 0
+cleveland_4_2 scores 8280 from A1 4145 top outside labels 0
+cleveland_4_3 scores 8280 from A1 4145 top outside labels 0
+cleveland_4_4 scores 8280 from A1 4145 top outside labels 0
+cleveland_4_5 scores 8280 from A1 4145 top outside labels 0
+All A1 zero points match 11730
+rate             0      50      90  mean_drop
+model kind                                   
+Four  MAR   0.7903  0.5910  0.4563     0.1854
+      MCAR  0.7903  0.6431  0.5044     0.1320
+      MNAR  0.7903  0.5300  0.4696     0.2185
+HGB   MAR   0.8484  0.7655  0.6522     0.0835
+      MCAR  0.8484  0.7591  0.6224     0.0865
+      MNAR  0.8484  0.7833  0.6439     0.0704
+KNN   MAR   0.8409  0.7687  0.6510     0.0744
+      MCAR  0.8409  0.7577  0.6461     0.0763
+      MNAR  0.8409  0.7816  0.6504     0.0705
+LR    MAR   0.8802  0.7868  0.6744     0.0940
+      MCAR  0.8802  0.7745  0.6685     0.0947
+      MNAR  0.8802  0.8047  0.6884     0.0769
+MLP   MAR   0.7899  0.6841  0.5320     0.1101
+      MCAR  0.7899  0.6651  0.5090     0.1192
+      MNAR  0.7899  0.6643  0.5197     0.1195
+RF    MAR   0.8691  0.7879  0.7038     0.0787
+      MCAR  0.8691  0.7779  0.6865     0.0823
+      MNAR  0.8691  0.7993  0.6974     0.0710
+SVM   MAR   0.8335  0.7572  0.6293     0.0802
+      MCAR  0.8335  0.7492  0.6253     0.0800
+      MNAR  0.8335  0.7721  0.6337     0.0718
+Zero  MAR   0.7361  0.5526  0.4544     0.1708
+      MCAR  0.7361  0.5930  0.5017     0.1235
+      MNAR  0.7361  0.4666  0.4454     0.2274
+      rep  eligible  overall  count_sd  only_age  under55  age55plus
+kind                                                                
+MAR   2.0    0.5017   0.4515    2.3405    0.0370   0.3075     0.6751
+MCAR  2.0    0.5017   0.4515    1.5183    0.0020   0.4912     0.5110
+MNAR  2.0    0.5017   0.4515    1.5128    0.0013   0.4799     0.5211

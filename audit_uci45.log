@@ -1,0 +1,31 @@
+b17cd273da9ce1caa4710fce80227ea454d4dbf9fcbc8e6a9121672751563adc
+The file cleveland.data has been unfortunately messed up when we lost
+node cip2 and loaded the file on node ics.  The file processed.cleveland.data
+seems to be in good shape and is useable (for the 14 attributes situation).
+I'll clean up cleveland.data as soon as possible.
+
+Bad news: my original copy of the database appears to be corrupted.
+I'll have to go back to the donor to get a new copy.
+
+David Aha
+
+processed.cleveland.data 303 {0: 164, 1: 55, 2: 36, 3: 35, 4: 13} duplicates 0
+missing [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 2, 0] zero chol/bp [0, 0]
+13 297 137
+10 303 139
+8 303 139
+processed.hungarian.data 294 {0: 188, 1: 106} duplicates 1
+missing [0, 0, 0, 1, 23, 8, 1, 1, 1, 0, 190, 291, 266, 0] zero chol/bp [0, 0]
+13 1 1
+10 261 98
+8 261 98
+processed.switzerland.data 123 {1: 48, 2: 32, 3: 30, 0: 8, 4: 5} duplicates 0
+missing [0, 0, 0, 2, 0, 75, 1, 1, 1, 6, 17, 118, 52, 0] zero chol/bp [123, 0]
+13 0 0
+10 0 0
+8 0 0
+processed.va.data 200 {1: 56, 0: 51, 3: 42, 2: 41, 4: 10} duplicates 1
+missing [0, 0, 0, 56, 7, 7, 0, 53, 53, 56, 102, 198, 166, 0] zero chol/bp [49, 1]
+13 1 1
+10 97 77
+8 100 78

@@ -1,0 +1,21 @@
+<|im_start|>system
+Classify whether coronary artery disease is present in the record.
+1 = absent. 0 = present.
+Unknown means the value is unavailable. It does not mean normal or negative.
+Reply with exactly one digit, 0 or 1.<|im_end|>
+<|im_start|>user
+Age (years): 63
+Sex: Male
+Chest pain type: Typical angina
+Resting blood pressure (mm Hg): 145
+Serum cholesterol (mg/dL): 233
+Fasting blood sugar above 120 mg/dL: Yes
+Resting ECG: Left ventricular hypertrophy
+Maximum heart rate achieved (bpm): 150
+Exercise-induced angina: No
+ST depression induced by exercise relative to rest: 2.3<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+

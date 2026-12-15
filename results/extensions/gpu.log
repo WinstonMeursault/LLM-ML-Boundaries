@@ -1,0 +1,250 @@
+2.14.1+cu130 NVIDIA GeForce RTX 5080 Laptop GPU [15, 16]
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+2-shot pilot 1 2.73860219999915 9219492864 flips 0
+2-shot pilot 2 0.9034948999978951 9325732352 flips 0
+Tue Dec 15 17:06:12 2026 1 /122 anonymous_0_zero 3595
+saved anonymous_0_zero 4848 139.0 9077
+Tue Dec 15 17:08:31 2026 2 /122 anonymous_4_cleveland_0_0 777
+saved anonymous_4_cleveland_0_0 976 106.4 9077
+Tue Dec 15 17:10:17 2026 3 /122 anonymous_4_cleveland_0_1 777
+saved anonymous_4_cleveland_0_1 976 106.4 9077
+Tue Dec 15 17:12:03 2026 4 /122 anonymous_4_cleveland_0_2 777
+saved anonymous_4_cleveland_0_2 976 105.7 9077
+Tue Dec 15 17:13:49 2026 5 /122 anonymous_4_cleveland_0_3 777
+saved anonymous_4_cleveland_0_3 976 102.9 9077
+Tue Dec 15 17:15:32 2026 6 /122 anonymous_4_cleveland_0_4 777
+saved anonymous_4_cleveland_0_4 976 103.9 9077
+Tue Dec 15 17:17:16 2026 7 /122 anonymous_4_cleveland_0_5 777
+saved anonymous_4_cleveland_0_5 976 103.1 9077
+Tue Dec 15 17:18:59 2026 8 /122 anonymous_4_cleveland_1_0 767
+saved anonymous_4_cleveland_1_0 976 101.7 9077
+Tue Dec 15 17:20:41 2026 9 /122 anonymous_4_cleveland_1_1 767
+saved anonymous_4_cleveland_1_1 976 101.7 9077
+Tue Dec 15 17:22:22 2026 10 /122 anonymous_4_cleveland_1_2 767
+saved anonymous_4_cleveland_1_2 976 102.0 9077
+Tue Dec 15 17:24:04 2026 11 /122 anonymous_4_cleveland_1_3 767
+saved anonymous_4_cleveland_1_3 976 101.6 9077
+Tue Dec 15 17:25:46 2026 12 /122 anonymous_4_cleveland_1_4 767
+saved anonymous_4_cleveland_1_4 976 101.7 9077
+Tue Dec 15 17:27:28 2026 13 /122 anonymous_4_cleveland_1_5 767
+saved anonymous_4_cleveland_1_5 976 99.9 9077
+Tue Dec 15 17:29:08 2026 14 /122 anonymous_4_cleveland_2_0 744
+saved anonymous_4_cleveland_2_0 976 98.7 9077
+Tue Dec 15 17:30:46 2026 15 /122 anonymous_4_cleveland_2_1 744
+saved anonymous_4_cleveland_2_1 976 98.9 9077
+Tue Dec 15 17:32:25 2026 16 /122 anonymous_4_cleveland_2_2 744
+saved anonymous_4_cleveland_2_2 976 98.6 9077
+Tue Dec 15 17:34:04 2026 17 /122 anonymous_4_cleveland_2_3 744
+saved anonymous_4_cleveland_2_3 976 98.6 9077
+Tue Dec 15 17:35:42 2026 18 /122 anonymous_4_cleveland_2_4 744
+saved anonymous_4_cleveland_2_4 976 99.6 9077
+Tue Dec 15 17:37:22 2026 19 /122 anonymous_4_cleveland_2_5 744
+saved anonymous_4_cleveland_2_5 976 99.6 9077
+Tue Dec 15 17:39:02 2026 20 /122 anonymous_4_cleveland_3_0 744
+saved anonymous_4_cleveland_3_0 960 100.3 9077
+Tue Dec 15 17:40:42 2026 21 /122 anonymous_4_cleveland_3_1 744
+saved anonymous_4_cleveland_3_1 960 98.7 9077
+Tue Dec 15 17:42:21 2026 22 /122 anonymous_4_cleveland_3_2 744
+saved anonymous_4_cleveland_3_2 960 99.0 9077
+Tue Dec 15 17:44:00 2026 23 /122 anonymous_4_cleveland_3_3 744
+saved anonymous_4_cleveland_3_3 960 98.9 9077
+Tue Dec 15 17:45:39 2026 24 /122 anonymous_4_cleveland_3_4 744
+saved anonymous_4_cleveland_3_4 960 99.0 9077
+Tue Dec 15 17:47:18 2026 25 /122 anonymous_4_cleveland_3_5 744
+saved anonymous_4_cleveland_3_5 960 99.0 9077
+Tue Dec 15 17:48:57 2026 26 /122 anonymous_4_cleveland_4_0 747
+saved anonymous_4_cleveland_4_0 960 100.2 9077
+Tue Dec 15 17:50:37 2026 27 /122 anonymous_4_cleveland_4_1 747
+saved anonymous_4_cleveland_4_1 960 100.1 9077
+Tue Dec 15 17:52:17 2026 28 /122 anonymous_4_cleveland_4_2 747
+saved anonymous_4_cleveland_4_2 960 98.2 9077
+Tue Dec 15 17:53:55 2026 29 /122 anonymous_4_cleveland_4_3 747
+saved anonymous_4_cleveland_4_3 960 99.2 9077
+Tue Dec 15 17:55:34 2026 30 /122 anonymous_4_cleveland_4_4 747
+saved anonymous_4_cleveland_4_4 960 99.0 9077
+Tue Dec 15 17:57:13 2026 31 /122 anonymous_4_cleveland_4_5 747
+saved anonymous_4_cleveland_4_5 960 99.1 9077
+Tue Dec 15 17:58:54 2026 32 /122 reversed_0_zero 3595
+saved reversed_0_zero 5151 146.7 9084
+Tue Dec 15 18:01:20 2026 33 /122 reversed_4_cleveland_0_0 777
+saved reversed_4_cleveland_0_0 1037 113.0 9084
+Tue Dec 15 18:03:13 2026 34 /122 reversed_4_cleveland_0_1 777
+saved reversed_4_cleveland_0_1 1037 112.9 9084
+Tue Dec 15 18:05:06 2026 35 /122 reversed_4_cleveland_0_2 777
+saved reversed_4_cleveland_0_2 1037 112.8 9084
+Tue Dec 15 18:06:58 2026 36 /122 reversed_4_cleveland_0_3 777
+saved reversed_4_cleveland_0_3 1037 112.8 9084
+Tue Dec 15 18:08:51 2026 37 /122 reversed_4_cleveland_0_4 777
+saved reversed_4_cleveland_0_4 1037 113.9 9084
+Tue Dec 15 18:10:45 2026 38 /122 reversed_4_cleveland_0_5 777
+saved reversed_4_cleveland_0_5 1037 112.9 9084
+Tue Dec 15 18:12:38 2026 39 /122 reversed_4_cleveland_1_0 767
+saved reversed_4_cleveland_1_0 1037 113.3 9084
+Tue Dec 15 18:14:31 2026 40 /122 reversed_4_cleveland_1_1 767
+saved reversed_4_cleveland_1_1 1037 113.5 9084
+Tue Dec 15 18:16:25 2026 41 /122 reversed_4_cleveland_1_2 767
+saved reversed_4_cleveland_1_2 1037 111.7 9084
+Tue Dec 15 18:18:16 2026 42 /122 reversed_4_cleveland_1_3 767
+saved reversed_4_cleveland_1_3 1037 111.5 9084
+Tue Dec 15 18:20:08 2026 43 /122 reversed_4_cleveland_1_4 767
+saved reversed_4_cleveland_1_4 1037 111.7 9084
+Tue Dec 15 18:22:00 2026 44 /122 reversed_4_cleveland_1_5 767
+saved reversed_4_cleveland_1_5 1037 111.5 9084
+Tue Dec 15 18:23:51 2026 45 /122 reversed_4_cleveland_2_0 744
+saved reversed_4_cleveland_2_0 1037 110.7 9084
+Tue Dec 15 18:25:42 2026 46 /122 reversed_4_cleveland_2_1 744
+saved reversed_4_cleveland_2_1 1037 111.2 9084
+Tue Dec 15 18:27:33 2026 47 /122 reversed_4_cleveland_2_2 744
+saved reversed_4_cleveland_2_2 1037 109.5 9084
+Tue Dec 15 18:29:22 2026 48 /122 reversed_4_cleveland_2_3 744
+saved reversed_4_cleveland_2_3 1037 109.4 9084
+Tue Dec 15 18:31:12 2026 49 /122 reversed_4_cleveland_2_4 744
+saved reversed_4_cleveland_2_4 1037 112.8 9084
+Tue Dec 15 18:33:05 2026 50 /122 reversed_4_cleveland_2_5 744
+saved reversed_4_cleveland_2_5 1037 112.9 9084
+Tue Dec 15 18:34:58 2026 51 /122 reversed_4_cleveland_3_0 744
+saved reversed_4_cleveland_3_0 1020 109.3 9084
+Tue Dec 15 18:36:47 2026 52 /122 reversed_4_cleveland_3_1 744
+saved reversed_4_cleveland_3_1 1020 109.1 9084
+Tue Dec 15 18:38:36 2026 53 /122 reversed_4_cleveland_3_2 744
+saved reversed_4_cleveland_3_2 1020 109.0 9084
+Tue Dec 15 18:40:25 2026 54 /122 reversed_4_cleveland_3_3 744
+saved reversed_4_cleveland_3_3 1020 109.6 9084
+Tue Dec 15 18:42:15 2026 55 /122 reversed_4_cleveland_3_4 744
+saved reversed_4_cleveland_3_4 1020 115.7 9084
+Tue Dec 15 18:44:11 2026 56 /122 reversed_4_cleveland_3_5 744
+saved reversed_4_cleveland_3_5 1020 114.1 9084
+Tue Dec 15 18:46:05 2026 57 /122 reversed_4_cleveland_4_0 747
+saved reversed_4_cleveland_4_0 1020 109.4 9084
+Tue Dec 15 18:47:54 2026 58 /122 reversed_4_cleveland_4_1 747
+saved reversed_4_cleveland_4_1 1020 109.2 9084
+Tue Dec 15 18:49:43 2026 59 /122 reversed_4_cleveland_4_2 747
+saved reversed_4_cleveland_4_2 1020 109.0 9084
+Tue Dec 15 18:51:32 2026 60 /122 reversed_4_cleveland_4_3 747
+saved reversed_4_cleveland_4_3 1020 108.9 9084
+Tue Dec 15 18:53:21 2026 61 /122 reversed_4_cleveland_4_4 747
+saved reversed_4_cleveland_4_4 1020 108.6 9084
+Tue Dec 15 18:55:10 2026 62 /122 reversed_4_cleveland_4_5 747
+saved reversed_4_cleveland_4_5 1020 108.6 9084
+Tue Dec 15 18:56:58 2026 63 /122 shots_2_cleveland_0_0 777
+saved shots_2_cleveland_0_0 976 78.8 9084
+Tue Dec 15 18:58:17 2026 64 /122 shots_2_cleveland_0_1 777
+saved shots_2_cleveland_0_1 976 78.9 9084
+Tue Dec 15 18:59:36 2026 65 /122 shots_2_cleveland_0_2 777
+saved shots_2_cleveland_0_2 976 78.0 9084
+Tue Dec 15 19:00:54 2026 66 /122 shots_2_cleveland_0_3 777
+saved shots_2_cleveland_0_3 976 78.0 9084
+Tue Dec 15 19:02:12 2026 67 /122 shots_2_cleveland_0_4 777
+saved shots_2_cleveland_0_4 976 78.9 9084
+Tue Dec 15 19:03:30 2026 68 /122 shots_2_cleveland_0_5 777
+saved shots_2_cleveland_0_5 976 78.8 9084
+Tue Dec 15 19:04:49 2026 69 /122 shots_2_cleveland_1_0 767
+saved shots_2_cleveland_1_0 976 77.9 9084
+Tue Dec 15 19:06:07 2026 70 /122 shots_2_cleveland_1_1 767
+saved shots_2_cleveland_1_1 976 77.9 9084
+Tue Dec 15 19:07:25 2026 71 /122 shots_2_cleveland_1_2 767
+saved shots_2_cleveland_1_2 976 77.4 9084
+Tue Dec 15 19:08:42 2026 72 /122 shots_2_cleveland_1_3 767
+saved shots_2_cleveland_1_3 976 77.5 9084
+Tue Dec 15 19:10:00 2026 73 /122 shots_2_cleveland_1_4 767
+saved shots_2_cleveland_1_4 976 77.9 9084
+Tue Dec 15 19:11:18 2026 74 /122 shots_2_cleveland_1_5 767
+saved shots_2_cleveland_1_5 976 77.7 9084
+Tue Dec 15 19:12:35 2026 75 /122 shots_2_cleveland_2_0 744
+saved shots_2_cleveland_2_0 976 75.4 9084
+Tue Dec 15 19:13:51 2026 76 /122 shots_2_cleveland_2_1 744
+saved shots_2_cleveland_2_1 976 75.3 9084
+Tue Dec 15 19:15:06 2026 77 /122 shots_2_cleveland_2_2 744
+saved shots_2_cleveland_2_2 976 75.2 9084
+Tue Dec 15 19:16:21 2026 78 /122 shots_2_cleveland_2_3 744
+saved shots_2_cleveland_2_3 976 75.3 9084
+Tue Dec 15 19:17:37 2026 79 /122 shots_2_cleveland_2_4 744
+saved shots_2_cleveland_2_4 976 75.6 9084
+Tue Dec 15 19:18:52 2026 80 /122 shots_2_cleveland_2_5 744
+saved shots_2_cleveland_2_5 976 75.7 9084
+Tue Dec 15 19:20:08 2026 81 /122 shots_2_cleveland_3_0 744
+saved shots_2_cleveland_3_0 960 75.6 9084
+Tue Dec 15 19:21:23 2026 82 /122 shots_2_cleveland_3_1 744
+saved shots_2_cleveland_3_1 960 75.4 9084
+Tue Dec 15 19:22:39 2026 83 /122 shots_2_cleveland_3_2 744
+saved shots_2_cleveland_3_2 960 75.4 9084
+Tue Dec 15 19:23:54 2026 84 /122 shots_2_cleveland_3_3 744
+saved shots_2_cleveland_3_3 960 75.4 9084
+Tue Dec 15 19:25:10 2026 85 /122 shots_2_cleveland_3_4 744
+saved shots_2_cleveland_3_4 960 75.6 9084
+Tue Dec 15 19:26:25 2026 86 /122 shots_2_cleveland_3_5 744
+saved shots_2_cleveland_3_5 960 75.6 9084
+Tue Dec 15 19:27:41 2026 87 /122 shots_2_cleveland_4_0 747
+saved shots_2_cleveland_4_0 960 75.5 9084
+Tue Dec 15 19:28:56 2026 88 /122 shots_2_cleveland_4_1 747
+saved shots_2_cleveland_4_1 960 75.5 9084
+Tue Dec 15 19:30:12 2026 89 /122 shots_2_cleveland_4_2 747
+saved shots_2_cleveland_4_2 960 76.1 9084
+Tue Dec 15 19:31:28 2026 90 /122 shots_2_cleveland_4_3 747
+saved shots_2_cleveland_4_3 960 75.9 9084
+Tue Dec 15 19:32:44 2026 91 /122 shots_2_cleveland_4_4 747
+saved shots_2_cleveland_4_4 960 75.9 9084
+Tue Dec 15 19:34:00 2026 92 /122 shots_2_cleveland_4_5 747
+saved shots_2_cleveland_4_5 960 75.7 9084
+Tue Dec 15 19:35:17 2026 93 /122 shots_8_cleveland_0_0 777
+saved shots_8_cleveland_0_0 976 208.4 9208
+Tue Dec 15 19:38:45 2026 94 /122 shots_8_cleveland_0_1 777
+saved shots_8_cleveland_0_1 976 208.3 9208
+Tue Dec 15 19:42:14 2026 95 /122 shots_8_cleveland_0_2 777
+saved shots_8_cleveland_0_2 976 204.8 9208
+Tue Dec 15 19:45:39 2026 96 /122 shots_8_cleveland_0_3 777
+saved shots_8_cleveland_0_3 976 204.8 9208
+Tue Dec 15 19:49:03 2026 97 /122 shots_8_cleveland_0_4 777
+saved shots_8_cleveland_0_4 976 208.4 9208
+Tue Dec 15 19:52:32 2026 98 /122 shots_8_cleveland_0_5 777
+saved shots_8_cleveland_0_5 976 208.5 9208
+Tue Dec 15 19:56:00 2026 99 /122 shots_8_cleveland_1_0 767
+saved shots_8_cleveland_1_0 976 205.8 9208
+Tue Dec 15 19:59:26 2026 100 /122 shots_8_cleveland_1_1 767
+saved shots_8_cleveland_1_1 976 205.8 9208
+Tue Dec 15 20:02:52 2026 101 /122 shots_8_cleveland_1_2 767
+saved shots_8_cleveland_1_2 976 204.3 9208
+Tue Dec 15 20:06:16 2026 102 /122 shots_8_cleveland_1_3 767
+saved shots_8_cleveland_1_3 976 204.2 9208
+Tue Dec 15 20:09:40 2026 103 /122 shots_8_cleveland_1_4 767
+saved shots_8_cleveland_1_4 976 200.9 9208
+Tue Dec 15 20:13:01 2026 104 /122 shots_8_cleveland_1_5 767
+saved shots_8_cleveland_1_5 976 200.3 9208
+Tue Dec 15 20:16:22 2026 105 /122 shots_8_cleveland_2_0 744
+saved shots_8_cleveland_2_0 976 200.6 9208
+Tue Dec 15 20:19:42 2026 106 /122 shots_8_cleveland_2_1 744
+saved shots_8_cleveland_2_1 976 199.7 9208
+Tue Dec 15 20:23:02 2026 107 /122 shots_8_cleveland_2_2 744
+saved shots_8_cleveland_2_2 976 199.7 9208
+Tue Dec 15 20:26:22 2026 108 /122 shots_8_cleveland_2_3 744
+saved shots_8_cleveland_2_3 976 200.1 9208
+Tue Dec 15 20:29:42 2026 109 /122 shots_8_cleveland_2_4 744
+saved shots_8_cleveland_2_4 976 200.1 9208
+Tue Dec 15 20:33:02 2026 110 /122 shots_8_cleveland_2_5 744
+saved shots_8_cleveland_2_5 976 200.1 9208
+Tue Dec 15 20:36:22 2026 111 /122 shots_8_cleveland_3_0 744
+saved shots_8_cleveland_3_0 960 198.6 9208
+Tue Dec 15 20:39:40 2026 112 /122 shots_8_cleveland_3_1 744
+saved shots_8_cleveland_3_1 960 198.6 9208
+Tue Dec 15 20:42:59 2026 113 /122 shots_8_cleveland_3_2 744
+saved shots_8_cleveland_3_2 960 200.3 9208
+Tue Dec 15 20:46:19 2026 114 /122 shots_8_cleveland_3_3 744
+saved shots_8_cleveland_3_3 960 200.0 9208
+Tue Dec 15 20:49:39 2026 115 /122 shots_8_cleveland_3_4 744
+saved shots_8_cleveland_3_4 960 200.6 9210
+Tue Dec 15 20:53:00 2026 116 /122 shots_8_cleveland_3_5 744
+saved shots_8_cleveland_3_5 960 200.6 9210
+Tue Dec 15 20:56:20 2026 117 /122 shots_8_cleveland_4_0 747
+saved shots_8_cleveland_4_0 960 201.1 9210
+Tue Dec 15 20:59:41 2026 118 /122 shots_8_cleveland_4_1 747
+saved shots_8_cleveland_4_1 960 200.6 9210
+Tue Dec 15 21:03:02 2026 119 /122 shots_8_cleveland_4_2 747
+saved shots_8_cleveland_4_2 960 200.5 9210
+Tue Dec 15 21:06:23 2026 120 /122 shots_8_cleveland_4_3 747
+saved shots_8_cleveland_4_3 960 200.7 9210
+Tue Dec 15 21:09:43 2026 121 /122 shots_8_cleveland_4_4 747
+saved shots_8_cleveland_4_4 960 198.6 9210
+Tue Dec 15 21:13:02 2026 122 /122 shots_8_cleveland_4_5 747
+saved shots_8_cleveland_4_5 960 199.4 9210
+GPU DONE Tue Dec 15 21:16:19 2026

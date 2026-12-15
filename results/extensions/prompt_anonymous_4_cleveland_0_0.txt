@@ -1,0 +1,73 @@
+<|im_start|>system
+Classify whether coronary artery disease is present in the record.
+0 = absent. 1 = present.
+Unknown means the value is unavailable. It does not mean normal or negative.
+Reply with exactly one digit, 0 or 1.<|im_end|>
+<|im_start|>user
+Feature_01: 48
+Feature_02: 1
+Feature_03: 3
+Feature_04: 124
+Feature_05: 255
+Feature_06: 1
+Feature_07: 0
+Feature_08: 175
+Feature_09: 0
+Feature_10: 0<|im_end|>
+<|im_start|>assistant
+0<|im_end|>
+<|im_start|>user
+Feature_01: 68
+Feature_02: 1
+Feature_03: 4
+Feature_04: 144
+Feature_05: 193
+Feature_06: 1
+Feature_07: 0
+Feature_08: 141
+Feature_09: 0
+Feature_10: 3.4<|im_end|>
+<|im_start|>assistant
+1<|im_end|>
+<|im_start|>user
+Feature_01: 46
+Feature_02: 0
+Feature_03: 4
+Feature_04: 138
+Feature_05: 243
+Feature_06: 0
+Feature_07: 2
+Feature_08: 152
+Feature_09: 1
+Feature_10: 0<|im_end|>
+<|im_start|>assistant
+0<|im_end|>
+<|im_start|>user
+Feature_01: 39
+Feature_02: 1
+Feature_03: 4
+Feature_04: 118
+Feature_05: 219
+Feature_06: 0
+Feature_07: 0
+Feature_08: 140
+Feature_09: 0
+Feature_10: 1.2<|im_end|>
+<|im_start|>assistant
+1<|im_end|>
+<|im_start|>user
+Feature_01: 48
+Feature_02: 0
+Feature_03: 3
+Feature_04: 130
+Feature_05: 275
+Feature_06: 0
+Feature_07: 0
+Feature_08: 139
+Feature_09: 0
+Feature_10: 0.2<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+

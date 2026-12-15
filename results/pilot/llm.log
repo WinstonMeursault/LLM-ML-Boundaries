@@ -1,0 +1,29 @@
+2.14.1+cu130 5.27.1 NVIDIA GeForce RTX 5080 Laptop GPU [15, 16]
+Loading weights:   0%|          | 0/723 [00:00<?, ?it/s]Loading weights:   0%|          | 1/723 [00:00<02:14,  5.38it/s]Loading weights:   2%|¨‡         | 13/723 [00:00<00:13, 54.43it/s]Loading weights:   3%|¨†         | 21/723 [00:00<00:11, 58.82it/s]Loading weights:   5%|¨…         | 36/723 [00:00<00:08, 85.85it/s]Loading weights:   6%|¨ƒ         | 46/723 [00:00<00:08, 81.97it/s]Loading weights:   8%|¨‚         | 60/723 [00:00<00:07, 83.79it/s]Loading weights:  10%|¨€         | 74/723 [00:00<00:07, 89.06it/s]Loading weights:  12%|¨€¨‡        | 88/723 [00:01<00:06, 99.23it/s]Loading weights:  14%|¨€¨†        | 99/723 [00:01<00:07, 88.45it/s]Loading weights:  16%|¨€¨„        | 114/723 [00:01<00:05, 102.73it/s]Loading weights:  18%|¨€¨‚        | 128/723 [00:01<00:06, 96.61it/s] Loading weights:  20%|¨€¨        | 142/723 [00:01<00:05, 99.17it/s]Loading weights:  21%|¨€¨€        | 153/723 [00:01<00:06, 94.00it/s]Loading weights:  23%|¨€¨€¨†       | 163/723 [00:01<00:06, 88.37it/s]Loading weights:  25%|¨€¨€¨„       | 182/723 [00:02<00:04, 110.41it/s]Loading weights:  27%|¨€¨€¨ƒ       | 194/723 [00:02<00:05, 96.57it/s] Loading weights:  28%|¨€¨€¨‚       | 206/723 [00:02<00:05, 101.81it/s]Loading weights:  30%|¨€¨€¨€       | 217/723 [00:02<00:05, 89.08it/s] Loading weights:  32%|¨€¨€¨€¨‡      | 233/723 [00:02<00:04, 98.04it/s]Loading weights:  34%|¨€¨€¨€¨…      | 245/723 [00:02<00:05, 94.12it/s]Loading weights:  36%|¨€¨€¨€¨„      | 257/723 [00:02<00:04, 98.39it/s]Loading weights:  38%|¨€¨€¨€¨‚      | 272/723 [00:02<00:04, 109.40it/s]Loading weights:  39%|¨€¨€¨€¨      | 284/723 [00:03<00:04, 91.39it/s] Loading weights:  42%|¨€¨€¨€¨€¨‡     | 301/723 [00:03<00:03, 107.54it/s]Loading weights:  43%|¨€¨€¨€¨€¨†     | 313/723 [00:03<00:04, 96.99it/s] Loading weights:  45%|¨€¨€¨€¨€¨„     | 326/723 [00:03<00:03, 103.22it/s]Loading weights:  47%|¨€¨€¨€¨€¨ƒ     | 337/723 [00:03<00:03, 102.74it/s]Loading weights:  48%|¨€¨€¨€¨€¨‚     | 348/723 [00:03<00:03, 99.33it/s] Loading weights:  50%|¨€¨€¨€¨€¨     | 359/723 [00:03<00:03, 100.41it/s]Loading weights:  51%|¨€¨€¨€¨€¨€     | 370/723 [00:03<00:03, 100.56it/s]Loading weights:  53%|¨€¨€¨€¨€¨€¨†    | 381/723 [00:04<00:03, 95.84it/s] Loading weights:  54%|¨€¨€¨€¨€¨€¨…    | 391/723 [00:04<00:03, 87.06it/s]Loading weights:  56%|¨€¨€¨€¨€¨€¨„    | 404/723 [00:04<00:03, 87.42it/s]Loading weights:  58%|¨€¨€¨€¨€¨€¨‚    | 418/723 [00:04<00:03, 92.68it/s]Loading weights:  67%|¨€¨€¨€¨€¨€¨€¨ƒ   | 486/723 [00:04<00:01, 233.35it/s]Loading weights:  78%|¨€¨€¨€¨€¨€¨€¨€¨‚  | 566/723 [00:04<00:00, 377.68it/s]Loading weights:  88%|¨€¨€¨€¨€¨€¨€¨€¨€¨‚ | 638/723 [00:04<00:00, 468.48it/s]Loading weights:  98%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨‚| 708/723 [00:04<00:00, 509.81it/s]Loading weights: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 723/723 [00:04<00:00, 146.82it/s]
+load seconds 12.787869499999942 dtypes {torch.bfloat16}
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+0 0 1 2.176 14.707 8741 8748 6261 0.0 0 32
+0 0 2 1.552 20.621 8790 8806 6203 0.25 0 32
+0 0 4 1.313 24.367 8888 8922 6087 0.125 0 32
+0 0 8 1.262 25.349 9085 9210 5799 0.125 0 32
+0 90 1 2.227 14.37 8741 8748 6261 0.0 0 32
+0 90 2 1.483 21.584 8789 8804 6205 0.125 0 32
+0 90 4 1.237 25.862 8885 8910 6099 0.125 0 32
+0 90 8 1.203 26.594 9079 9162 5847 0.125 0 32
+4 0 1 4.986 6.418 8850 8930 6079 0.0 0 32
+4 0 2 4.566 7.008 9004 9240 5769 0.25 0 32
+4 0 4 4.697 6.813 9319 9558 5451 0.125 0 32
+4 0 8 4.803 6.663 9948 10426 3571 0.125 0 32
+4 90 1 4.997 6.404 8832 8846 6163 0.0 0 32
+4 90 2 4.54 7.048 8980 9130 5879 0.375 0 32
+4 90 4 4.582 6.983 9271 9560 5449 0.375 0 32
+4 90 8 4.764 6.717 9849 10540 3465 0.25 0 32
+8 0 1 8.821 3.628 8943 9006 6003 0.0 0 32
+8 0 2 8.45 3.787 9209 9348 5661 0.25 0 32
+8 0 4 8.499 3.765 9728 10148 4861 0.125 0 32
+8 0 8 8.579 3.73 10767 11556 2441 0.25 0 32
+8 90 1 8.769 3.649 8942 9006 6003 0.0 0 32
+8 90 2 8.374 3.821 9208 9348 5661 0.25 0 32
+8 90 4 8.4 3.81 9726 10122 4887 0.25 1 32
+8 90 8 8.503 3.763 10761 11536 2472 0.125 0 32
