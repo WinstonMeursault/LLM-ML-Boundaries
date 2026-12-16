@@ -1,6 +1,6 @@
 # Reading the result files
 
-[中文版](FILES.zh-CN.md) · [Results index](../results/README.md) · [Study design](STUDY.md) · [Reproduction](REPRODUCE.md)
+[中文版](FILES.zh-CN.md) · [Results index](../results/README.md) · [Study design](STUDY.md) · [Reproduction](REPRODUCE.md) · [C4 post-hoc calibration](C4.md)
 
 ## Trace one prediction
 
@@ -10,7 +10,7 @@
 
 ## Keys and fields
 
-The first three columns of the 14 [prediction tables](../results/predictions/) identify training source, outer fold and prompt configuration. Blank fields mean the dimension does not apply. Zero-shot scores are shared across folds. Supervised scores use separate columns per estimator and initialization. The remaining columns retain the original decimal strings and order. The row key is local to one input table.
+The first three columns of the original 14 [prediction tables](../results/predictions/) identify training source, outer fold and prompt configuration. Blank fields mean the dimension does not apply. Zero-shot scores are shared across folds. Supervised scores use separate columns per estimator and initialization. The remaining columns retain the original decimal strings and order. The row key is local to one input table.
 
 | Prediction group | Join on row | Additional keys |
 |---|---|---|

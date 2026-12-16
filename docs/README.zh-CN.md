@@ -1,6 +1,6 @@
 # LLM-ML-Boundaries
 
-[English](../README.md) · [实验设计](STUDY.zh-CN.md) · [复现指南](REPRODUCE.zh-CN.md) · [实验结果索引](../results/README.zh-CN.md) · [字段说明](FILES.zh-CN.md)
+[English](../README.md) · [实验设计](STUDY.zh-CN.md) · [复现指南](REPRODUCE.zh-CN.md) · [实验结果索引](../results/README.zh-CN.md) · [字段说明](FILES.zh-CN.md) · [C4 事后校正实验](C4.zh-CN.md)
 
 这项机器学习与模式识别课程研究比较了六种全监督模型和 Qwen3.5-4B 的两种提示方法。核心问题是，当测试时可用的信息越来越少，大模型能否反超逻辑回归或随机森林？
 
@@ -31,6 +31,7 @@
 | A3–A4 · 只用 32 条记录训练会怎样？哪些样本的预测方向会改变？ | [训练量热力图](../results/figures/training_size.png)与[配对错误](../results/metrics/error_analysis/A4_counts.csv) |
 | B1–B3 · 交换源中心和目标中心后结果如何变化？ | [双向迁移与阳性率标准化](../results/metrics/distribution_shift/B1_B3_transfer.csv) |
 | C1–C3 · 字段名称、标签映射和示例数量对 Qwen 有何影响？ | [提示消融对照图](../results/figures/prompt_ablations.png)与[指标](../results/metrics/ablation/C1_C3_prompts.csv) |
+| C4 · 事后探索，校正标签偏好能否减少错误？ | [对称化结果](C4.zh-CN.md)显示四样本完整输入准确率从 52.91% 升至 61.10%，高缺失时漏报增加。 |
 | D1–D2 · 统计插补和树节点路由如何影响错误分布？ | [路由结果](../results/metrics/sample_efficiency/A3_D1_performance.csv)与[特征贡献](../results/metrics/interpretability/D2_mechanisms.csv) |
 
 ## 进一步发现

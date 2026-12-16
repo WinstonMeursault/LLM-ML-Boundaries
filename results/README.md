@@ -1,6 +1,6 @@
 # Experiment results
 
-[中文版](README.zh-CN.md) · [Study design](../docs/STUDY.md) · [Field dictionary](../docs/FILES.md) · [Reproduction](../docs/REPRODUCE.md) · [Overview](../README.md)
+[中文版](README.zh-CN.md) · [Study design](../docs/STUDY.md) · [Field dictionary](../docs/FILES.md) · [Reproduction](../docs/REPRODUCE.md) · [Overview](../README.md) · [C4 post-hoc calibration](../docs/C4.md)
 
 The twelve experiments below use the same Cleveland task. Transfer experiments also use the Hungarian center. **No primary ROC-AUC crossover was observed** on the tested A1 grid. See the [paired differences](figures/paired_differences.png) before interpreting the accuracy curves.
 
@@ -20,6 +20,8 @@ Groups A, B, C and D cover missing information and sample size, center shift, pr
 | C3 · Example count | [0, 2, 4 and 8 examples](metrics/ablation/C1_C3_prompts.csv) | [Demonstrations](metadata/prompts/examples.json) |
 | D1 · Forest routing | [Imputation vs native NaN](metrics/sample_efficiency/A3_D1_performance.csv) | [Forest and LR diagnostics](predictions/interpretability/contributions_and_routing.csv) |
 | D2 · Decision mechanisms | [Feature and leaf changes](metrics/interpretability/D2_mechanisms.csv) | [Fold-level metrics](metrics/interpretability/D2_detail.csv) |
+
+The separate post-hoc study [C4 · Label calibration](../docs/C4.md) includes [scores](predictions/calibration/), [metrics](metrics/calibration/), [draws and intervals](statistics/calibration/), [figures](figures/calibration/) and its [own manifest](metadata/calibration/manifest.json).
 
 ## Provenance and integrity
 

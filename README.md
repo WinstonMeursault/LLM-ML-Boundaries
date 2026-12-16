@@ -1,6 +1,6 @@
 # LLM-ML-Boundaries
 
-[中文说明](docs/README.zh-CN.md) · [Study design](docs/STUDY.md) · [Reproduction](docs/REPRODUCE.md) · [Results index](results/README.md) · [Field dictionary](docs/FILES.md)
+[中文说明](docs/README.zh-CN.md) · [Study design](docs/STUDY.md) · [Reproduction](docs/REPRODUCE.md) · [Results index](results/README.md) · [Field dictionary](docs/FILES.md) · [C4 post-hoc calibration](docs/C4.md)
 
 **When clinical fields disappear, does a prompted language model overtake a classifier trained on the same task?** On the Cleveland subset of UCI Heart Disease, neither zero-shot nor four-shot Qwen3.5-4B overtook logistic regression or random forest in ROC-AUC at any of the ten tested missingness levels.
 
@@ -31,6 +31,7 @@ All 40 upper bounds for Qwen minus baseline were below zero under the study's ap
 | A3–A4 · What happens with 32 training records? Which cases change direction? | [Training-size heatmap](results/figures/training_size.png) and [paired errors](results/metrics/error_analysis/A4_counts.csv) |
 | B1–B3 · Does the direction of transfer matter? | [Cleveland and Hungary, with and without prevalence standardization](results/metrics/distribution_shift/B1_B3_transfer.csv) |
 | C1–C3 · How sensitive is Qwen to field names, label mapping and example count? | [Prompt comparisons](results/figures/prompt_ablations.png) and [scores](results/metrics/ablation/C1_C3_prompts.csv) |
+| C4 · Post hoc, can combining label mappings reduce errors? | [Symmetrization](docs/C4.md) raised complete four-shot accuracy from 52.91% to 61.10%. At high missingness, more positives were missed. |
 | D1–D2 · How do imputation and tree routing affect errors? | [Routing results](results/metrics/sample_efficiency/A3_D1_performance.csv) and [feature contributions](results/metrics/interpretability/D2_mechanisms.csv) |
 
 ## Further findings

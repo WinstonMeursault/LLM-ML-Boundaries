@@ -1,0 +1,40 @@
+{
+  "seed": 20261216,
+  "draws": 5000,
+  "shared": [
+    0,
+    30,
+    60,
+    90,
+    100
+  ],
+  "python": "3.12.16",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "source": "e3cc51141d1d32a530041bfe474c400df4f1231da90d27b66f02578b2463bf03",
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.10.0",
+    "matplotlib": "3.11.2"
+  },
+  "files": {
+    "figures/calibration/components.png": "4457a14e7997bc333ce5b912491288e2e30a4a72f91abef197b6b7d59c00a81f",
+    "figures/calibration/decisions.png": "70f5f14b2810f66663bdae796dd969bad582510e83b57b9c5f911c4213f23ec5",
+    "figures/calibration/reliability.png": "d87bd6e6d764889a2b20656267d3a6480b9d2054ecdbc7a3e74a11875aef3772",
+    "logs/calibration/run.log": "10e9ced9eebc5b7afd93572d59a267b3e256bcf4e0b482a30982a621837895ba",
+    "metadata/calibration/fits.csv": "974d1db0ec8d2436fcdccc6377c34b22ccc342bf9051a1b4d66e89b375631c80",
+    "metadata/calibration/subfolds.csv": "6f1c8715ee650f94f8b3a3c10fb4cbaf8361b5d9da1aefc449b8e83fa28c31d3",
+    "metrics/calibration/bins.csv": "3a084dc79a7f4ab006fe2c02df3e5922ded99c18856421ed4d6430ba1bdfcb7e",
+    "metrics/calibration/components.csv": "823888b0c4f06d046306f1a8874da7f746c8a4cac6fa69b82e2303e1b35f0b3c",
+    "metrics/calibration/detail.csv": "9b1ddd61e5a8211595404a345fd68569afd145a341588502feb6a6e50b1d2c98",
+    "metrics/calibration/summary.csv": "a79a6997765f516ab6aa20e0edfe0a394e61392fcd4ed6d8c7013c006d8b64db",
+    "metrics/calibration/supervised_detail.csv": "a4e972a936c95cafedf1450406f3fc68d00d89a1ad58949d63dc84d5d73811fd",
+    "metrics/calibration/supervised_summary.csv": "4425a5701178a23d44311dca83fc0373584ab9f9193837c597d2e83a6bc0e91f",
+    "metrics/calibration/visible.csv": "47b1a85c9b04117d4c1c64377bc97810adacb22e39176837075b507346bb7739",
+    "predictions/calibration/scores.csv": "f96bc75d339bfbedb32d9f21f0312ed5d887d5ea4703f91d4965a3a535a2c5b7",
+    "statistics/calibration/deltas.npz": "0da3c1a88b31d0916f9e45a1c3bed59196111c6900b5c21a382a067cc452c73b",
+    "statistics/calibration/intervals.csv": "06bc9393646b7202efb3be6dae3a3ee4bf30a165fb9b9e3aec9bd8beb9aa273d",
+    "statistics/calibration/patients.npz": "0383b7d22cca3b7d2d22b4e0657fbb53feea3d7715a668713751483275af58ee"
+  }
+}

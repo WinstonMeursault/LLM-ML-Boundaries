@@ -1,8 +1,8 @@
 # Reproducing the experiments
 
-[中文版](REPRODUCE.zh-CN.md) · [Overview](../README.md) · [Methods and attribution](STUDY.md) · [Output dictionary](FILES.md)
+[中文版](REPRODUCE.zh-CN.md) · [Overview](../README.md) · [Methods and attribution](STUDY.md) · [Output dictionary](FILES.md) · [C4 post-hoc calibration](C4.md)
 
-Run all commands from the repository root in Windows CMD. The recorded setup used Python 3.12.16 on Windows, PyTorch 2.14.1+cu130, Transformers 5.27.1, scikit-learn 1.10.0 and an RTX 5080 Laptop with 16 GB VRAM. The main seed is 20261215. The supplied [configuration](../config/config.json) and [environment snapshot](../config/requirements.lock) correspond to the archived runs.
+For A1–D2, run all commands from the repository root in Windows CMD. The recorded setup used Python 3.12.16 on Windows, PyTorch 2.14.1+cu130, Transformers 5.27.1, scikit-learn 1.10.0 and an RTX 5080 Laptop with 16 GB VRAM. The main seed is 20261215. The supplied [configuration](../config/config.json) and [environment snapshot](../config/requirements.lock) correspond to the archived runs.
 
 ## 1. Inspect the saved results
 
@@ -74,3 +74,5 @@ The original runs used BF16 on one GPU, without quantization or CPU offload. Inp
 ## 5. Publish a new run
 
 After all three blocks complete, run `python -m src.results publish`. It builds a candidate under `outputs/published/`, checks the prediction round trip, and refuses to overwrite an existing candidate. Inspect the candidate before replacing any published artifacts. Review the results index and update its provenance for a new run. Pilot and audit files are included when present in `outputs/pilot/` and `outputs/audit/`. Only publish logs that are safe to share.
+
+C4 uses archived predictions on CPU. Follow the [C4 instructions](C4.md#reproduction-and-files) separately. The original replay covers A1–D2 only.

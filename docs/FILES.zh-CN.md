@@ -1,6 +1,6 @@
 # 实验结果文件说明
 
-[English](FILES.md) · [结果索引](../results/README.zh-CN.md) · [实验设计](STUDY.zh-CN.md) · [复现指南](REPRODUCE.zh-CN.md)
+[English](FILES.md) · [结果索引](../results/README.zh-CN.md) · [实验设计](STUDY.zh-CN.md) · [复现指南](REPRODUCE.zh-CN.md) · [C4 事后校正实验](C4.zh-CN.md)
 
 ## 追溯一条预测
 
@@ -10,7 +10,7 @@
 
 ## 关联键与字段
 
-14 张[预测表](../results/predictions/)的前三列依次为训练来源 `source`、外折 `fold` 和提示配置 `configuration`。空白表示该维度不适用。各折共用零样本分数。监督模型按估计器和初始化编号分列。其余列保留原始小数字符串和列顺序。`row` 只在对应的输入表中有效。
+原研究的 14 张[预测表](../results/predictions/)的前三列依次为训练来源 `source`、外折 `fold` 和提示配置 `configuration`。空白表示该维度不适用。各折共用零样本分数。监督模型按估计器和初始化编号分列。其余列保留原始小数字符串和列顺序。`row` 只在对应的输入表中有效。
 
 | 预测组 | 如何按 `row` 关联 | 其他关联信息 |
 |---|---|---|

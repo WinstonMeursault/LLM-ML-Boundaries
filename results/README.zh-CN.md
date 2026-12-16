@@ -1,6 +1,6 @@
 # 实验编号与结果索引
 
-[English](README.md) · [实验设计](../docs/STUDY.zh-CN.md) · [字段说明](../docs/FILES.zh-CN.md) · [复现指南](../docs/REPRODUCE.zh-CN.md) · [中文首页](../docs/README.zh-CN.md)
+[English](README.md) · [实验设计](../docs/STUDY.zh-CN.md) · [字段说明](../docs/FILES.zh-CN.md) · [复现指南](../docs/REPRODUCE.zh-CN.md) · [中文首页](../docs/README.zh-CN.md) · [C4 事后校正实验](../docs/C4.zh-CN.md)
 
 以下 12 项实验采用相同的冠心病二分类任务，以 Cleveland 为主要数据来源，跨中心实验还使用 Hungary 数据。**在 A1 测试的全部缺失率梯度上，四组主要对照的 ROC-AUC 均未发生优势反转。** 解读准确率曲线时，请结合[配对差值图](figures/paired_differences.png)。
 
@@ -20,6 +20,8 @@ A 组研究信息缺失与训练样本量，B 组研究跨中心迁移，C 组�
 | C3 · 提示示例数量消融 | [0、2、4、8 个示例的对照](metrics/ablation/C1_C3_prompts.csv) | [示例及顺序](metadata/prompts/examples.json) |
 | D1 · 随机森林缺失值处理策略 | [统计插补与原生 NaN 路由](metrics/sample_efficiency/A3_D1_performance.csv) | [随机森林与 LR 诊断数据](predictions/interpretability/contributions_and_routing.csv) |
 | D2 · 传统模型决策机制 | [特征贡献与叶节点变化](metrics/interpretability/D2_mechanisms.csv) | [各折指标](metrics/interpretability/D2_detail.csv) |
+
+另有一项事后探索 [C4 · 标签偏好校正](../docs/C4.zh-CN.md)，单独保存[逐条分数](predictions/calibration/)、[指标](metrics/calibration/)、[抽样与区间](statistics/calibration/)、[图表](figures/calibration/)和[独立清单](metadata/calibration/manifest.json)。
 
 ## 实验来源与完整性
 
