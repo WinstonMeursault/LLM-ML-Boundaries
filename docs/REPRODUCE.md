@@ -1,6 +1,6 @@
 # Reproducing the experiments
 
-[中文版](REPRODUCE.zh-CN.md) · [Overview](../README.md) · [Methods and attribution](STUDY.md) · [Output dictionary](FILES.md) · [C4 post-hoc calibration](C4.md) · [A5–A6](A5-A6.md)
+[中文版](REPRODUCE.zh-CN.md) · [Overview](../README.md) · [Methods and attribution](STUDY.md) · [Output dictionary](FILES.md) · [C4 post-hoc calibration](C4.md) · [A5–A6](A5-A6.md) · [A5-S1–S5](A5-stability.md)
 
 For A1–D2, run all commands from the repository root in Windows CMD. The recorded setup used Python 3.12.16 on Windows, PyTorch 2.14.1+cu130, Transformers 5.27.1, scikit-learn 1.10.0 and an RTX 5080 Laptop with 16 GB VRAM. The main seed is 20261215. The supplied [configuration](../config/config.json) and [environment snapshot](../config/requirements.lock) correspond to the archived runs.
 

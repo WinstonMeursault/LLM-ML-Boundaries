@@ -21,6 +21,8 @@ Groups A, B, C and D cover missing information and sample size, center shift, pr
 | D1 · Forest routing | [Imputation vs native NaN](metrics/sample_efficiency/A3_D1_performance.csv) | [Forest and LR diagnostics](predictions/interpretability/contributions_and_routing.csv) |
 | D2 · Decision mechanisms | [Feature and leaf changes](metrics/interpretability/D2_mechanisms.csv) | [Fold-level metrics](metrics/interpretability/D2_detail.csv) |
 
+[A5-S1–S5 · Stability checks](../docs/A5-stability.md) include [scores](predictions/stability/), [metrics](metrics/stability/), [draws](statistics/stability/) and [figures](figures/stability/).
+
 [A5–A6 · Scarce labels and remaining fields](../docs/A5-A6.md) separately report post-hoc [predictions](predictions/limits/), [stratified metrics](metrics/limits/), [intervals](statistics/limits/) and [figures](figures/limits/).
 
 The separate post-hoc study [C4 · Label calibration](../docs/C4.md) includes [scores](predictions/calibration/), [metrics](metrics/calibration/), [draws and intervals](statistics/calibration/), [figures](figures/calibration/) and its [own manifest](metadata/calibration/manifest.json).

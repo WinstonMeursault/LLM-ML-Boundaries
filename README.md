@@ -30,6 +30,7 @@ All 40 upper bounds for Qwen minus baseline were below zero under the study's ap
 | A1–A2 · Does the cause of missingness matter? | [Three mechanisms](results/figures/missing_mechanisms.png) and [mask checks](results/diagnostics/masks/by_record.csv) |
 | A3–A4 · What happens with 32 training records? Which cases change direction? | [Training-size heatmap](results/figures/training_size.png) and [paired errors](results/metrics/error_analysis/A4_counts.csv) |
 | A5–A6 · Which model ranks better with the same four labels? | [Post-hoc analysis](docs/A5-A6.md) finds a Qwen lead on complete inputs and a deficit at high missingness. |
+| A5-S1–S5 · How stable is the crossover? | [Simultaneous bands, random training sets and parameter sensitivity](docs/A5-stability.md) |
 | B1–B3 · Does the direction of transfer matter? | [Cleveland and Hungary, with and without prevalence standardization](results/metrics/distribution_shift/B1_B3_transfer.csv) |
 | C1–C3 · How sensitive is Qwen to field names, label mapping and example count? | [Prompt comparisons](results/figures/prompt_ablations.png) and [scores](results/metrics/ablation/C1_C3_prompts.csv) |
 | C4 · Post hoc, can combining label mappings reduce errors? | [Symmetrization](docs/C4.md) raised complete four-shot accuracy from 52.91% to 61.10%. At high missingness, more positives were missed. |

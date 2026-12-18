@@ -1,6 +1,6 @@
 # 实验设计与分析方法
 
-[English](STUDY.md) · [项目首页](README.zh-CN.md) · [复现指南](REPRODUCE.zh-CN.md) · [实验编号与结果](../results/README.zh-CN.md) · [C4 事后校正实验](C4.zh-CN.md) · [A5–A6](A5-A6.zh-CN.md)
+[English](STUDY.md) · [项目首页](README.zh-CN.md) · [复现指南](REPRODUCE.zh-CN.md) · [实验编号与结果](../results/README.zh-CN.md) · [C4 事后校正实验](C4.zh-CN.md) · [A5–A6](A5-A6.zh-CN.md) · [A5-S1–S5](A5-stability.zh-CN.md)
 
 ## 数据来源与署名
 

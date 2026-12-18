@@ -30,6 +30,7 @@
 | A1–A2 · 缺失机制会影响结果吗？ | [三种缺失机制](../results/figures/missing_mechanisms.png)与[掩码核查](../results/diagnostics/masks/by_record.csv) |
 | A3–A4 · 只用 32 条记录训练会怎样？哪些样本的预测方向会改变？ | [训练量热力图](../results/figures/training_size.png)与[配对错误](../results/metrics/error_analysis/A4_counts.csv) |
 | A5–A6 · 同样四条标注记录下，谁的排序更好？ | [事后分析](A5-A6.zh-CN.md)发现 Qwen 在完整输入时领先，在高缺失时落后。 |
+| A5-S1～S5 · 反转有多稳定？ | [同时置信带、随机训练集与参数敏感性](A5-stability.zh-CN.md) |
 | B1–B3 · 交换源中心和目标中心后结果如何变化？ | [双向迁移与阳性率标准化](../results/metrics/distribution_shift/B1_B3_transfer.csv) |
 | C1–C3 · 字段名称、标签映射和示例数量对 Qwen 有何影响？ | [提示消融对照图](../results/figures/prompt_ablations.png)与[指标](../results/metrics/ablation/C1_C3_prompts.csv) |
 | C4 · 事后探索，校正标签偏好能否减少错误？ | [对称化结果](C4.zh-CN.md)显示四样本完整输入准确率从 52.91% 升至 61.10%，高缺失时漏报增加。 |

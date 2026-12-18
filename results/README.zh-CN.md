@@ -21,6 +21,8 @@ A 组研究信息缺失与训练样本量，B 组研究跨中心迁移，C 组�
 | D1 · 随机森林缺失值处理策略 | [统计插补与原生 NaN 路由](metrics/sample_efficiency/A3_D1_performance.csv) | [随机森林与 LR 诊断数据](predictions/interpretability/contributions_and_routing.csv) |
 | D2 · 传统模型决策机制 | [特征贡献与叶节点变化](metrics/interpretability/D2_mechanisms.csv) | [各折指标](metrics/interpretability/D2_detail.csv) |
 
+[A5-S1～S5 · 统计验证](../docs/A5-stability.zh-CN.md)包括[逐条预测](predictions/stability/)、[指标](metrics/stability/)、[抽样分布](statistics/stability/)与[图表](figures/stability/)。
+
 [A5–A6 · 极小样本与剩余字段](../docs/A5-A6.zh-CN.md)为独立事后探索，见[逐条预测](predictions/limits/)、[分层指标](metrics/limits/)、[配对区间](statistics/limits/)和[图表](figures/limits/)。
 
 另一项事后探索 [C4 · 标签偏好校正](../docs/C4.zh-CN.md)，单独保存[逐条分数](predictions/calibration/)、[指标](metrics/calibration/)、[抽样与区间](statistics/calibration/)、[图表](figures/calibration/)和[独立清单](metadata/calibration/manifest.json)。

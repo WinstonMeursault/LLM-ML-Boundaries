@@ -1,0 +1,111 @@
+{
+  "seed": 2026121805,
+  "draws": {
+    "4": 500,
+    "8": 500,
+    "12": 200,
+    "16": 200,
+    "24": 100,
+    "32": 100
+  },
+  "grid": {
+    "LR": [
+      {
+        "alpha": 0.01
+      },
+      {
+        "alpha": 0.1
+      },
+      {
+        "alpha": 1.0
+      },
+      {
+        "alpha": 10.0
+      },
+      {
+        "alpha": 100.0
+      }
+    ],
+    "RF": [
+      {
+        "max_features": "sqrt",
+        "bootstrap": true,
+        "max_depth": null
+      },
+      {
+        "max_features": "sqrt",
+        "bootstrap": true,
+        "max_depth": 2
+      },
+      {
+        "max_features": "sqrt",
+        "bootstrap": false,
+        "max_depth": null
+      },
+      {
+        "max_features": "sqrt",
+        "bootstrap": false,
+        "max_depth": 2
+      },
+      {
+        "max_features": null,
+        "bootstrap": true,
+        "max_depth": null
+      },
+      {
+        "max_features": null,
+        "bootstrap": true,
+        "max_depth": 2
+      },
+      {
+        "max_features": null,
+        "bootstrap": false,
+        "max_depth": null
+      },
+      {
+        "max_features": null,
+        "bootstrap": false,
+        "max_depth": 2
+      }
+    ]
+  },
+  "defaults": {
+    "LR": {
+      "C": "deprecated",
+      "alpha": 1.0,
+      "class_weight": null,
+      "dual": "deprecated",
+      "fit_intercept": true,
+      "intercept_scaling": "deprecated",
+      "l1_ratio": 0.0,
+      "max_iter": 1000,
+      "random_state": null,
+      "solver": "auto",
+      "tol": 0.0001,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "RF": {
+      "bootstrap": true,
+      "categorical_features": null,
+      "ccp_alpha": 0.0,
+      "class_weight": null,
+      "criterion": "gini",
+      "max_depth": null,
+      "max_features": "sqrt",
+      "max_leaf_nodes": null,
+      "max_samples": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 1,
+      "min_samples_split": 2,
+      "min_weight_fraction_leaf": 0.0,
+      "monotonic_cst": null,
+      "n_estimators": 500,
+      "n_jobs": null,
+      "oob_score": false,
+      "random_state": 1861866216,
+      "verbose": 0,
+      "warm_start": false
+    }
+  }
+}
