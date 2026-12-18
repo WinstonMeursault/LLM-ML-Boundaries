@@ -29,6 +29,7 @@
 |---|---|
 | A1–A2 · 缺失机制会影响结果吗？ | [三种缺失机制](../results/figures/missing_mechanisms.png)与[掩码核查](../results/diagnostics/masks/by_record.csv) |
 | A3–A4 · 只用 32 条记录训练会怎样？哪些样本的预测方向会改变？ | [训练量热力图](../results/figures/training_size.png)与[配对错误](../results/metrics/error_analysis/A4_counts.csv) |
+| A5–A6 · 同样四条标注记录下，谁的排序更好？ | [事后分析](A5-A6.zh-CN.md)发现 Qwen 在完整输入时领先，在高缺失时落后。 |
 | B1–B3 · 交换源中心和目标中心后结果如何变化？ | [双向迁移与阳性率标准化](../results/metrics/distribution_shift/B1_B3_transfer.csv) |
 | C1–C3 · 字段名称、标签映射和示例数量对 Qwen 有何影响？ | [提示消融对照图](../results/figures/prompt_ablations.png)与[指标](../results/metrics/ablation/C1_C3_prompts.csv) |
 | C4 · 事后探索，校正标签偏好能否减少错误？ | [对称化结果](C4.zh-CN.md)显示四样本完整输入准确率从 52.91% 升至 61.10%，高缺失时漏报增加。 |
@@ -37,7 +38,7 @@
 ## 进一步发现
 
 - **缺失机制。** 年龄始终可见、其余九项缺失率为 50% 时，4-shot 的 AUC 从 MCAR 的 0.6431 降至 MNAR 的 0.5300。
-- **训练量。** 从 32 条记录到完整训练折，主要配对的平均 AUC 差值均未变号。实验未覆盖更小的训练集。
+- **训练量。** 从 32 条记录到完整训练折，主要配对的平均 AUC 差值均未变号。A5 单独测试更小的平衡训练集。
 - **跨中心迁移。** 实验纳入了 261 条完整的 Hungary 记录。迁移方向会影响结果，中心间的记录方式差异也可能产生影响。
 - **提示消融。** 同时移除字段名、单位和类别文字后，完整输入下零样本 AUC 从 0.7361 降至 0.4187，4-shot 从 0.7903 变为 0.7930。
 - **随机森林路由。** 在 90% 缺失时，原生路由提高了 AUC，但漏报率也从 36.15% 增至 82.02%。

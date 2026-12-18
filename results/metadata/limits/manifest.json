@@ -1,0 +1,80 @@
+{
+  "seed": 20261218,
+  "sizes": [
+    4,
+    8,
+    12,
+    16,
+    24,
+    32
+  ],
+  "bootstrap": "C4 patients.npz",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "python": "3.12.16",
+  "original": "e3cc51141d1d32a530041bfe474c400df4f1231da90d27b66f02578b2463bf03",
+  "c4": "b37570bfb9127f6acc657255fd14685ef104056b2c9906effbfec4324376918e",
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.10.0",
+    "matplotlib": "3.11.2",
+    "joblib": "1.6.0"
+  },
+  "models": {
+    "LR": {
+      "C": "deprecated",
+      "alpha": 1.0,
+      "class_weight": null,
+      "dual": "deprecated",
+      "fit_intercept": true,
+      "intercept_scaling": "deprecated",
+      "l1_ratio": 0.0,
+      "max_iter": 1000,
+      "random_state": null,
+      "solver": "auto",
+      "tol": 0.0001,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "RF": {
+      "bootstrap": true,
+      "categorical_features": null,
+      "ccp_alpha": 0.0,
+      "class_weight": null,
+      "criterion": "gini",
+      "max_depth": null,
+      "max_features": "sqrt",
+      "max_leaf_nodes": null,
+      "max_samples": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 1,
+      "min_samples_split": 2,
+      "min_weight_fraction_leaf": 0.0,
+      "monotonic_cst": null,
+      "n_estimators": 500,
+      "n_jobs": null,
+      "oob_score": false,
+      "random_state": 1861866216,
+      "verbose": 0,
+      "warm_start": false
+    }
+  },
+  "files": {
+    "figures/limits/A5.png": "e31b63750366c255a1400530fd9fc3e61dc3206ca1cdd3574a098d50920c310f",
+    "figures/limits/A6.png": "5659e6bfff01763e85bf520e9fe2fa4666f1120ed78b7321bf2b98588ec886b0",
+    "figures/limits/matched.png": "e6336e6c59d6b85b332087e8eb3a57a3f97ed755acd0971fad386c3004062be9",
+    "logs/limits/run.log": "a5786c5bf598bfe5e676edd83b6d74f00ad10542779c8ce9a16f28c2fde51868",
+    "metadata/limits/A5_subsets.csv": "017a04192736445039bbec8cca96b839b6ab77a652925fee69f48301f403aa87",
+    "metadata/limits/A6_masks.csv": "0bcfd9b8117c3319639a6873d0322c23888b30a7c3c963d4d09b8549c1d70cac",
+    "metrics/limits/A5_detail.csv": "4d68acef4db1f427c5bf2ebb838bc45b7ca316734f1f29637031306ef51aa90b",
+    "metrics/limits/A5_matched.csv": "18b4b81e1eba8487fe9e04120b4e7dbc537f9c6af828bbdcfdea75de186d61a1",
+    "metrics/limits/A5_summary.csv": "aae0c0adf0685473a326e9ae2e4e9bd632f25e72dcd1bacc81a21139361aa8c0",
+    "metrics/limits/A6_coverage.csv": "12e9cc8c7841a82d9a18fd9eaeaa16e3e297a389c054f42d1aa814d53d8bb9af",
+    "metrics/limits/A6_detail.csv": "1745a64057cec860137265e457cfa725528523f0186a7d68f3e2dff666e29fff",
+    "metrics/limits/A6_summary.csv": "cdd051703a8c9a96d080a47332783ea5e384e56408578014156a54cceb1bd6fe",
+    "predictions/limits/A5_scores.csv": "e8095389031e3a5240c81f393d75ecb55a18dee6bd79ddf36015a98b89e08dfd",
+    "statistics/limits/A5_deltas.npz": "2498d0d68fc96da85905897d1fecaa211b53e3c8e67e280a52bc2e1f1c8db832",
+    "statistics/limits/A5_intervals.csv": "7bd2652d40a78c0c969c255845ea09e6dbdbbf9465c6bd46b348b0a4f1f3a3b4"
+  }
+}

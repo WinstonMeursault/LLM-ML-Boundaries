@@ -1,6 +1,6 @@
 # 实验结果文件说明
 
-[English](FILES.md) · [结果索引](../results/README.zh-CN.md) · [实验设计](STUDY.zh-CN.md) · [复现指南](REPRODUCE.zh-CN.md) · [C4 事后校正实验](C4.zh-CN.md)
+[English](FILES.md) · [结果索引](../results/README.zh-CN.md) · [实验设计](STUDY.zh-CN.md) · [复现指南](REPRODUCE.zh-CN.md) · [C4 事后校正实验](C4.zh-CN.md) · [A5–A6](A5-A6.zh-CN.md)
 
 ## 追溯一条预测
 

@@ -29,6 +29,7 @@ All 40 upper bounds for Qwen minus baseline were below zero under the study's ap
 |---|---|
 | A1–A2 · Does the cause of missingness matter? | [Three mechanisms](results/figures/missing_mechanisms.png) and [mask checks](results/diagnostics/masks/by_record.csv) |
 | A3–A4 · What happens with 32 training records? Which cases change direction? | [Training-size heatmap](results/figures/training_size.png) and [paired errors](results/metrics/error_analysis/A4_counts.csv) |
+| A5–A6 · Which model ranks better with the same four labels? | [Post-hoc analysis](docs/A5-A6.md) finds a Qwen lead on complete inputs and a deficit at high missingness. |
 | B1–B3 · Does the direction of transfer matter? | [Cleveland and Hungary, with and without prevalence standardization](results/metrics/distribution_shift/B1_B3_transfer.csv) |
 | C1–C3 · How sensitive is Qwen to field names, label mapping and example count? | [Prompt comparisons](results/figures/prompt_ablations.png) and [scores](results/metrics/ablation/C1_C3_prompts.csv) |
 | C4 · Post hoc, can combining label mappings reduce errors? | [Symmetrization](docs/C4.md) raised complete four-shot accuracy from 52.91% to 61.10%. At high missingness, more positives were missed. |
@@ -37,7 +38,7 @@ All 40 upper bounds for Qwen minus baseline were below zero under the study's ap
 ## Further findings
 
 - **Missingness.** With age always visible and 50% of the other nine fields masked, four-shot AUC fell from 0.6431 under MCAR to 0.5300 under MNAR.
-- **Training size.** No primary mean AUC contrast changed sign with training sizes from 32 records to a full fold. Smaller sizes were not tested.
+- **Training size.** No primary mean AUC contrast changed sign with training sizes from 32 records to a full fold. A5 separately tests smaller balanced sets.
 - **Transfer.** The direction of transfer mattered for the 261 complete Hungarian records. Differences in recording practices may contribute.
 - **Prompts.** Removing field names, units and category wording together changed complete-input AUC from 0.7361 to 0.4187 for zero-shot and from 0.7903 to 0.7930 for four-shot.
 - **Forest routing.** At 90% missingness, native routing improved AUC but raised the false negative rate from 36.15% to 82.02%.

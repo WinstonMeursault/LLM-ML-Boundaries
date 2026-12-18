@@ -1,6 +1,6 @@
 # 实验复现指南
 
-[English](REPRODUCE.md) · [项目首页](README.zh-CN.md) · [实验设计与署名](STUDY.zh-CN.md) · [结果文件说明](FILES.zh-CN.md) · [C4 事后校正实验](C4.zh-CN.md)
+[English](REPRODUCE.md) · [项目首页](README.zh-CN.md) · [实验设计与署名](STUDY.zh-CN.md) · [结果文件说明](FILES.zh-CN.md) · [C4 事后校正实验](C4.zh-CN.md) · [A5–A6](A5-A6.zh-CN.md)
 
 A1–D2 的命令均在 Windows CMD 中从仓库根目录执行。原实验使用 Windows、Python 3.12.16、PyTorch 2.14.1+cu130、Transformers 5.27.1、scikit-learn 1.10.0，以及一块配备 16 GB 显存的 RTX 5080 Laptop GPU。主随机种子为 `20261215`。仓库中的[实验配置](../config/config.json)和[依赖快照](../config/requirements.lock)对应已发布的实验。
 

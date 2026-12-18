@@ -1,6 +1,6 @@
 # How the comparisons were made
 
-[中文版](STUDY.zh-CN.md) · [Overview](../README.md) · [Reproduce the study](REPRODUCE.md) · [Experiment index](../results/README.md) · [C4 post-hoc calibration](C4.md)
+[中文版](STUDY.zh-CN.md) · [Overview](../README.md) · [Reproduce the study](REPRODUCE.md) · [Experiment index](../results/README.md) · [C4 post-hoc calibration](C4.md) · [A5–A6](A5-A6.md)
 
 ## Data and attribution
 
