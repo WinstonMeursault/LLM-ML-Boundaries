@@ -1,6 +1,6 @@
 # Experiment results
 
-[中文版](README.zh-CN.md) · [Study design](../docs/STUDY.md) · [Field dictionary](../docs/FILES.md) · [Reproduction](../docs/REPRODUCE.md) · [Overview](../README.md) · [C4 post-hoc calibration](../docs/C4.md)
+[中文版](README.zh-CN.md) · [Study design](../docs/STUDY.md) · [Field dictionary](../docs/FILES.md) · [Reproduction](../docs/REPRODUCE.md) · [Overview](../README.md) · [C4 post-hoc calibration](../docs/C4.md) · [A5-S6](../docs/A5-S6.md)
 
 The twelve experiments below use the same Cleveland task. Transfer experiments also use the Hungarian center. **No primary ROC-AUC crossover was observed** on the tested A1 grid. See the [paired differences](figures/paired_differences.png) before interpreting the accuracy curves.
 

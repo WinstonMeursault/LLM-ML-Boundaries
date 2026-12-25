@@ -1,6 +1,6 @@
 # A5-S1 to S5 · How stable is the crossover with four labels?
 
-[中文版](A5-stability.zh-CN.md) · [A5 and A6](A5-A6.md) · [Results index](../results/README.md)
+[中文版](A5-stability.zh-CN.md) · [A5 and A6](A5-A6.md) · [Results index](../results/README.md) · [A5-S6](A5-S6.md)
 
 This exploratory analysis follows the observed A5 crossover on 303 Cleveland records. The primary contrast is normal-mapping Qwen 4-shot ROC-AUC minus LR or RF ROC-AUC. A positive value favors Qwen's ranking. We reuse five folds, masks and prompts without updating Qwen. The 100% blank condition is a consistency check only.
 

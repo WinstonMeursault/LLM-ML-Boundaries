@@ -4,3 +4,6 @@
 *.md text eol=lf
 results/** -text
 results/**/*.csv whitespace=cr-at-eol
+# Preserve the archived Windows log and CMD exit records byte for byte.
+results/logs/s6/*.log whitespace=cr-at-eol,-blank-at-eof
+results/logs/s6/*.exit whitespace=cr-at-eol,-blank-at-eol

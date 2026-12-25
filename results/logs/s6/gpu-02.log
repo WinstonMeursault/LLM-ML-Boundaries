@@ -1,0 +1,12 @@
+Tue Dec 22 10:15:59 2026 2.14.1+cu130 5.27.1 NVIDIA GeForce RTX 5080 Laptop GPU [15, 16]
+Tue Dec 22 10:16:03 2026 start f1_g06_d1 1891 1162
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+f1_g06_d1 256 43.67
+f1_g06_d1 512 80.88
+f1_g06_d1 768 118.13
+f1_g06_d1 1024 155.5
+saved f1_g06_d1 1891 1162 175.59 8981
+Tue Dec 22 10:18:58 2026 start f2_g06_d0 1891 1133
+f2_g06_d0 256 44.57
+f2_g06_d0 512 83.1

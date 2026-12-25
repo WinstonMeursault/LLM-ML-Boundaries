@@ -1,0 +1,120 @@
+Tue Dec 22 10:42:35 2026 2.14.1+cu130 5.27.1 NVIDIA GeForce RTX 5080 Laptop GPU [15, 16]
+Tue Dec 22 10:42:39 2026 start f2_g06_d0 1891 1133
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+f2_g06_d0 256 40.88
+f2_g06_d0 512 75.82
+f2_g06_d0 768 110.89
+f2_g06_d0 1024 145.94
+saved f2_g06_d0 1891 1133 160.88 9004
+Tue Dec 22 10:45:20 2026 start f2_g06_d1 1891 1133
+f2_g06_d1 256 39.47
+f2_g06_d1 512 76.87
+f2_g06_d1 768 114.22
+f2_g06_d1 1024 151.6
+saved f2_g06_d1 1891 1133 167.46 9004
+Tue Dec 22 10:48:07 2026 start f3_g06_d0 1860 1137
+f3_g06_d0 256 41.86
+f3_g06_d0 512 80.0
+f3_g06_d0 768 117.79
+f3_g06_d0 1024 155.77
+saved f3_g06_d0 1860 1137 172.31 9004
+Tue Dec 22 10:50:59 2026 start f3_g06_d1 1860 1137
+f3_g06_d1 256 41.92
+f3_g06_d1 512 80.07
+f3_g06_d1 768 117.88
+f3_g06_d1 1024 155.79
+saved f3_g06_d1 1860 1137 172.31 9004
+Tue Dec 22 10:53:52 2026 start f4_g06_d0 1860 1160
+f4_g06_d0 256 41.4
+f4_g06_d0 512 78.86
+f4_g06_d0 768 116.35
+f4_g06_d0 1024 153.82
+saved f4_g06_d0 1860 1160 173.62 9004
+Tue Dec 22 10:56:45 2026 start f4_g06_d1 1860 1160
+f4_g06_d1 256 41.32
+f4_g06_d1 512 78.79
+f4_g06_d1 768 116.26
+f4_g06_d1 1024 153.72
+saved f4_g06_d1 1860 1160 173.52 9004
+Tue Dec 22 10:59:39 2026 start f0_g07_d0 1891 1218
+f0_g07_d0 256 41.0
+f0_g07_d0 512 78.18
+f0_g07_d0 768 115.34
+f0_g07_d0 1024 152.6
+saved f0_g07_d0 1891 1218 180.85 9004
+Tue Dec 22 11:02:40 2026 start f0_g07_d1 1891 1218
+f0_g07_d1 256 41.01
+f0_g07_d1 512 78.19
+f0_g07_d1 768 115.37
+f0_g07_d1 1024 152.62
+saved f0_g07_d1 1891 1218 180.84 9004
+Tue Dec 22 11:05:40 2026 start f1_g07_d0 1891 1162
+f1_g07_d0 256 40.41
+f1_g07_d0 512 76.52
+f1_g07_d0 768 112.64
+f1_g07_d0 1024 148.76
+saved f1_g07_d0 1891 1162 168.22 9004
+Tue Dec 22 11:08:29 2026 start f1_g07_d1 1891 1162
+f1_g07_d1 256 40.76
+f1_g07_d1 512 77.77
+f1_g07_d1 768 114.73
+f1_g07_d1 1024 151.76
+saved f1_g07_d1 1891 1162 171.69 9004
+Tue Dec 22 11:11:21 2026 start f2_g07_d0 1891 1133
+f2_g07_d0 256 42.32
+f2_g07_d0 512 79.75
+f2_g07_d0 768 117.48
+f2_g07_d0 1024 155.13
+saved f2_g07_d0 1891 1133 171.02 9004
+Tue Dec 22 11:14:12 2026 start f2_g07_d1 1891 1133
+f2_g07_d1 256 42.34
+f2_g07_d1 512 79.84
+f2_g07_d1 768 117.55
+f2_g07_d1 1024 155.18
+saved f2_g07_d1 1891 1133 171.1 9004
+Tue Dec 22 11:17:03 2026 start f3_g07_d0 1860 1137
+f3_g07_d0 256 42.35
+f3_g07_d0 512 80.6
+f3_g07_d0 768 118.67
+f3_g07_d0 1024 156.77
+saved f3_g07_d0 1860 1137 173.29 9004
+Tue Dec 22 11:19:56 2026 start f3_g07_d1 1860 1137
+f3_g07_d1 256 42.36
+f3_g07_d1 512 80.63
+f3_g07_d1 768 118.69
+f3_g07_d1 1024 156.79
+saved f3_g07_d1 1860 1137 173.34 9004
+Tue Dec 22 11:22:50 2026 start f4_g07_d0 1860 1160
+f4_g07_d0 256 40.31
+f4_g07_d0 512 76.59
+f4_g07_d0 768 112.92
+f4_g07_d0 1024 149.26
+saved f4_g07_d0 1860 1160 168.51 9004
+Tue Dec 22 11:25:38 2026 start f4_g07_d1 1860 1160
+f4_g07_d1 256 40.02
+f4_g07_d1 512 76.35
+f4_g07_d1 768 112.62
+f4_g07_d1 1024 148.94
+saved f4_g07_d1 1860 1160 168.23 9004
+Tue Dec 22 11:28:26 2026 start f0_g08_d0 1891 1218
+f0_g08_d0 256 41.24
+f0_g08_d0 512 78.43
+f0_g08_d0 768 115.66
+f0_g08_d0 1024 152.89
+saved f0_g08_d0 1891 1218 181.14 9004
+Tue Dec 22 11:31:27 2026 start f0_g08_d1 1891 1218
+f0_g08_d1 256 41.36
+f0_g08_d1 512 78.57
+f0_g08_d1 768 115.77
+f0_g08_d1 1024 153.07
+saved f0_g08_d1 1891 1218 181.32 9004
+Tue Dec 22 11:34:28 2026 start f1_g08_d0 1891 1162
+f1_g08_d0 256 41.91
+f1_g08_d0 512 81.0
+f1_g08_d0 768 120.44
+f1_g08_d0 1024 160.46
+saved f1_g08_d0 1891 1162 186.15 9004
+Tue Dec 22 11:37:35 2026 start f1_g08_d1 1891 1162
+f1_g08_d1 256 54.5
+f1_g08_d1 512 100.97

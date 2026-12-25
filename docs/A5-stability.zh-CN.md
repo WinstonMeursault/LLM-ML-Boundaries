@@ -1,6 +1,6 @@
 # A5-S1～S5 · 四条标注记录下的优势反转有多稳定？
 
-[English](A5-stability.md) · [原 A5 与 A6](A5-A6.zh-CN.md) · [结果索引](../results/README.zh-CN.md)
+[English](A5-stability.md) · [原 A5 与 A6](A5-A6.zh-CN.md) · [结果索引](../results/README.zh-CN.md) · [A5-S6](A5-S6.zh-CN.md)
 
 这是在看到 A5 的交叉曲线后追加的探索性分析。研究对象是 Cleveland 的 303 条记录，主指标是正常映射 Qwen 4-shot 的 ROC-AUC 减 LR 或 RF 的 ROC-AUC。差值为正表示 Qwen 排序更好。沿用原五折、掩码和示例，不更新大模型。100% 全空仅用于一致性检查。
 

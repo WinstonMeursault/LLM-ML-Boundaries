@@ -1,0 +1,325 @@
+Tue Dec 22 08:25:02 2026 2.14.1+cu130 5.27.1 NVIDIA GeForce RTX 5080 Laptop GPU [15, 16]
+Tue Dec 22 08:25:06 2026 start f0_g03_d0 1891 1218
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+f0_g03_d0 256 51.89
+f0_g03_d0 512 94.91
+f0_g03_d0 768 136.63
+f0_g03_d0 1024 177.27
+saved f0_g03_d0 1891 1218 207.54 9004
+Tue Dec 22 08:28:34 2026 start f0_g03_d1 1891 1218
+f0_g03_d1 256 43.63
+f0_g03_d1 512 82.15
+f0_g03_d1 768 120.75
+f0_g03_d1 1024 159.24
+saved f0_g03_d1 1891 1218 188.39 9004
+Tue Dec 22 08:31:42 2026 start f1_g03_d0 1891 1162
+f1_g03_d0 256 43.53
+f1_g03_d0 512 83.29
+f1_g03_d0 768 122.94
+f1_g03_d0 1024 162.35
+saved f1_g03_d0 1891 1162 182.19 9004
+Tue Dec 22 08:34:45 2026 start f1_g03_d1 1891 1162
+f1_g03_d1 256 44.06
+f1_g03_d1 512 89.18
+f1_g03_d1 768 134.53
+f1_g03_d1 1024 179.88
+saved f1_g03_d1 1891 1162 201.08 9004
+Tue Dec 22 08:38:05 2026 start f2_g03_d0 1891 1133
+f2_g03_d0 256 45.33
+f2_g03_d0 512 86.81
+f2_g03_d0 768 125.9
+f2_g03_d0 1024 168.55
+saved f2_g03_d0 1891 1133 186.96 9004
+Tue Dec 22 08:41:13 2026 start f2_g03_d1 1891 1133
+f2_g03_d1 256 46.48
+f2_g03_d1 512 86.75
+f2_g03_d1 768 125.44
+f2_g03_d1 1024 163.86
+saved f2_g03_d1 1891 1133 180.11 9004
+Tue Dec 22 08:44:13 2026 start f3_g03_d0 1860 1137
+f3_g03_d0 256 40.97
+f3_g03_d0 512 77.98
+f3_g03_d0 768 114.99
+f3_g03_d0 1024 152.04
+saved f3_g03_d0 1860 1137 168.4 9004
+Tue Dec 22 08:47:01 2026 start f3_g03_d1 1860 1137
+f3_g03_d1 256 41.09
+f3_g03_d1 512 78.14
+f3_g03_d1 768 115.19
+f3_g03_d1 1024 152.21
+saved f3_g03_d1 1860 1137 168.57 9004
+Tue Dec 22 08:49:50 2026 start f4_g03_d0 1860 1160
+f4_g03_d0 256 43.08
+f4_g03_d0 512 81.58
+f4_g03_d0 768 120.29
+f4_g03_d0 1024 158.85
+saved f4_g03_d0 1860 1160 179.18 9004
+Tue Dec 22 08:52:49 2026 start f4_g03_d1 1860 1160
+f4_g03_d1 256 43.16
+f4_g03_d1 512 81.67
+f4_g03_d1 768 120.32
+f4_g03_d1 1024 158.87
+saved f4_g03_d1 1860 1160 179.2 9004
+Tue Dec 22 08:55:48 2026 start f0_g04_d0 1891 1218
+f0_g04_d0 256 43.39
+f0_g04_d0 512 81.94
+f0_g04_d0 768 120.74
+f0_g04_d0 1024 160.0
+saved f0_g04_d0 1891 1218 189.51 9005
+Tue Dec 22 08:58:57 2026 start f0_g04_d1 1891 1218
+f0_g04_d1 256 43.35
+f0_g04_d1 512 82.14
+f0_g04_d1 768 121.01
+f0_g04_d1 1024 160.24
+saved f0_g04_d1 1891 1218 189.84 9005
+Tue Dec 22 09:02:08 2026 start f1_g04_d0 1891 1162
+f1_g04_d0 256 42.61
+f1_g04_d0 512 80.63
+f1_g04_d0 768 118.67
+f1_g04_d0 1024 156.67
+saved f1_g04_d0 1891 1162 177.16 9005
+Tue Dec 22 09:05:05 2026 start f1_g04_d1 1891 1162
+f1_g04_d1 256 42.86
+f1_g04_d1 512 80.92
+f1_g04_d1 768 118.96
+f1_g04_d1 1024 157.02
+saved f1_g04_d1 1891 1162 177.47 9005
+Tue Dec 22 09:08:02 2026 start f2_g04_d0 1891 1133
+f2_g04_d0 256 42.11
+f2_g04_d0 512 80.17
+f2_g04_d0 768 118.29
+f2_g04_d0 1024 156.36
+saved f2_g04_d0 1891 1133 172.57 9005
+Tue Dec 22 09:10:54 2026 start f2_g04_d1 1891 1133
+f2_g04_d1 256 42.09
+f2_g04_d1 512 80.03
+f2_g04_d1 768 118.03
+f2_g04_d1 1024 156.09
+saved f2_g04_d1 1891 1133 172.27 9005
+Tue Dec 22 09:13:47 2026 start f3_g04_d0 1860 1137
+f3_g04_d0 256 42.44
+f3_g04_d0 512 80.75
+f3_g04_d0 768 118.99
+f3_g04_d0 1024 157.32
+saved f3_g04_d0 1860 1137 174.19 9005
+Tue Dec 22 09:16:41 2026 start f3_g04_d1 1860 1137
+f3_g04_d1 256 42.84
+f3_g04_d1 512 81.2
+f3_g04_d1 768 119.49
+f3_g04_d1 1024 157.79
+saved f3_g04_d1 1860 1137 174.62 9005
+Tue Dec 22 09:19:36 2026 start f4_g04_d0 1860 1160
+f4_g04_d0 256 42.09
+f4_g04_d0 512 80.04
+f4_g04_d0 768 118.04
+f4_g04_d0 1024 156.06
+saved f4_g04_d0 1860 1160 176.27 9005
+Tue Dec 22 09:22:32 2026 start f4_g04_d1 1860 1160
+f4_g04_d1 256 41.86
+f4_g04_d1 512 79.85
+f4_g04_d1 768 117.89
+f4_g04_d1 1024 155.98
+saved f4_g04_d1 1860 1160 176.2 9005
+Tue Dec 22 09:25:28 2026 start f0_g05_d0 1891 1218
+f0_g05_d0 256 42.62
+f0_g05_d0 512 80.33
+f0_g05_d0 768 118.43
+f0_g05_d0 1024 156.8
+saved f0_g05_d0 1891 1218 185.83 9005
+Tue Dec 22 09:28:34 2026 start f0_g05_d1 1891 1218
+f0_g05_d1 256 42.8
+f0_g05_d1 512 80.94
+f0_g05_d1 768 119.24
+f0_g05_d1 1024 157.62
+saved f0_g05_d1 1891 1218 186.67 9005
+Tue Dec 22 09:31:41 2026 start f1_g05_d0 1891 1162
+f1_g05_d0 256 42.21
+f1_g05_d0 512 80.15
+f1_g05_d0 768 118.14
+f1_g05_d0 1024 156.19
+saved f1_g05_d0 1891 1162 176.68 9005
+Tue Dec 22 09:34:38 2026 start f1_g05_d1 1891 1162
+f1_g05_d1 256 42.26
+f1_g05_d1 512 80.29
+f1_g05_d1 768 118.3
+f1_g05_d1 1024 156.35
+saved f1_g05_d1 1891 1162 176.85 9005
+Tue Dec 22 09:37:34 2026 start f2_g05_d0 1891 1133
+f2_g05_d0 256 42.91
+f2_g05_d0 512 81.14
+f2_g05_d0 768 120.0
+f2_g05_d0 1024 161.82
+saved f2_g05_d0 1891 1133 179.56 9005
+Tue Dec 22 09:40:34 2026 start f2_g05_d1 1891 1133
+f2_g05_d1 256 46.76
+f2_g05_d1 512 87.63
+f2_g05_d1 768 130.8
+f2_g05_d1 1024 177.4
+saved f2_g05_d1 1891 1133 225.95 9005
+Tue Dec 22 09:44:20 2026 start f3_g05_d0 1860 1137
+f3_g05_d0 256 47.78
+f3_g05_d0 512 94.87
+f3_g05_d0 768 143.13
+f3_g05_d0 1024 190.43
+saved f3_g05_d0 1860 1137 211.36 9005
+Tue Dec 22 09:47:51 2026 start f3_g05_d1 1860 1137
+f3_g05_d1 256 51.36
+f3_g05_d1 512 96.95
+f3_g05_d1 768 144.27
+f3_g05_d1 1024 189.48
+saved f3_g05_d1 1860 1137 209.35 9005
+Tue Dec 22 09:51:20 2026 start f4_g05_d0 1860 1160
+f4_g05_d0 256 49.55
+f4_g05_d0 512 94.76
+f4_g05_d0 768 140.85
+f4_g05_d0 1024 187.0
+saved f4_g05_d0 1860 1160 211.31 9005
+Tue Dec 22 09:54:52 2026 start f4_g05_d1 1860 1160
+f4_g05_d1 256 49.46
+f4_g05_d1 512 94.43
+f4_g05_d1 768 139.19
+f4_g05_d1 1024 183.7
+saved f4_g05_d1 1860 1160 207.18 9005
+Tue Dec 22 09:58:20 2026 start f0_g06_d0 1891 1218
+f0_g06_d0 256 50.14
+f0_g06_d0 512 95.4
+f0_g06_d0 768 142.16
+f0_g06_d0 1024 192.94
+saved f0_g06_d0 1891 1218 232.86 9005
+Tue Dec 22 10:02:12 2026 start f0_g06_d1 1891 1218
+f0_g06_d1 256 55.46
+f0_g06_d1 512 107.67
+f0_g06_d1 768 160.19
+f0_g06_d1 1024 210.08
+saved f0_g06_d1 1891 1218 245.26 9005
+Tue Dec 22 10:06:17 2026 start f1_g06_d0 1891 1162
+f1_g06_d0 256 50.09
+f1_g06_d0 512 98.93
+f1_g06_d0 768 151.51
+f1_g06_d0 1024 197.36
+saved f1_g06_d0 1891 1162 223.07 9005
+Tue Dec 22 10:10:00 2026 start f1_g06_d1 1891 1162
+f1_g06_d1 256 67.47
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "E:\SDU\2026\ML\Final Ass\src\s6.py", line 133, in <module>
+    inference(sys.argv[1]=="pilot")
+  File "E:\SDU\2026\ML\Final Ass\src\s6.py", line 114, in inference
+    cache.update(zip(batch,score(model,tok,labels,batch)))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\SDU\2026\ML\Final Ass\.venv\Lib\site-packages\torch\utils\_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "E:\SDU\2026\ML\Final Ass\src\llm.py", line 53, in score
+    logits = model(**inputs, use_cache=False, logits_to_keep=1).logits[:, -1].float()
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\SDU\2026\ML\Final Ass\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\SDU\2026\ML\Final Ass\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\SDU\2026\ML\Final Ass\.venv\Lib\site-packages\transformers\utils\generic.py", line 1081, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\SDU\2026\ML\Final Ass\.venv\Lib\site-packages\transformers\utils\deprecation.py", line 178, in wrapped_func
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "E:\SDU\2026\ML\Final Ass\.venv\Lib\site-packages\transformers\models\qwen3_5\modeling_qwen3_5.py", line 1914, in forward
+    outputs = self.model(
+              ^^^^^^^^^^^
+  File "E:\SDU\2026\ML\Final Ass\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\SDU\2026\ML\Final Ass\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\SDU\2026\ML\Final Ass\.venv\Lib\site-packages\transformers\utils\generic.py", line 1081, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\SDU\2026\ML\Final Ass\.venv\Lib\site-packages\transformers\utils\deprecation.py", line 178, in wrapped_func
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "E:\SDU\2026\ML\Final Ass\.venv\Lib\site-packages\transformers\models\qwen3_5\modeling_qwen3_5.py", line 1721, in forward
+    outputs = self.language_model(
+              ^^^^^^^^^^^^^^^^^^^^
+  File "E:\SDU\2026\ML\Final Ass\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\SDU\2026\ML\Final Ass\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\SDU\2026\ML\Final Ass\.venv\Lib\site-packages\transformers\utils\generic.py", line 1227, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\SDU\2026\ML\Final Ass\.venv\Lib\site-packages\transformers\utils\output_capturing.py", line 362, in wrapper
+    outputs = func(self, *args, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\SDU\2026\ML\Final Ass\.venv\Lib\site-packages\transformers\utils\deprecation.py", line 178, in wrapped_func
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "E:\SDU\2026\ML\Final Ass\.venv\Lib\site-packages\transformers\models\qwen3_5\modeling_qwen3_5.py", line 1355, in forward
+    hidden_states = decoder_layer(
+                    ^^^^^^^^^^^^^^
+  File "E:\SDU\2026\ML\Final Ass\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\SDU\2026\ML\Final Ass\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\SDU\2026\ML\Final Ass\.venv\Lib\site-packages\transformers\modeling_layers.py", line 124, in forward_with_checkpointing
+    return forward(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\SDU\2026\ML\Final Ass\.venv\Lib\site-packages\transformers\utils\deprecation.py", line 178, in wrapped_func
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "E:\SDU\2026\ML\Final Ass\.venv\Lib\site-packages\transformers\models\qwen3_5\modeling_qwen3_5.py", line 966, in forward
+    hidden_states = self.linear_attn(
+                    ^^^^^^^^^^^^^^^^^
+  File "E:\SDU\2026\ML\Final Ass\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\SDU\2026\ML\Final Ass\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\SDU\2026\ML\Final Ass\.venv\Lib\site-packages\kernels\_internals\layer\layer.py", line 616, in new_forward
+    return orig_forward(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\SDU\2026\ML\Final Ass\.venv\Lib\site-packages\transformers\integrations\accelerate.py", line 1012, in wrapped
+    output = forward_func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\SDU\2026\ML\Final Ass\.venv\Lib\site-packages\transformers\utils\deprecation.py", line 178, in wrapped_func
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "E:\SDU\2026\ML\Final Ass\.venv\Lib\site-packages\transformers\models\qwen3_5\modeling_qwen3_5.py", line 682, in forward
+    chunked_attn_out, chunked_last_recurrent_state = torch_chunk_gated_delta_rule(
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\SDU\2026\ML\Final Ass\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\SDU\2026\ML\Final Ass\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\SDU\2026\ML\Final Ass\.venv\Lib\site-packages\kernels\_internals\layer\layer.py", line 854, in forward
+    return kernel_func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\SDU\2026\ML\Final Ass\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1783, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\SDU\2026\ML\Final Ass\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1794, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\SDU\2026\ML\Final Ass\.venv\Lib\site-packages\kernels\_internals\layer\layer.py", line 856, in forward
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "E:\SDU\2026\ML\Final Ass\.venv\Lib\site-packages\transformers\integrations\hub_kernels.py", line 671, in wrapped
+    return implementation(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\SDU\2026\ML\Final Ass\.venv\Lib\site-packages\transformers\models\qwen3_5\modeling_qwen3_5.py", line 444, in torch_chunk_gated_delta_rule
+    last_recurrent_state = torch.zeros(recurrent_state_shape, dtype=new_values.dtype, device=new_values.device)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.AcceleratorError: CUDA error: unknown error
+Search for `cudaErrorUnknown' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+

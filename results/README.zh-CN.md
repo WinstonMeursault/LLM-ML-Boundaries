@@ -1,6 +1,6 @@
 # 实验编号与结果索引
 
-[English](README.md) · [实验设计](../docs/STUDY.zh-CN.md) · [字段说明](../docs/FILES.zh-CN.md) · [复现指南](../docs/REPRODUCE.zh-CN.md) · [中文首页](../docs/README.zh-CN.md) · [C4 事后校正实验](../docs/C4.zh-CN.md)
+[English](README.md) · [实验设计](../docs/STUDY.zh-CN.md) · [字段说明](../docs/FILES.zh-CN.md) · [复现指南](../docs/REPRODUCE.zh-CN.md) · [中文首页](../docs/README.zh-CN.md) · [C4 事后校正实验](../docs/C4.zh-CN.md) · [A5-S6](../docs/A5-S6.zh-CN.md)
 
 以下 12 项实验采用相同的冠心病二分类任务，以 Cleveland 为主要数据来源，跨中心实验还使用 Hungary 数据。**在 A1 测试的全部缺失率梯度上，四组主要对照的 ROC-AUC 均未发生优势反转。** 解读准确率曲线时，请结合[配对差值图](figures/paired_differences.png)。
 
