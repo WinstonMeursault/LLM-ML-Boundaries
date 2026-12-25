@@ -21,6 +21,8 @@ A 组研究信息缺失与训练样本量，B 组研究跨中心迁移，C 组�
 | D1 · 随机森林缺失值处理策略 | [统计插补与原生 NaN 路由](metrics/sample_efficiency/A3_D1_performance.csv) | [随机森林与 LR 诊断数据](predictions/interpretability/contributions_and_routing.csv) |
 | D2 · 传统模型决策机制 | [特征贡献与叶节点变化](metrics/interpretability/D2_mechanisms.csv) | [各折指标](metrics/interpretability/D2_detail.csv) |
 
+[A5-S6 · 扩大配对验证](../docs/A5-S6.zh-CN.md) · [性能图](figures/s6/s6.png) · [汇总](metrics/s6/summary.csv) · [区间及抽样](statistics/s6/) · [原始预测](predictions/s6/)
+
 [A5-S1～S5 · 统计验证](../docs/A5-stability.zh-CN.md)包括[逐条预测](predictions/stability/)、[指标](metrics/stability/)、[抽样分布](statistics/stability/)与[图表](figures/stability/)。
 
 [A5–A6 · 极小样本与剩余字段](../docs/A5-A6.zh-CN.md)为独立事后探索，见[逐条预测](predictions/limits/)、[分层指标](metrics/limits/)、[配对区间](statistics/limits/)和[图表](figures/limits/)。

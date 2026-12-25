@@ -1,0 +1,29 @@
+{
+  "seed": 20261222,
+  "draws": 5000,
+  "python": "3.12.16",
+  "packages": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2",
+    "scikit-learn": "1.10.0"
+  },
+  "files": {
+    "figures/s6/s6.png": "a09a5d0456cad3823f9b21c91883653361c65ad07ca55f05f8287470be2b14e5",
+    "logs/s6/analysis.log": "a12dc4f18c954d114f325745f289ceebe4ea5c39ed1c31991be9df54c29e863c",
+    "metadata/s6/manifest.json": "cfa79ab61e7febb84c56fa8ddadc161c4b2a8840ce51e5890b4b2e7bcc71b8b8",
+    "metrics/limits/A5_detail.csv": "4d68acef4db1f427c5bf2ebb838bc45b7ca316734f1f29637031306ef51aa90b",
+    "metrics/s6/detail.csv": "8453abe760ef35620b84f68653e8d04029bc4e6fb3daa608e49065aae43d060c",
+    "metrics/s6/paired.csv": "edd6e791877332e43bbd7e95d710f76cfbf6086fbd30376b20764a755bc20d73",
+    "metrics/s6/summary.csv": "b074ff916f1b34673cc2c75f8448bb1600047e12e57723002205e086f4a13762",
+    "predictions/baseline/four_shot.csv": "ebfddfb372b2f205f2b5afe02d7965751c5f2d147432b8ccdc55b010734c13e8",
+    "predictions/limits/A5_scores.csv": "e8095389031e3a5240c81f393d75ecb55a18dee6bd79ddf36015a98b89e08dfd",
+    "statistics/calibration/patients.npz": "0383b7d22cca3b7d2d22b4e0657fbb53feea3d7715a668713751483275af58ee",
+    "statistics/s6/bootstrap.npz": "da715e8d6815f3294f09c944e51bbc6376ebca18d59b4111177471de093c9163",
+    "statistics/s6/endpoints.csv": "3056661299b58b881d9f4c50cf7e2c1f8b2f7671756d282b2d83b3b1538b6cc2",
+    "statistics/s6/first_switch.csv": "66fe6b711aacbbc2a61e1e3944872bcbb160cfe9fdbccefd1088bc23a5fbdbf5",
+    "statistics/s6/intervals.csv": "24ecad7cdcf8347dbe553a383ebeb57fdaabe9d5a6d3d2488da9c164cb7a4728",
+    "statistics/s6/switches.csv": "6ce58d24807f6c6332b86411106c2b68663798a7ce225dda3206f7ffabd9794a"
+  }
+}

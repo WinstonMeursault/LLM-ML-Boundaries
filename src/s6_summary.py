@@ -84,7 +84,8 @@ def summarize(check_only=False):
     for label,mask in [("new",index>=3),("original",index<3),("all",index>=0)]:
         table = all_cells[mask].groupby(["rate","model"]).mean().reset_index()
         tables.append(table.assign(cohort=label))
-        print(label,auc[auc.index.get_level_values("group").isin(index[mask])].groupby("rate").mean().round(5))
+        report = auc[auc.index.get_level_values("group").isin(index[mask])].groupby("rate").mean()
+        print(label, "\n".join(line.rstrip() for line in report.round(5).to_string().splitlines()))
     pd.concat(tables).to_csv(OUT/"summary.csv",index=False)
     print("A5-S6 summaries saved to",OUT)
 
