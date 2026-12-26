@@ -1,6 +1,6 @@
 # LLM-ML-Boundaries
 
-[English](../README.md) · [实验设计](STUDY.zh-CN.md) · [复现指南](REPRODUCE.zh-CN.md) · [实验结果索引](../results/README.zh-CN.md) · [字段说明](FILES.zh-CN.md) · [C4 事后校正实验](C4.zh-CN.md)
+[English](../README.md) · [研究报告](STUDY.zh-CN.md) · [复现指南](REPRODUCE.zh-CN.md) · [实验索引与字段说明](../results/README.zh-CN.md) · [A5](STUDY.zh-CN.md#a5) · [C4](STUDY.zh-CN.md#c4)
 
 这项机器学习与模式识别课程研究比较了六种全监督模型和 Qwen3.5-4B 的两种提示方法。核心问题是，当测试时可用的信息越来越少，大模型能否反超逻辑回归或随机森林？
 
@@ -29,12 +29,11 @@
 |---|---|
 | A1–A2 · 缺失机制会影响结果吗？ | [三种缺失机制](../results/figures/missing_mechanisms.png)与[掩码核查](../results/diagnostics/masks/by_record.csv) |
 | A3–A4 · 只用 32 条记录训练会怎样？哪些样本的预测方向会改变？ | [训练量热力图](../results/figures/training_size.png)与[配对错误](../results/metrics/error_analysis/A4_counts.csv) |
-| A5–A6 · 同样四条标注记录下，谁的排序更好？ | [事后分析](A5-A6.zh-CN.md)发现 Qwen 在完整输入时领先，在高缺失时落后。 |
-| A5-S1～S5 · 反转有多稳定？ | [同时置信带、随机训练集与参数敏感性](A5-stability.zh-CN.md) |
-| A5-S6 · 新增四样本配对组 | [新增 85 组的分析](A5-S6.zh-CN.md)复现了排序优势反转，具体交叉位置仍不确定。 |
+| A5 · 同样四条标注记录下，优势会反转吗？ | [初始比较与稳定性检查](STUDY.zh-CN.md#a5) · [新增 85 组配对验证](STUDY.zh-CN.md#s6) |
+| A6 · 只剩一个字段时，哪些信息仍有用？ | [可见字段分层分析](STUDY.zh-CN.md#a6) |
 | B1–B3 · 交换源中心和目标中心后结果如何变化？ | [双向迁移与阳性率标准化](../results/metrics/distribution_shift/B1_B3_transfer.csv) |
 | C1–C3 · 字段名称、标签映射和示例数量对 Qwen 有何影响？ | [提示消融对照图](../results/figures/prompt_ablations.png)与[指标](../results/metrics/ablation/C1_C3_prompts.csv) |
-| C4 · 事后探索，校正标签偏好能否减少错误？ | [对称化结果](C4.zh-CN.md)显示四样本完整输入准确率从 52.91% 升至 61.10%，高缺失时漏报增加。 |
+| C4 · 事后探索，校正标签偏好能否减少错误？ | [对称化结果](STUDY.zh-CN.md#c4)显示四样本完整输入准确率从 52.91% 升至 61.10%，高缺失时漏报增加。 |
 | D1–D2 · 统计插补和树节点路由如何影响错误分布？ | [路由结果](../results/metrics/sample_efficiency/A3_D1_performance.csv)与[特征贡献](../results/metrics/interpretability/D2_mechanisms.csv) |
 
 ## 进一步发现
@@ -52,13 +51,15 @@
 | [src/](../src/) | 数据处理、监督模型、Qwen 评分与分析的 Python 模块 |
 | [scripts/](../scripts/) | Windows 启动脚本与[输入核查](../scripts/audit/) |
 | [config/](../config/) | 实验参数与依赖版本 |
-| [docs/](./) | 中英文实验设计、复现指南和结果文件说明 |
+| [docs/](./) | 中英文研究报告和复现指南 |
 | [results/](../results/) | 预测、汇总表、图表、[核查日志](../results/diagnostics/audit/)和运行元数据 |
 
 ## 使用已发布的结果
 
-[实验结果索引](../results/README.zh-CN.md)列出了每项实验的表格、图表和原始分数。新实验写入 Git 忽略的 `outputs/` 目录。[复现指南](REPRODUCE.zh-CN.md)分别介绍了如何使用 CPU 复算已保存的预测，以及如何在 Windows 和 CUDA 环境下完整重跑。原实验在单块 RTX 5080 Laptop GPU 上以 BF16 精度运行。模型权重和原始数据压缩包需单独下载。
+查看[字段说明](../results/README.zh-CN.md#fields)或[事后实验复算步骤](REPRODUCE.zh-CN.md#extensions)。
 
-使用 `python -m src.results verify` 可检查已发布文件的 SHA-256。准备好依赖和原始数据后，运行 `python -m src.results replay` 可在临时目录中还原预测，并核对重新计算的 23 张表格。
+[实验索引与字段说明](../results/README.zh-CN.md)列出了每项实验的表格、图表和原始分数。新实验写入 Git 忽略的 `outputs/` 目录。[复现指南](REPRODUCE.zh-CN.md)分别介绍了如何使用 CPU 复算已保存的预测，以及如何在 Windows 和 CUDA 环境下完整重跑。原实验在单块 RTX 5080 Laptop GPU 上以 BF16 精度运行。模型权重和原始数据压缩包需单独下载。
 
-本项目用于机器学习与模式识别课程研究。分类分数未经临床风险校准，不能用于临床决策。代码采用 [AGPL v3](../LICENSE) 许可证。[UCI Heart Disease 数据集](https://doi.org/10.24432/C52P4X)和衍生数据另有[署名与许可要求](STUDY.zh-CN.md#数据来源与署名)。
+使用 `python -m src.results verify` 可检查原 A1–D2 文件的 SHA-256。准备好依赖和原始数据后，运行 `python -m src.results replay` 可在临时目录中还原预测，并核对重新计算的 23 张表格。
+
+本项目用于机器学习与模式识别课程研究。分类分数未经临床风险校准，不能用于临床决策。代码采用 [AGPL v3](../LICENSE) 许可证。[UCI Heart Disease 数据集](https://doi.org/10.24432/C52P4X)和衍生数据另有[署名与许可要求](STUDY.zh-CN.md#data)。

@@ -1,6 +1,6 @@
 # LLM-ML-Boundaries
 
-[中文说明](docs/README.zh-CN.md) · [Study design](docs/STUDY.md) · [Reproduction](docs/REPRODUCE.md) · [Results index](results/README.md) · [Field dictionary](docs/FILES.md) · [C4 post-hoc calibration](docs/C4.md)
+[中文说明](docs/README.zh-CN.md) · [Research report](docs/STUDY.md) · [Reproduction](docs/REPRODUCE.md) · [Results index](results/README.md) · [A5](docs/STUDY.md#a5) · [C4](docs/STUDY.md#c4)
 
 **When clinical fields disappear, does a prompted language model overtake a classifier trained on the same task?** On the Cleveland subset of UCI Heart Disease, neither zero-shot nor four-shot Qwen3.5-4B overtook logistic regression or random forest in ROC-AUC at any of the ten tested missingness levels.
 
@@ -29,12 +29,11 @@ All 40 upper bounds for Qwen minus baseline were below zero under the study's ap
 |---|---|
 | A1–A2 · Does the cause of missingness matter? | [Three mechanisms](results/figures/missing_mechanisms.png) and [mask checks](results/diagnostics/masks/by_record.csv) |
 | A3–A4 · What happens with 32 training records? Which cases change direction? | [Training-size heatmap](results/figures/training_size.png) and [paired errors](results/metrics/error_analysis/A4_counts.csv) |
-| A5–A6 · Which model ranks better with the same four labels? | [Post-hoc analysis](docs/A5-A6.md) finds a Qwen lead on complete inputs and a deficit at high missingness. |
-| A5-S1–S5 · How stable is the crossover? | [Simultaneous bands, random training sets and parameter sensitivity](docs/A5-stability.md) |
-| A5-S6 · Additional matched four-record groups | [85 new combinations](docs/A5-S6.md) reproduce the ranking reversal. Its exact location remains uncertain. |
+| A5 · Does the ranking change with four matched labels? | [Initial study and stability checks](docs/STUDY.md#a5) · [85 additional groups](docs/STUDY.md#s6) |
+| A6 · What remains useful with only one field? | [Visible field analysis](docs/STUDY.md#a6) |
 | B1–B3 · Does the direction of transfer matter? | [Cleveland and Hungary, with and without prevalence standardization](results/metrics/distribution_shift/B1_B3_transfer.csv) |
 | C1–C3 · How sensitive is Qwen to field names, label mapping and example count? | [Prompt comparisons](results/figures/prompt_ablations.png) and [scores](results/metrics/ablation/C1_C3_prompts.csv) |
-| C4 · Post hoc, can combining label mappings reduce errors? | [Symmetrization](docs/C4.md) raised complete four-shot accuracy from 52.91% to 61.10%. At high missingness, more positives were missed. |
+| C4 · Post hoc, can combining label mappings reduce errors? | [Symmetrization](docs/STUDY.md#c4) raised complete four-shot accuracy from 52.91% to 61.10%. At high missingness, more positives were missed. |
 | D1–D2 · How do imputation and tree routing affect errors? | [Routing results](results/metrics/sample_efficiency/A3_D1_performance.csv) and [feature contributions](results/metrics/interpretability/D2_mechanisms.csv) |
 
 ## Further findings
@@ -52,13 +51,15 @@ All 40 upper bounds for Qwen minus baseline were below zero under the study's ap
 | [src/](src/) | Python modules for data, supervised models, Qwen scoring and analysis |
 | [scripts/](scripts/) | Windows launchers and [input checks](scripts/audit/) |
 | [config/](config/) | Experiment settings and pinned dependencies |
-| [docs/](docs/) | Bilingual methods, reproduction guide and result dictionary |
+| [docs/](docs/) | Bilingual research report and reproduction guide |
 | [results/](results/) | Predictions, summaries, figures, [audit logs](results/diagnostics/audit/) and run metadata |
 
 ## Use the archive
 
+See the [field dictionary](results/README.md#fields) or [post-hoc replay steps](docs/REPRODUCE.md#extensions).
+
 The [results index](results/README.md) links every experiment to the tables, figures and underlying scores. New runs write to the ignored `outputs/` directory. The [reproduction guide](docs/REPRODUCE.md) separates CPU-only analysis of saved predictions from a full Windows/CUDA rerun. The original experiment used BF16 on one RTX 5080 Laptop GPU. Model weights and the source ZIP are downloaded separately.
 
-Use `python -m src.results verify` to check the SHA-256 digests. With the source data and dependencies in place, `python -m src.results replay` restores the predictions in a temporary directory and checks all 23 recomputed tables.
+Use `python -m src.results verify` to check the original A1–D2 SHA-256 digests. With the source data and dependencies in place, `python -m src.results replay` restores the predictions in a temporary directory and checks all 23 recomputed tables.
 
-This is a machine learning and pattern recognition course study. Scores are for research and are not calibrated clinical risks. Code is distributed under [AGPL v3](LICENSE). The [UCI Heart Disease dataset](https://doi.org/10.24432/C52P4X) and derived data have separate [attribution and license terms](docs/STUDY.md#data-and-attribution).
+This is a machine learning and pattern recognition course study. Scores are for research and are not calibrated clinical risks. Code is distributed under [AGPL v3](LICENSE). The [UCI Heart Disease dataset](https://doi.org/10.24432/C52P4X) and derived data have separate [attribution and license terms](docs/STUDY.md#data).
